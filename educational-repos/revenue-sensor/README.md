@@ -1,17 +1,18 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="Mobile App Revenue Analytics, a free guide by Scale Sensor" width="100%" />
+
 # Mobile App Revenue Analytics
 
 **Learn to read your App Store and Google Play revenue the right way, from customer price to the money that reaches your bank.**
 
-Free guides, formulas, templates and an open-source CLI for app developers, founders and growth teams.
+Free step-by-step tutorials, worked examples and templates for app developers, founders and growth teams.
 
-[![License: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-blue.svg)](LICENSE-DOCS)
-[![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Tutorials](https://img.shields.io/badge/tutorials-5-4f47e3.svg)](docs/README.md)
+[![Templates](https://img.shields.io/badge/templates-4-0e8f63.svg)](#templates)
 [![Last reviewed](https://img.shields.io/badge/last%20reviewed-Dec%202026-informational.svg)](#accuracy-and-sources)
 
-[Start here](#start-here) · [Guides](#the-learning-path) · [Free CLI tool](#free-tool-revenue-cli) · [Formulas](#formula-cheat-sheet) · [Common mistakes](#8-mistakes-that-quietly-cost-app-teams-money) · [Templates](#templates)
+[Start here](#start-here) · [Tutorials](#the-learning-path) · [Formulas](#formula-cheat-sheet) · [Common mistakes](#8-mistakes-that-quietly-cost-app-teams-money) · [Templates](#templates)
 
 </div>
 
@@ -52,9 +53,9 @@ New to this topic? Three steps, about 15 minutes.
 
 | Step | Do this |
 |:---:|---|
-| **1** | Read [guide 01: the three revenue numbers](guides/01-three-revenue-numbers.md) |
-| **2** | Open the [practice Apple report](sample-data/apple-sales-sample.txt) and find one refund row |
-| **3** | Copy the [app P&L template](templates/app-pnl-template.csv) and fill in last month |
+| **1** | Read [tutorial 01: the three revenue numbers](docs/01-the-three-revenue-numbers.md) |
+| **2** | Follow [tutorial 02](docs/02-track-mobile-app-revenue.md) to pull one week of revenue from both stores |
+| **3** | Copy the [weekly app metrics sheet](templates/weekly-app-metrics.csv) and fill in your first week |
 
 ## The core idea: one sale, three numbers
 
@@ -79,19 +80,17 @@ flowchart LR
 
 ## The learning path
 
-Work through the guides in order, or jump to the one you need.
+Five step-by-step tutorials. Each one has a worked example, an exercise with a hidden answer, a checklist and official sources.
 
-| # | Guide | You will learn | Time |
+| # | Tutorial | What you will get | Time |
 |---|---|---|---|
-| 01 | [The three revenue numbers](guides/01-three-revenue-numbers.md) | Gross vs net vs payout, with worked examples | 5 min |
-| 02 | [Reading Apple Sales and Trends reports](guides/02-apple-sales-reports.md) | Every key column, product type codes, refunds as negative units | 10 min |
-| 03 | [Reading Google Play financial reports](guides/03-google-play-reports.md) | Earnings report vs estimated sales report, and which one to trust | 10 min |
-| 04 | [Store commission explained](guides/04-store-commission.md) | How store fees work, and the programs that lower your rate | 7 min |
-| 05 | [Currency conversion done right](guides/05-currency-conversion.md) | Which exchange rate to use, and why "today's rate" is wrong | 6 min |
-| 06 | [Time zones and report delays](guides/06-time-zones-and-delays.md) | Why your "yesterday" changes after you look at it | 6 min |
-| 07 | [Ad spend, ROAS and profit](guides/07-roas-and-profit.md) | Blended vs platform ROAS, CPI, and true profit | 8 min |
-| 08 | [Cohorts and payback day](guides/08-cohorts-and-payback.md) | When a group of installs pays back its acquisition cost | 8 min |
-| 09 | [Reconciling with your bank](guides/09-bank-reconciliation.md) | A month-end checklist from store report to deposit | 7 min |
+| 01 | [The three revenue numbers: customer paid, after tax, payout](docs/01-the-three-revenue-numbers.md) | Describe any store sale three ways, find each number in Apple and Google reports, and write down the one basis your whole team will use | 12 min |
+| 02 | [How to track mobile app revenue across both stores](docs/02-track-mobile-app-revenue.md) | Have a simple daily and weekly routine that turns App Store Connect and Google Play Console reports into one combined sheet, in one currency, on one calendar, with refunds included | 15 min |
+| 03 | [How to understand Google Play Console financial data](docs/03-understand-google-play-console-data.md) | Know when to use Google's estimated sales report and when to use the earnings report, how charges, Google fees, taxes and refunds appear as rows, and how to match a month of earnings to your payout | 15 min |
+| 04 | [How to calculate app advertising profitability](docs/04-calculate-app-advertising-profitability.md) | Calculate ROAS, CPI, revenue per install, profit and payback day for a cohort of installs, and set a target ROAS that actually means break-even for your app | 15 min |
+| 05 | [How to organize app performance data in one weekly sheet](docs/05-organize-app-performance-data.md) | Have one weekly sheet with a small set of agreed metrics, one row per week per app and store, and a 10-minute routine for reading it every Monday | 12 min |
+
+[See all tutorials →](docs/README.md)
 
 ## Apple vs Google at a glance
 
@@ -99,7 +98,7 @@ Work through the guides in order, or jump to the one you need.
 |---|---|---|
 | **Report for accounting** | Payments and Financial Reports | Monthly earnings report |
 | **Fast, estimated report** | Sales and Trends (daily) | Estimated sales report (updated daily) |
-| **A "day" in downloaded reports** | Pacific Time (PT) | UTC |
+| **A "day" in downloaded reports** | Pacific Time (PT) | Depends on the report: the estimated sales report uses UTC, the earnings report dates transactions in Pacific Time |
 | **How refunds appear** | Negative *Units* and *Customer Price* | Separate refund transactions |
 | **Final numbers arrive** | After financial reports close | Earnings report, usually early the following month |
 | **Access you need** | Sales, Finance or Admin role | "View financial data" permission |
@@ -115,7 +114,7 @@ Work through the guides in order, or jump to the one you need.
 | **Google Play** | Tiered by annual earnings and product type | Google changed its fee structure in 2026. Check [Google's current fee page](https://support.google.com/googleplay/android-developer/answer/16954621) for your market |
 
 > [!WARNING]
-> Different terms can apply in some regions. Always confirm your rate with the store's own documentation. [Guide 04](guides/04-store-commission.md) links to each one.
+> Different terms can apply in some regions. Always confirm your rate with the store's own documentation. The official fee pages are linked under *Accuracy and sources* below.
 
 ## Formula cheat sheet
 
@@ -136,7 +135,7 @@ Use one definition per metric across your whole team. These are the standard one
 ## 8 mistakes that quietly cost app teams money
 
 1. **Comparing the dashboard with the bank deposit.** Payout timing, exchange rates, bank fees and withholding tax all sit in between. Reconcile with the financial reports, not the dashboard.
-2. **Mixing time zones.** Apple's downloaded reports use Pacific Time. Google uses UTC. Your ad accounts use their own time zone. Align every source to one calendar before you compare days.
+2. **Mixing time zones.** Apple's downloaded reports use Pacific Time. Google's estimated sales report uses UTC, while its earnings report dates transactions in Pacific Time. Your ad accounts use their own time zone. Align every source to one calendar before you compare days.
 3. **Converting at today's exchange rate.** Convert each day's revenue at the rate for **that day**. Otherwise last month's numbers change every time the euro moves.
 4. **Adding up different currencies first.** Convert each row, then add. Never sum yen and dollars and convert the total.
 5. **Closing the month on estimates.** Google's estimated sales report and Apple's Sales and Trends are estimates. Wait for the earnings and financial reports.
@@ -144,72 +143,32 @@ Use one definition per metric across your whole team. These are the standard one
 7. **Counting installs twice.** Stores count installs. Ad networks count the installs they claim credit for. Adding both inflates installs and makes CPI look better than reality.
 8. **Treating "no data yet" as zero.** Stores publish reports with a delay. A missing day usually means "not arrived", not "$0". Show the gap, and re-import recent days because stores revise them.
 
-## Free tool: `revenue-cli`
-
-A small, dependency-free Python script that reads your store report files and prints a clean daily summary.
-
-> [!NOTE]
-> **In development.** The tool is being built in the open. The output below shows what it will print. Watch or star this repository to see it land.
-
-```bash
-git clone https://github.com/ScaleSensor/mobile-app-revenue-analytics.git
-cd mobile-app-revenue-analytics
-python tools/revenue-cli/revenue_cli.py sample-data/apple-sales-sample.txt
-```
-
-```text
-Date        Country  Units  Refunds  Payout (USD)
-2026-11-01  US         412       -6       1,284.10
-2026-11-01  DE          97       -1         301.55
-2026-11-01  JP          58        0         177.92
--------------------------------------------------
-Total                  567       -7       1,763.57
-(sample data, invented numbers)
-```
-
-**What it does**
-
-- Reads Apple Summary Sales reports and Google Play earnings reports (CSV or TSV)
-- Separates purchases, renewals and refunds
-- Converts each row to your currency at a rate you supply, per day
-- Prints a summary or writes a clean CSV for your spreadsheet
-
-> [!NOTE]
-> **Your data stays on your machine.** The tool only reads local files. It makes no network calls and sends nothing anywhere. Read the source, it is short on purpose.
-
-Requires Python 3.9 or newer. No packages to install.
-
 ## Templates
 
 | Template | Use it for |
 |---|---|
+| [Weekly app metrics sheet](templates/weekly-app-metrics.csv) | One row per app per week: installs, payout, refunds, ad spend, profit, ROAS |
 | [App P&L sheet](templates/app-pnl-template.csv) | Monthly revenue, store fees, ad spend and profit per app |
-| [Month-end reconciliation checklist](templates/month-end-checklist.md) | Matching store reports to bank deposits, step by step |
 | [Metric definitions sheet](templates/metric-definitions.md) | Agreeing on one definition per metric across your team |
+| [Month-end reconciliation checklist](templates/month-end-checklist.md) | Matching store reports to bank deposits, step by step |
 
-Works in Google Sheets, Excel and Numbers.
+Works in Google Sheets, Excel and Numbers. Copy a file, then delete the example row.
 
 ## Repository structure
 
 ```text
-mobile-app-revenue-analytics/
-├── guides/            Step-by-step guides, read in order (01 to 09)
-├── tools/
-│   └── revenue-cli/   Free open-source report reader (Python, no dependencies)
-├── templates/         P&L sheet, reconciliation checklist, metric definitions
-├── sample-data/       Invented example reports for practice
-├── assets/            Images used in this README
-├── glossary.md        Every term in plain language
-├── CONTRIBUTING.md    How to suggest fixes and improvements
-├── LICENSE            MIT, for the code
-└── LICENSE-DOCS       CC BY 4.0, for the guides and templates
+revenue-sensor/
+├── README.md     This overview
+├── docs/         Five step-by-step tutorials, read in order (01 to 05)
+├── templates/    Weekly app metrics sheet, App P&L sheet, Metric definitions sheet, Month-end reconciliation checklist
+└── assets/       The banner image
 ```
 
 ## Accuracy and sources
 
 Store rules change. Every guide links to the official page it is based on, and carries a "last reviewed" date.
 
-**Found something out of date?** [Open an issue](../../issues/new). Corrections with a link to the official source get merged first.
+**Found something out of date?** Open an issue in this repository. Corrections with a link to the official source get merged first.
 
 <details>
 <summary><strong>Official sources used in this README</strong></summary>
@@ -233,18 +192,16 @@ Contributions are welcome, especially from people who have fought these numbers 
 
 - **Spotted an error?** Open an issue with a link to the official source.
 - **Have a better example?** Open a pull request. Keep it short and use invented numbers.
-- **New to open source?** Look for issues labelled `good first issue`.
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. Never include real revenue, account IDs or customer data in an issue or pull request.
+- **New to open source?** Look for issues labelled `good first issue`. Never include real revenue, account IDs or customer data in an issue or pull request.
 
 ## The Scale Sensor Learning series
 
 | Repository | Topic |
 |---|---|
 | **mobile-app-revenue-analytics** (you are here) | Reading store revenue, commission, currency, ROAS and payback |
-| [app-store-refund-management-guide](https://github.com/ScaleSensor/app-store-refund-management-guide) | How App Store refunds and Google Play chargebacks work, and how to monitor and prevent them |
-| [app-review-analysis-guide](https://github.com/ScaleSensor/app-review-analysis-guide) | Finding bugs, complaints and sentiment in reviews, and replying well |
-| [mobile-app-aso-checklist](https://github.com/ScaleSensor/mobile-app-aso-checklist) | Title, keywords, screenshots, ratings and store listing conversion |
+| [app-store-refund-management-guide](../refund-sensor) | How App Store refunds and Google Play chargebacks work, and how to monitor and prevent them |
+| [app-review-analysis-guide](../ai-review-sensor) | Finding bugs, complaints and sentiment in reviews, and replying well |
+| [mobile-app-aso-checklist](../aso-sensor) | Title, keywords, screenshots, ratings and store listing conversion |
 
 ## Want this done automatically?
 
@@ -256,8 +213,7 @@ It connects App Store Connect and Google Play, your ad networks (Google Ads, Met
 
 ## License
 
-- **Guides and templates:** [Creative Commons Attribution 4.0](LICENSE-DOCS). Share and adapt them freely, with credit.
-- **Code (`tools/`):** [MIT License](LICENSE).
+- **Guides and templates:** Creative Commons Attribution 4.0. Share and adapt them freely, with credit.
 
 ---
 

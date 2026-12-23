@@ -1,17 +1,18 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="App Store Refund Management Guide, a free guide by Scale Sensor" width="100%" />
+
 # App Store Refund Management Guide
 
 **Understand how App Store refunds and Google Play chargebacks really work, track every one of them, and prevent the ones you can.**
 
-Free guides, checklists, templates and an open-source reference project for app developers, subscription teams and founders.
+Free step-by-step tutorials, worked examples and templates for app developers, subscription teams and founders.
 
-[![License: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-blue.svg)](LICENSE-DOCS)
-[![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Tutorials](https://img.shields.io/badge/tutorials-5-4f47e3.svg)](docs/README.md)
+[![Templates](https://img.shields.io/badge/templates-3-0e8f63.svg)](#templates)
 [![Last reviewed](https://img.shields.io/badge/last%20reviewed-Dec%202026-informational.svg)](#accuracy-and-sources)
 
-[Start here](#start-here) · [Guides](#the-learning-path) · [Monitoring checklist](#refund-monitoring-checklist) · [Prevention](#refund-prevention-best-practices) · [Reference project](#free-reference-project-notification-receiver) · [Templates](#templates)
+[Start here](#start-here) · [Tutorials](#the-learning-path) · [Monitoring checklist](#refund-monitoring-checklist) · [Prevention](#refund-prevention-best-practices) · [Templates](#templates)
 
 </div>
 
@@ -52,7 +53,7 @@ New to this topic? Three steps, about 15 minutes.
 
 | Step | Do this |
 |:---:|---|
-| **1** | Read [guide 01: understanding app refunds](guides/01-understanding-refunds.md) |
+| **1** | Read [tutorial 01: how app refunds work](docs/01-how-app-refunds-work.md) |
 | **2** | Copy the [refund log](templates/refund-log-template.csv) and add last month's refunds |
 | **3** | Run the [weekly refund review](templates/weekly-refund-review.md) once |
 
@@ -88,7 +89,7 @@ When a customer asks Apple for a refund on an eligible purchase, Apple can send 
 - **Send accurate information.** How much of the purchase was used, whether it was delivered, and so on. Apple considers it, but Apple still decides.
 - **Responding is optional.** Apple can approve or decline with or without your data.
 
-Guide 03 walks through every field with examples.
+[Tutorial 03](docs/03-respond-to-apple-consumption-requests.md) walks through it step by step.
 
 > [!IMPORTANT]
 > **The golden rule:** honest, accurate data builds a fair outcome. Inaccurate data is a policy risk.
@@ -104,20 +105,21 @@ Google Play now lets developers take part in some chargeback decisions.
 > [!WARNING]
 > Tracking chargebacks is now a direct cost question, not only a reporting one.
 
-Guide 04 covers the notification, the request fields and how to keep your evidence accurate.
+[Tutorial 04](docs/04-google-play-refunds-and-chargebacks.md) covers the notification, the request and how to keep your evidence accurate.
 
 ## The learning path
 
-| # | Guide | You will learn | Time |
+Five step-by-step tutorials. Each one has a worked example, an exercise with a hidden answer, a checklist and official sources.
+
+| # | Tutorial | What you will get | Time |
 |---|---|---|---|
-| 01 | [Understanding app refunds](guides/01-understanding-refunds.md) | Why refunds happen, what they cost, and who decides | 6 min |
-| 02 | [The Apple refund request process](guides/02-apple-refund-process.md) | The full journey from customer request to final notification | 8 min |
-| 03 | [Responding to consumption requests](guides/03-consumption-requests.md) | Every field, consent rules and the 12 hour window | 10 min |
-| 04 | [Google Play refunds and chargebacks](guides/04-google-play-refunds-and-chargebacks.md) | Refunds, chargebacks, the Review Refund API, voided purchases and revoking access | 12 min |
-| 05 | [Receiving store notifications safely](guides/05-receiving-notifications.md) | Verifying signatures, avoiding duplicates, sandbox vs production | 10 min |
-| 06 | [Measuring your refund rate](guides/06-refund-rate.md) | One definition, the right period, and what "normal" looks like for you | 6 min |
-| 07 | [Refund prevention best practices](guides/07-refund-prevention.md) | Pricing, trials, onboarding and support that prevent refunds | 8 min |
-| 08 | [Spotting refund abuse](guides/08-refund-abuse.md) | Patterns that suggest abuse, and fair ways to respond | 7 min |
+| 01 | [How app refunds work on the App Store and Google Play](docs/01-how-app-refunds-work.md) | Have a one-page map of how a refund moves through each store, what you can and cannot do about it, and what one refund really costs your app | 12 min |
+| 02 | [How to monitor mobile app refunds](docs/02-monitor-mobile-app-refunds.md) | Have store notifications flowing into a refund log, access revoked automatically on refunds, reversals handled, and a 15-minute weekly review on your calendar | 20 min |
+| 03 | [How to respond to Apple consumption requests correctly](docs/03-respond-to-apple-consumption-requests.md) | Have a consent-first process that answers Apple's `CONSUMPTION_REQUEST` within 12 hours, with accurate data from your own records, and a log of what you sent and how Apple decided | 20 min |
+| 04 | [Google Play refunds, voided purchases and chargeback reviews](docs/04-google-play-refunds-and-chargebacks.md) | Issue Google Play refunds correctly, catch every voided purchase, and answer chargeback reviews within 24 hours with accurate evidence | 20 min |
+| 05 | [How to measure and reduce your refund rate](docs/05-measure-and-reduce-refund-rate.md) | Have one refund rate definition your whole team uses, an 8-week baseline, refunds grouped by cause, and one fix in progress for your biggest cause | 15 min |
+
+[See all tutorials →](docs/README.md)
 
 ## Refund monitoring checklist
 
@@ -172,68 +174,37 @@ Most refunds are not fraud. They are confusion, surprise or disappointment. Thes
 6. **Sending inaccurate consumption data.** Report what really happened. Accuracy is a policy requirement, not a tactic.
 7. **Measuring the rate differently every month.** One definition, one period, every time.
 
-## Free reference project: notification receiver
-
-A small, open-source example server that shows the **correct pattern** for receiving store notifications. It is a learning project, not a product.
-
-> [!NOTE]
-> **In development.** The reference project is being built in the open. Watch or star this repository to see it land.
-
-```bash
-git clone https://github.com/ScaleSensor/app-store-refund-management-guide.git
-cd app-store-refund-management-guide/examples/notification-receiver
-npm install
-npm start
-```
-
-**What it demonstrates**
-
-- Verifying Apple's signed notifications with **Apple's official App Store Server Library**
-- Saving the raw notification first, then processing it
-- Ignoring duplicates using the notification's unique ID
-- Replying quickly so the store does not retry needlessly
-- Logging refunds to a simple file you can open in a spreadsheet
-
-> [!NOTE]
-> **It never stores real customer data in this repository.** Sample notifications are invented. Read the source, it is short on purpose.
-
 ## Templates
 
 | Template | Use it for |
 |---|---|
-| [Refund log](templates/refund-log-template.csv) | One row per refund: date, store, product, country, reason |
-| [Weekly refund review](templates/weekly-refund-review.md) | The 15 minute checklist above, ready to copy |
+| [Refund log](templates/refund-log-template.csv) | One row per refund: date, store, product, country, reason, outcome |
+| [Weekly refund review](templates/weekly-refund-review.md) | The 15 minute weekly checklist, ready to copy |
 | [Refund reason tracker](templates/refund-reason-tracker.csv) | Grouping reasons so you can fix the biggest one first |
 
-Works in Google Sheets, Excel and Numbers.
+Works in Google Sheets, Excel and Numbers. Copy a file, then delete the example row.
 
 ## Repository structure
 
 ```text
-app-store-refund-management-guide/
-├── guides/                    Step-by-step guides, read in order (01 to 08)
-├── examples/
-│   └── notification-receiver/ Open-source reference server (Node.js)
-├── templates/                 Refund log, weekly review, reason tracker
-├── sample-data/               Invented notifications and reports for practice
-├── assets/                    Images used in this README
-├── glossary.md                Every term in plain language
-├── CONTRIBUTING.md            How to suggest fixes and improvements
-├── LICENSE                    MIT, for the code
-└── LICENSE-DOCS               CC BY 4.0, for the guides and templates
+refund-sensor/
+├── README.md     This overview
+├── docs/         Five step-by-step tutorials, read in order (01 to 05)
+├── templates/    Refund log, Weekly refund review, Refund reason tracker
+└── assets/       The banner image
 ```
 
 ## Accuracy and sources
 
 Store rules change. Every guide links to the official page it is based on, and carries a "last reviewed" date.
 
-**Found something out of date?** [Open an issue](../../issues/new). Corrections with a link to the official source get merged first.
+**Found something out of date?** Open an issue in this repository. Corrections with a link to the official source get merged first.
 
 <details>
 <summary><strong>Official sources used in this README</strong></summary>
 
 - Apple: [App Store Server API](https://developer.apple.com/documentation/appstoreserverapi)
-- Apple: [Send Consumption Information](https://developer.apple.com/documentation/appstoreserverapi/send-consumption-information-v1)
+- Apple: [Send Consumption Information](https://developer.apple.com/documentation/appstoreserverapi/send-consumption-information)
 - Apple: [Support customers and handle refunds (WWDC21)](https://developer.apple.com/videos/play/wwdc2021/10175/)
 - Apple: [Explore App Store server APIs for In-App Purchase (WWDC24)](https://developer.apple.com/videos/play/wwdc2024/10062/)
 - Google: [Voided Purchases API](https://developers.google.com/android-publisher/voided-purchases)
@@ -252,18 +223,16 @@ Contributions are welcome, especially from people who have handled refunds in pr
 
 - **Spotted an error?** Open an issue with a link to the official source.
 - **Have a better example?** Open a pull request. Keep it short and use invented data.
-- **New to open source?** Look for issues labelled `good first issue`.
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. Never include real transaction IDs, customer details or credentials in an issue or pull request.
+- **New to open source?** Look for issues labelled `good first issue`. Never include real transaction IDs, customer details or credentials in an issue or pull request.
 
 ## The Scale Sensor Learning series
 
 | Repository | Topic |
 |---|---|
-| [mobile-app-revenue-analytics](https://github.com/ScaleSensor/mobile-app-revenue-analytics) | Reading store revenue, commission, currency, ROAS and payback |
+| [mobile-app-revenue-analytics](../revenue-sensor) | Reading store revenue, commission, currency, ROAS and payback |
 | **app-store-refund-management-guide** (you are here) | How App Store refunds and Google Play chargebacks work, and how to monitor and prevent them |
-| [app-review-analysis-guide](https://github.com/ScaleSensor/app-review-analysis-guide) | Finding bugs, complaints and sentiment in reviews, and replying well |
-| [mobile-app-aso-checklist](https://github.com/ScaleSensor/mobile-app-aso-checklist) | Title, keywords, screenshots, ratings and store listing conversion |
+| [app-review-analysis-guide](../ai-review-sensor) | Finding bugs, complaints and sentiment in reviews, and replying well |
+| [mobile-app-aso-checklist](../aso-sensor) | Title, keywords, screenshots, ratings and store listing conversion |
 
 ## Want this done automatically?
 
@@ -275,8 +244,7 @@ It answers every Apple refund request inside Apple's response window (about 12 h
 
 ## License
 
-- **Guides and templates:** [Creative Commons Attribution 4.0](LICENSE-DOCS). Share and adapt them freely, with credit.
-- **Code (`examples/`):** [MIT License](LICENSE).
+- **Guides and templates:** Creative Commons Attribution 4.0. Share and adapt them freely, with credit.
 
 ---
 

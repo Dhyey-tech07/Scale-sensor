@@ -1,17 +1,18 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="App Review Analysis Guide, a free guide by Scale Sensor" width="100%" />
+
 # App Review Analysis Guide
 
 **Turn App Store and Google Play reviews into bug reports, product decisions and better ratings.**
 
-Free guides, templates, reply examples and an open-source review sorter for app developers, product managers and support teams.
+Free step-by-step tutorials, worked examples and templates for app developers, product managers and support teams.
 
-[![License: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-blue.svg)](LICENSE-DOCS)
-[![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Tutorials](https://img.shields.io/badge/tutorials-5-4f47e3.svg)](docs/README.md)
+[![Templates](https://img.shields.io/badge/templates-4-0e8f63.svg)](#templates)
 [![Last reviewed](https://img.shields.io/badge/last%20reviewed-Dec%202026-informational.svg)](#accuracy-and-sources)
 
-[Start here](#start-here) · [Guides](#the-learning-path) · [Review categories](#a-simple-review-category-system) · [Reply best practices](#review-response-best-practices) · [Free tool](#free-tool-review-sorter) · [Templates](#templates)
+[Start here](#start-here) · [Tutorials](#the-learning-path) · [Review categories](#a-simple-review-category-system) · [Reply best practices](#review-response-best-practices) · [Templates](#templates)
 
 </div>
 
@@ -52,8 +53,8 @@ New to this topic? Three steps, about 15 minutes.
 
 | Step | Do this |
 |:---:|---|
-| **1** | Read [guide 02: how to analyze negative reviews](guides/02-negative-reviews.md) |
-| **2** | Tag ten reviews from the [practice file](sample-data/reviews-sample.csv) using the [tagging sheet](templates/review-tagging-template.csv) |
+| **1** | Read [tutorial 02: how to analyze App Store customer reviews](docs/02-analyze-app-store-customer-reviews.md) |
+| **2** | Tag ten of your own reviews with the [tagging sheet](templates/review-tagging-template.csv) |
 | **3** | Reply to one of them with help from the [reply examples](templates/reply-examples.md) |
 
 ## The review loop
@@ -71,16 +72,17 @@ flowchart LR
 
 ## The learning path
 
-| # | Guide | You will learn | Time |
+Five step-by-step tutorials. Each one has a worked example, an exercise with a hidden answer, a checklist and official sources.
+
+| # | Tutorial | What you will get | Time |
 |---|---|---|---|
-| 01 | [Collecting your reviews](guides/01-collecting-reviews.md) | Where reviews live on each store, and how to export them | 6 min |
-| 02 | [How to analyze negative reviews](guides/02-negative-reviews.md) | Reading critical reviews calmly and extracting the real problem | 8 min |
-| 03 | [Finding recurring complaints](guides/03-recurring-complaints.md) | Grouping, counting and ranking themes | 8 min |
-| 04 | [Identifying bugs through reviews](guides/04-bugs-from-reviews.md) | Linking complaints to app versions, devices and releases | 8 min |
-| 05 | [Understanding customer sentiment](guides/05-customer-sentiment.md) | Why text matters more than stars, and how to track it | 7 min |
-| 06 | [Review response best practices](guides/06-reply-best-practices.md) | What to say, what never to say, and when not to reply | 8 min |
-| 07 | [Store rules for replies](guides/07-store-reply-rules.md) | Apple and Google requirements, limits and permissions | 6 min |
-| 08 | [Handling spam and abusive reviews](guides/08-spam-and-abuse.md) | Reporting reviews through the store, the right way | 5 min |
+| 01 | [How to collect your App Store and Google Play reviews in one place](docs/01-collect-your-app-reviews.md) | Have one CSV file that holds every App Store and Google Play review with the same six columns, ready to sort, count and share | 20 min |
+| 02 | [How to analyze App Store customer reviews](docs/02-analyze-app-store-customer-reviews.md) | Have every review tagged with a category and a text-based sentiment, and a ranked list of the themes your users mention most | 25 min |
+| 03 | [How to find bugs in your reviews before they hurt your rating](docs/03-find-bugs-in-reviews.md) | Have a per-version view of bug reviews, a simple rule for spotting a broken release, and one evidence-backed bug ticket your engineers can act on | 25 min |
+| 04 | [How to reply to app reviews (with examples)](docs/04-reply-to-app-reviews.md) | Have a four-part reply structure, ready-to-edit examples for the most common review types, and a clear rule for what never to write | 20 min |
+| 05 | [How to run a weekly review report your team will read](docs/05-weekly-review-report.md) | Have a one-page weekly report with the numbers, top themes, bugs, real quotes and next steps, plus one health metric you can track for months | 30 min |
+
+[See all tutorials →](docs/README.md)
 
 ## A simple review category system
 
@@ -149,75 +151,32 @@ Start with a small set of categories. You can always split them later. These are
 6. **Never replying after the fix.** The best moment to win back a reviewer is right after you solve their problem.
 7. **Replying to spam.** Report it through the store instead. A reply only draws attention to it.
 
-## Free tool: `review-sorter`
-
-A small, dependency-free Python script that reads an exported reviews file and sorts every review into categories you control.
-
-> [!NOTE]
-> **In development.** The tool is being built in the open. The output below shows what it will print. Watch or star this repository to see it land.
-
-```bash
-git clone https://github.com/ScaleSensor/app-review-analysis-guide.git
-cd app-review-analysis-guide
-python tools/review-sorter/review_sorter.py sample-data/reviews-sample.csv
-```
-
-```text
-Category           Reviews   Share   Avg stars
-Crash or bug            42     28%        1.6
-Feature request         31     21%        3.9
-Billing                 18     12%        1.9
-Praise                  37     25%        4.8
-Other                   21     14%        3.2
------------------------------------------------
-Total                  149    100%        3.1
-(sample data, invented reviews)
-```
-
-**What it does**
-
-- Reads reviews from a CSV file (date, stars, text, app version)
-- Sorts them using keyword rules in a simple file **you can edit**
-- Shows counts, share and average stars per category
-- Lists the top reviews in each category so you can read them
-
-> [!NOTE]
-> **Your data stays on your machine.** The tool only reads local files. It makes no network calls and sends nothing anywhere.
-
-Requires Python 3.9 or newer. No packages to install.
-
 ## Templates
 
 | Template | Use it for |
 |---|---|
 | [Review tagging sheet](templates/review-tagging-template.csv) | Tagging reviews by category, version and sentiment |
+| [Category rules](templates/category-rules.txt) | Starter keyword rules for sorting reviews into categories |
 | [Reply examples](templates/reply-examples.md) | Ready-to-adapt replies for bugs, billing, requests and praise |
 | [Weekly review report](templates/weekly-review-report.md) | A one page summary to share with your team |
-| [Category rules](templates/category-rules.txt) | Starter keyword rules for the review sorter |
 
-Works in Google Sheets, Excel and Numbers.
+Works in Google Sheets, Excel and Numbers. Copy a file, then delete the example row.
 
 ## Repository structure
 
 ```text
-app-review-analysis-guide/
-├── guides/              Step-by-step guides, read in order (01 to 08)
-├── tools/
-│   └── review-sorter/   Free open-source review sorter (Python, no dependencies)
-├── templates/           Tagging sheet, reply examples, weekly report, category rules
-├── sample-data/         Invented reviews for practice
-├── assets/              Images used in this README
-├── glossary.md          Every term in plain language
-├── CONTRIBUTING.md      How to suggest fixes and improvements
-├── LICENSE              MIT, for the code
-└── LICENSE-DOCS         CC BY 4.0, for the guides and templates
+ai-review-sensor/
+├── README.md     This overview
+├── docs/         Five step-by-step tutorials, read in order (01 to 05)
+├── templates/    Review tagging sheet, Category rules, Reply examples, Weekly review report
+└── assets/       The banner image
 ```
 
 ## Accuracy and sources
 
 Store rules change. Every guide links to the official page it is based on, and carries a "last reviewed" date.
 
-**Found something out of date?** [Open an issue](../../issues/new). Corrections with a link to the official source get merged first.
+**Found something out of date?** Open an issue in this repository. Corrections with a link to the official source get merged first.
 
 <details>
 <summary><strong>Official sources used in this README</strong></summary>
@@ -237,18 +196,16 @@ Contributions are welcome, especially reply examples and category rules for diff
 
 - **Spotted an error?** Open an issue with a link to the official source.
 - **Have a better reply example?** Open a pull request. Use invented reviews only.
-- **New to open source?** Look for issues labelled `good first issue`.
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. Never include real reviewer names or personal details in an issue or pull request.
+- **New to open source?** Look for issues labelled `good first issue`. Never include real reviewer names or personal details in an issue or pull request.
 
 ## The Scale Sensor Learning series
 
 | Repository | Topic |
 |---|---|
-| [mobile-app-revenue-analytics](https://github.com/ScaleSensor/mobile-app-revenue-analytics) | Reading store revenue, commission, currency, ROAS and payback |
-| [app-store-refund-management-guide](https://github.com/ScaleSensor/app-store-refund-management-guide) | How App Store refunds and Google Play chargebacks work, and how to monitor and prevent them |
+| [mobile-app-revenue-analytics](../revenue-sensor) | Reading store revenue, commission, currency, ROAS and payback |
+| [app-store-refund-management-guide](../refund-sensor) | How App Store refunds and Google Play chargebacks work, and how to monitor and prevent them |
 | **app-review-analysis-guide** (you are here) | Finding bugs, complaints and sentiment in reviews, and replying well |
-| [mobile-app-aso-checklist](https://github.com/ScaleSensor/mobile-app-aso-checklist) | Title, keywords, screenshots, ratings and store listing conversion |
+| [mobile-app-aso-checklist](../aso-sensor) | Title, keywords, screenshots, ratings and store listing conversion |
 
 ## Want this done automatically?
 
@@ -260,8 +217,7 @@ It brings your App Store, Google Play and Google Business Profile reviews into o
 
 ## License
 
-- **Guides and templates:** [Creative Commons Attribution 4.0](LICENSE-DOCS). Share and adapt them freely, with credit.
-- **Code (`tools/`):** [MIT License](LICENSE).
+- **Guides and templates:** Creative Commons Attribution 4.0. Share and adapt them freely, with credit.
 
 ---
 

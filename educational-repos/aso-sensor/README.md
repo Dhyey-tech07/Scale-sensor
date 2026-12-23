@@ -1,17 +1,18 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="Mobile App ASO Checklist, a free guide by Scale Sensor" width="100%" />
+
 # Mobile App ASO Checklist
 
 **A practical App Store Optimization checklist for the App Store and Google Play: get found in search, and turn more visitors into installs.**
 
-Free checklists, guides, templates and an open-source listing checker for app developers, marketers and growth teams.
+Free step-by-step tutorials, worked examples and templates for app developers, marketers and growth teams.
 
-[![License: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-blue.svg)](LICENSE-DOCS)
-[![License: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Tutorials](https://img.shields.io/badge/tutorials-5-4f47e3.svg)](docs/README.md)
+[![Templates](https://img.shields.io/badge/templates-4-0e8f63.svg)](#templates)
 [![Last reviewed](https://img.shields.io/badge/last%20reviewed-Dec%202026-informational.svg)](#accuracy-and-sources)
 
-[Start here](#start-here) · [The checklist](#the-aso-checklist) · [Field limits](#field-limits-at-a-glance) · [Guides](#the-learning-path) · [Free tool](#free-tool-listing-checker) · [Templates](#templates)
+[Start here](#start-here) · [The checklist](#the-aso-checklist) · [Field limits](#field-limits-at-a-glance) · [Tutorials](#the-learning-path) · [Templates](#templates)
 
 </div>
 
@@ -53,8 +54,8 @@ New to this topic? Three steps, about 15 minutes.
 | Step | Do this |
 |:---:|---|
 | **1** | Read the [field limits](#field-limits-at-a-glance) and check your current listing against them |
-| **2** | Work through the [full checklist](checklist.md) for one store |
-| **3** | Fix one item, and write it in the [listing change log](templates/listing-change-log.csv) |
+| **2** | Follow [tutorial 01](docs/01-write-your-app-title-and-subtitle.md) to rewrite your title and subtitle |
+| **3** | Write the change in the [listing change log](templates/listing-change-log.csv) so you can measure it |
 
 ## How the stores read your listing
 
@@ -92,7 +93,7 @@ flowchart LR
 
 ## The ASO checklist
 
-Copy this into your project tracker and work through it before every listing update. A copy-ready version is in [checklist.md](checklist.md).
+Copy this into your project tracker and work through it before every listing update.
 
 ### 1. App title
 - [ ] Your **brand name** is in the title
@@ -141,16 +142,17 @@ Copy this into your project tracker and work through it before every listing upd
 
 ## The learning path
 
-| # | Guide | You will learn | Time |
+Five step-by-step tutorials. Each one has a worked example, an exercise with a hidden answer, a checklist and official sources.
+
+| # | Tutorial | What you will get | Time |
 |---|---|---|---|
-| 01 | [App title optimization](guides/01-app-title.md) | Brand plus keywords, and what each store allows | 6 min |
-| 02 | [Keyword research](guides/02-keyword-research.md) | Finding, judging and prioritizing keywords | 10 min |
-| 03 | [The Apple keyword field](guides/03-apple-keyword-field.md) | Fitting the most value into 100 bytes | 7 min |
-| 04 | [Descriptions that rank and convert](guides/04-descriptions.md) | Writing for people first and search second | 7 min |
-| 05 | [Screenshot optimization](guides/05-screenshots.md) | Specs, storytelling and captions that work | 8 min |
-| 06 | [Ratings and reviews](guides/06-ratings-and-reviews.md) | Asking at the right moment, within store rules | 6 min |
-| 07 | [Store listing conversion](guides/07-listing-conversion.md) | Measuring and testing your product page | 8 min |
-| 08 | [Localization](guides/08-localization.md) | Translating listings for new countries the right way | 7 min |
+| 01 | [How to write an app title and subtitle that get found](docs/01-write-your-app-title-and-subtitle.md) | Have a store-ready app name, Apple subtitle, Google Play title and Google Play short description, each checked against its limit and the store rules | 20 min |
+| 02 | [How to do keyword research for your app](docs/02-keyword-research-for-apps.md) | Have a scored list of 20 to 50 candidate keywords and a shortlist of the ones worth putting in your title, subtitle, keyword field and descriptions | 45 min |
+| 03 | [How to fill Apple's 100-byte keyword field](docs/03-fill-the-apple-keyword-field.md) | Have a keyword field for App Store Connect that uses close to all 100 bytes, repeats nothing Apple already reads, and follows every format rule | 25 min |
+| 04 | [How to plan app store screenshots that convert](docs/04-screenshots-that-convert.md) | Have a screenshot storyboard for both stores: one message per screenshot, a real app screen behind each one, and captions that are readable on a phone | 40 min |
+| 05 | [How to measure whether a store listing change worked](docs/05-measure-store-listing-changes.md) | Have a baseline conversion rate, a change log, and a repeatable way to judge whether a listing change helped, hurt or did nothing | 30 min |
+
+[See all tutorials →](docs/README.md)
 
 ## 7 ASO mistakes that cost installs
 
@@ -162,42 +164,6 @@ Copy this into your project tracker and work through it before every listing upd
 6. **Changing everything at once.** If installs go up or down, you will never know why.
 7. **Judging a change after one day.** Rankings take time to settle. Give each change time before you decide.
 
-## Free tool: `listing-checker`
-
-A small, dependency-free Python script that checks your store listing against the published limits and common store rules, before you submit it.
-
-> [!NOTE]
-> **In development.** The tool is being built in the open. The output below shows what it will print. Watch or star this repository to see it land.
-
-```bash
-git clone https://github.com/ScaleSensor/mobile-app-aso-checklist.git
-cd mobile-app-aso-checklist
-python tools/listing-checker/listing_checker.py sample-data/listing-sample.json
-```
-
-```text
-Apple App Store listing check
-  ✓ App name            24 / 30 characters
-  ✓ Subtitle            29 / 30 characters
-  ✗ Keyword field       "photo,editor" repeats words already in your name
-  ! Keyword field       spaces after commas waste 6 characters
-  ✓ Description         1,505 / 4,000 characters
-
-2 issues found. (sample listing, invented app)
-```
-
-**What it checks**
-
-- Every field against its **character limit** (and the keyword field against 100 bytes)
-- Keyword field **format**: commas, spaces, repeated words, words already in the name or subtitle
-- Words that stores do not allow in titles, such as **ranking and price claims**
-- Mentions of **the other platform** in your listing
-
-> [!NOTE]
-> **Your data stays on your machine.** The tool only reads a local file. It makes no network calls and sends nothing anywhere.
-
-Requires Python 3.9 or newer. No packages to install.
-
 ## Templates
 
 | Template | Use it for |
@@ -207,30 +173,23 @@ Requires Python 3.9 or newer. No packages to install.
 | [Screenshot storyboard](templates/screenshot-storyboard.md) | Planning the message of each screenshot |
 | [Listing change log](templates/listing-change-log.csv) | Recording what you changed and when, so you can measure it |
 
-Works in Google Sheets, Excel and Numbers.
+Works in Google Sheets, Excel and Numbers. Copy a file, then delete the example row.
 
 ## Repository structure
 
 ```text
-mobile-app-aso-checklist/
-├── checklist.md           The full ASO checklist, ready to copy
-├── guides/                Step-by-step guides, read in order (01 to 08)
-├── tools/
-│   └── listing-checker/   Free open-source listing checker (Python, no dependencies)
-├── templates/             Keyword sheet, listing planner, screenshot storyboard, change log
-├── sample-data/           Invented listings for practice
-├── assets/                Images used in this README
-├── glossary.md            Every term in plain language
-├── CONTRIBUTING.md        How to suggest fixes and improvements
-├── LICENSE                MIT, for the code
-└── LICENSE-DOCS           CC BY 4.0, for the checklist, guides and templates
+aso-sensor/
+├── README.md     This overview
+├── docs/         Five step-by-step tutorials, read in order (01 to 05)
+├── templates/    Keyword research sheet, Listing planner, Screenshot storyboard, Listing change log
+└── assets/       The banner image
 ```
 
 ## Accuracy and sources
 
 Store rules change. Every guide links to the official page it is based on, and carries a "last reviewed" date.
 
-**Found something out of date?** [Open an issue](../../issues/new). Corrections with a link to the official source get merged first.
+**Found something out of date?** Open an issue in this repository. Corrections with a link to the official source get merged first.
 
 <details>
 <summary><strong>Official sources used in this README</strong></summary>
@@ -255,15 +214,13 @@ Contributions are welcome, especially examples from different app categories and
 - **Have a better example?** Open a pull request. Use invented apps only.
 - **New to open source?** Look for issues labelled `good first issue`.
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
-
 ## The Scale Sensor Learning series
 
 | Repository | Topic |
 |---|---|
-| [mobile-app-revenue-analytics](https://github.com/ScaleSensor/mobile-app-revenue-analytics) | Reading store revenue, commission, currency, ROAS and payback |
-| [app-store-refund-management-guide](https://github.com/ScaleSensor/app-store-refund-management-guide) | How App Store refunds and Google Play chargebacks work, and how to monitor and prevent them |
-| [app-review-analysis-guide](https://github.com/ScaleSensor/app-review-analysis-guide) | Finding bugs, complaints and sentiment in reviews, and replying well |
+| [mobile-app-revenue-analytics](../revenue-sensor) | Reading store revenue, commission, currency, ROAS and payback |
+| [app-store-refund-management-guide](../refund-sensor) | How App Store refunds and Google Play chargebacks work, and how to monitor and prevent them |
+| [app-review-analysis-guide](../ai-review-sensor) | Finding bugs, complaints and sentiment in reviews, and replying well |
 | **mobile-app-aso-checklist** (you are here) | Title, keywords, screenshots, ratings and store listing conversion |
 
 ## Want this done automatically?
@@ -276,8 +233,7 @@ It tracks your keyword ranks on the App Store and Google Play, shows the keyword
 
 ## License
 
-- **Checklist, guides and templates:** [Creative Commons Attribution 4.0](LICENSE-DOCS). Share and adapt them freely, with credit.
-- **Code (`tools/`):** [MIT License](LICENSE).
+- **Checklist, guides and templates:** Creative Commons Attribution 4.0. Share and adapt them freely, with credit.
 
 ---
 
