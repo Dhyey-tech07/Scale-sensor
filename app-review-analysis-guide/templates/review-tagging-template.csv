@@ -1,0 +1,2 @@
+date,store,rating,version,country,text,category,sentiment,owner,status,notes
+2026-12-01,App Store,1,2.4.0,US,"Crashes every time I open it after the update.",Crash or bug,Negative,Engineering,Open,Example row with an invented review. Delete it before use.

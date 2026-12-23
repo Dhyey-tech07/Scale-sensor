@@ -1,0 +1,11 @@
+Description,Transaction Date,Transaction Time,Tax Type,Transaction Type,Refund Type,Product Title,Product id,Product Type,Sku Id,Hardware,Buyer Country,Buyer State,Buyer Postal Code,Buyer Currency,Amount (Buyer Currency),Currency Conversion Rate,Merchant Currency,Amount (Merchant Currency)
+GPA.0000-0000-0000-00001,"Nov 1, 2026",9:14:02 AM PDT,,Charge,,Example Pro Monthly,com.example.app,subscription,example.pro.monthly,phone,US,CA,,USD,4.99,1.000000,USD,4.99
+GPA.0000-0000-0000-00001,"Nov 1, 2026",9:14:02 AM PDT,,Google fee,,Example Pro Monthly,com.example.app,subscription,example.pro.monthly,phone,US,CA,,USD,-0.75,1.000000,USD,-0.75
+GPA.0000-0000-0000-00002,"Nov 1, 2026",11:40:19 AM PDT,,Charge,,100 Coins,com.example.app,inapp,example.coins.100,phone,GB,,,GBP,1.66,1.270000,USD,2.11
+GPA.0000-0000-0000-00002,"Nov 1, 2026",11:40:19 AM PDT,,Google fee,,100 Coins,com.example.app,inapp,example.coins.100,phone,GB,,,GBP,-0.25,1.270000,USD,-0.32
+GPA.0000-0000-0000-00003,"Nov 1, 2026",2:05:47 PM PDT,,Charge,,Example Pro Yearly,com.example.app,subscription,example.pro.yearly,tablet,DE,,,EUR,33.60,1.080000,USD,36.29
+GPA.0000-0000-0000-00003,"Nov 1, 2026",2:05:47 PM PDT,,Google fee,,Example Pro Yearly,com.example.app,subscription,example.pro.yearly,tablet,DE,,,EUR,-5.04,1.080000,USD,-5.44
+GPA.0000-0000-0000-00004,"Nov 2, 2026",8:22:10 AM PDT,,Charge,,100 Coins,com.example.app,inapp,example.coins.100,phone,US,TX,,USD,1.99,1.000000,USD,1.99
+GPA.0000-0000-0000-00004,"Nov 2, 2026",8:22:10 AM PDT,,Google fee,,100 Coins,com.example.app,inapp,example.coins.100,phone,US,TX,,USD,-0.30,1.000000,USD,-0.30
+GPA.0000-0000-0000-00001,"Nov 3, 2026",10:01:33 AM PDT,,Charge refund,Full,Example Pro Monthly,com.example.app,subscription,example.pro.monthly,phone,US,CA,,USD,-4.99,1.000000,USD,-4.99
+GPA.0000-0000-0000-00001,"Nov 3, 2026",10:01:33 AM PDT,,Google fee refund,Full,Example Pro Monthly,com.example.app,subscription,example.pro.monthly,phone,US,CA,,USD,0.75,1.000000,USD,0.75

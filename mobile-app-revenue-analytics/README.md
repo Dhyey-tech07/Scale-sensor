@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Mobile App Revenue Analytics, a free guide by Scale Sensor" width="100%" />
+<img src="assets/banner.svg" alt="Mobile App Revenue Analytics, a free guide by Scale Sensor" width="100%" />
 
 # Mobile App Revenue Analytics
 
@@ -13,7 +13,7 @@ Free guides, formulas, templates and an open-source CLI for app developers, foun
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last reviewed](https://img.shields.io/badge/last%20reviewed-Dec%202026-informational.svg)](#accuracy-and-sources)
 
-[Guides](#the-learning-path) · [Free CLI tool](#free-tool-revenue-cli) · [Formulas](#formula-cheat-sheet) · [Common mistakes](#8-mistakes-that-quietly-cost-app-teams-money) · [Templates](#templates)
+[Start here](#start-here) · [Guides](#the-learning-path) · [Free CLI tool](#free-tool-revenue-cli) · [Formulas](#formula-cheat-sheet) · [Common mistakes](#8-mistakes-that-quietly-cost-app-teams-money) · [Templates](#templates)
 
 </div>
 
@@ -27,6 +27,7 @@ You open App Store Connect and see one number. Google Play Console shows another
 
 This repository explains, in plain language, why those numbers differ and how to turn them into one figure you can trust. Every guide is written for people who build and run apps, not for accountants.
 
+> [!TIP]
 > Part of the **Scale Sensor Learning series**: free, practical guides to the money side of running an app business.
 
 ## Who this is for
@@ -47,6 +48,16 @@ This repository explains, in plain language, why those numbers differ and how to
 - [x] Calculate **profit, ROAS, CPI, eCPM and payback day** with consistent definitions
 - [x] Explain to your team **why the bank deposit never matches the dashboard**
 
+## Start here
+
+New to this topic? Three steps, about 15 minutes.
+
+| Step | Do this |
+|:---:|---|
+| **1** | Read [guide 01: the three revenue numbers](guides/01-three-revenue-numbers.md) |
+| **2** | Open the [practice Apple report](sample-data/apple-sales-sample.txt) and find one refund row |
+| **3** | Copy the [app P&L template](templates/app-pnl-template.csv) and fill in last month |
+
 ## The core idea: one sale, three numbers
 
 Every store sale can be described by three different numbers. Most reporting mistakes come from mixing them.
@@ -65,7 +76,8 @@ flowchart LR
 
 *Simplified example with invented numbers. Real rates depend on country, product type and your commission tier.*
 
-**Rule of thumb:** pick one of the three as your "revenue" and use it everywhere. Most teams use **payout**, because that is what pays salaries.
+> [!TIP]
+> **Rule of thumb:** pick one of the three as your "revenue" and use it everywhere. Most teams use **payout**, because that is what pays salaries.
 
 ## The learning path
 
@@ -94,7 +106,8 @@ Work through the guides in order, or jump to the one you need.
 | **Final numbers arrive** | After financial reports close | Earnings report, usually early the following month |
 | **Access you need** | Sales, Finance or Admin role | "View financial data" permission |
 
-The short version: **estimated reports are for spotting trends, financial and earnings reports are for accounting.** Never close your books on an estimate.
+> [!IMPORTANT]
+> **Estimated reports are for spotting trends. Financial and earnings reports are for accounting.** Never close your books on an estimate.
 
 ## Store commission at a glance
 
@@ -103,7 +116,8 @@ The short version: **estimated reports are for spotting trends, financial and ea
 | **Apple App Store** | 30% | 15% in the App Store Small Business Program, and on auto-renewable subscriptions after one year of paid service |
 | **Google Play** | Tiered by annual earnings and product type | Google changed its fee structure in 2026. Check [Google's current fee page](https://support.google.com/googleplay/android-developer/answer/16954621) for your market |
 
-Different terms can apply in some regions. Always confirm your rate with the store's own documentation. Guide 04 links to each one.
+> [!WARNING]
+> Different terms can apply in some regions. Always confirm your rate with the store's own documentation. [Guide 04](guides/04-store-commission.md) links to each one.
 
 ## Formula cheat sheet
 
@@ -136,6 +150,9 @@ Use one definition per metric across your whole team. These are the standard one
 
 A small, dependency-free Python script that reads your store report files and prints a clean daily summary.
 
+> [!NOTE]
+> **In development.** The tool is being built in the open. The output below shows what it will print. Watch or star this repository to see it land.
+
 ```bash
 git clone https://github.com/ScaleSensor/mobile-app-revenue-analytics.git
 cd mobile-app-revenue-analytics
@@ -159,7 +176,8 @@ Total                  567       -7       1,763.57
 - Converts each row to your currency at a rate you supply, per day
 - Prints a summary or writes a clean CSV for your spreadsheet
 
-**Your data stays on your machine.** The tool only reads local files. It makes no network calls and sends nothing anywhere. Read the source, it is short on purpose.
+> [!NOTE]
+> **Your data stays on your machine.** The tool only reads local files. It makes no network calls and sends nothing anywhere. Read the source, it is short on purpose.
 
 Requires Python 3.9 or newer. No packages to install.
 
@@ -182,8 +200,11 @@ mobile-app-revenue-analytics/
 │   └── revenue-cli/   Free open-source report reader (Python, no dependencies)
 ├── templates/         P&L sheet, reconciliation checklist, metric definitions
 ├── sample-data/       Invented example reports for practice
+├── assets/            Images used in this README
 ├── glossary.md        Every term in plain language
-└── CONTRIBUTING.md    How to suggest fixes and improvements
+├── CONTRIBUTING.md    How to suggest fixes and improvements
+├── LICENSE            MIT, for the code
+└── LICENSE-DOCS       CC BY 4.0, for the guides and templates
 ```
 
 ## Accuracy and sources

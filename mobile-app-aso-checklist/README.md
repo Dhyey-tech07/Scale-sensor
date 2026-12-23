@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Mobile App ASO Checklist, a free guide by Scale Sensor" width="100%" />
+<img src="assets/banner.svg" alt="Mobile App ASO Checklist, a free guide by Scale Sensor" width="100%" />
 
 # Mobile App ASO Checklist
 
@@ -13,7 +13,7 @@ Free checklists, guides, templates and an open-source listing checker for app de
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last reviewed](https://img.shields.io/badge/last%20reviewed-Dec%202026-informational.svg)](#accuracy-and-sources)
 
-[The checklist](#the-aso-checklist) · [Field limits](#field-limits-at-a-glance) · [Guides](#the-learning-path) · [Free tool](#free-tool-listing-checker) · [Templates](#templates)
+[Start here](#start-here) · [The checklist](#the-aso-checklist) · [Field limits](#field-limits-at-a-glance) · [Guides](#the-learning-path) · [Free tool](#free-tool-listing-checker) · [Templates](#templates)
 
 </div>
 
@@ -27,6 +27,7 @@ Most installs start with a search. If your app does not appear for the words peo
 
 This repository is a no-nonsense ASO checklist built on what Apple and Google actually publish, plus guides that explain the why behind each item. No growth hacks, no guesses.
 
+> [!TIP]
 > Part of the **Scale Sensor Learning series**: free, practical guides to growing an app business.
 
 ## Who this is for
@@ -47,6 +48,16 @@ This repository is a no-nonsense ASO checklist built on what Apple and Google ac
 - [x] Grow **ratings and reviews** the right way
 - [x] Measure and improve **store listing conversion**
 
+## Start here
+
+New to this topic? Three steps, about 15 minutes.
+
+| Step | Do this |
+|:---:|---|
+| **1** | Read the [field limits](#field-limits-at-a-glance) and check your current listing against them |
+| **2** | Work through the [full checklist](checklist.md) for one store |
+| **3** | Fix one item, and write it in the [listing change log](templates/listing-change-log.csv) |
+
 ## How the stores read your listing
 
 ```mermaid
@@ -63,7 +74,8 @@ flowchart LR
     end
 ```
 
-**The big difference:** on the App Store, search focuses on your **name, subtitle and hidden keyword field**. On Google Play there is no keyword field, so your **title and descriptions** do that job.
+> [!TIP]
+> **The big difference:** on the App Store, search focuses on your **name, subtitle and hidden keyword field**. On Google Play there is no keyword field, so your **title and descriptions** do that job.
 
 ## Field limits at a glance
 
@@ -77,11 +89,12 @@ flowchart LR
 | **Description** | 4,000 characters | 4,000 characters |
 | **Screenshots** | 1 to 10 per device size | 2 to 8 for phones (other device types vary) |
 
-Limits change from time to time. Always confirm in App Store Connect or Play Console before you publish.
+> [!WARNING]
+> Limits change from time to time. Always confirm in App Store Connect or Play Console before you publish.
 
 ## The ASO checklist
 
-Copy this into your project tracker and work through it before every listing update.
+Copy this into your project tracker and work through it before every listing update. A copy-ready version is in [checklist.md](checklist.md).
 
 ### 1. App title
 - [ ] Your **brand name** is in the title
@@ -155,6 +168,9 @@ Copy this into your project tracker and work through it before every listing upd
 
 A small, dependency-free Python script that checks your store listing against the published limits and common store rules, before you submit it.
 
+> [!NOTE]
+> **In development.** The tool is being built in the open. The output below shows what it will print. Watch or star this repository to see it land.
+
 ```bash
 git clone https://github.com/ScaleSensor/mobile-app-aso-checklist.git
 cd mobile-app-aso-checklist
@@ -167,7 +183,7 @@ Apple App Store listing check
   ✓ Subtitle            29 / 30 characters
   ✗ Keyword field       "photo,editor" repeats words already in your name
   ! Keyword field       spaces after commas waste 6 characters
-  ✓ Description         1,840 / 4,000 characters
+  ✓ Description         1,505 / 4,000 characters
 
 2 issues found. (sample listing, invented app)
 ```
@@ -179,7 +195,8 @@ Apple App Store listing check
 - Words that stores do not allow in titles, such as **ranking and price claims**
 - Mentions of **the other platform** in your listing
 
-**Your data stays on your machine.** The tool only reads a local file. It makes no network calls and sends nothing anywhere.
+> [!NOTE]
+> **Your data stays on your machine.** The tool only reads a local file. It makes no network calls and sends nothing anywhere.
 
 Requires Python 3.9 or newer. No packages to install.
 
@@ -202,10 +219,13 @@ mobile-app-aso-checklist/
 ├── guides/                Step-by-step guides, read in order (01 to 08)
 ├── tools/
 │   └── listing-checker/   Free open-source listing checker (Python, no dependencies)
-├── templates/             Keyword sheet, listing planner, screenshot storyboard
+├── templates/             Keyword sheet, listing planner, screenshot storyboard, change log
 ├── sample-data/           Invented listings for practice
+├── assets/                Images used in this README
 ├── glossary.md            Every term in plain language
-└── CONTRIBUTING.md        How to suggest fixes and improvements
+├── CONTRIBUTING.md        How to suggest fixes and improvements
+├── LICENSE                MIT, for the code
+└── LICENSE-DOCS           CC BY 4.0, for the checklist, guides and templates
 ```
 
 ## Accuracy and sources

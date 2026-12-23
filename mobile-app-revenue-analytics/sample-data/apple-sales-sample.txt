@@ -1,0 +1,11 @@
+Provider	Provider Country	SKU	Developer	Title	Version	Product Type Identifier	Units	Developer Proceeds	Begin Date	End Date	Customer Currency	Country Code	Currency of Proceeds	Apple Identifier	Customer Price	Promo Code	Parent Identifier	Subscription	Period
+APPLE	US	example.app	Example Studio	Example App	2.4	1F	38	0	11/01/2026	11/01/2026	USD	US	USD	1000000001	0				
+APPLE	US	example.pro.monthly	Example Studio	Example Pro Monthly		IAY	21	4.24	11/01/2026	11/01/2026	USD	US	USD	1000000002	4.99		example.app	Renewal	1 Month
+APPLE	US	example.pro.monthly	Example Studio	Example Pro Monthly		IAY	-1	4.24	11/01/2026	11/01/2026	USD	US	USD	1000000002	-4.99		example.app	Renewal	1 Month
+APPLE	US	example.pro.yearly	Example Studio	Example Pro Yearly		IAY	4	33.99	11/01/2026	11/01/2026	USD	US	USD	1000000003	39.99		example.app	New	1 Year
+APPLE	US	example.coins.100	Example Studio	100 Coins		IA1	17	1.69	11/01/2026	11/01/2026	USD	US	USD	1000000004	1.99		example.app		
+APPLE	US	example.pro.monthly	Example Studio	Example Pro Monthly		IAY	9	4.28	11/01/2026	11/01/2026	EUR	DE	EUR	1000000002	5.99		example.app	Renewal	1 Month
+APPLE	US	example.coins.100	Example Studio	100 Coins		IA1	6	1.71	11/01/2026	11/01/2026	EUR	DE	EUR	1000000004	2.39		example.app		
+APPLE	US	example.coins.100	Example Studio	100 Coins		IA1	-1	1.71	11/01/2026	11/01/2026	EUR	DE	EUR	1000000004	-2.39		example.app		
+APPLE	US	example.pro.monthly	Example Studio	Example Pro Monthly		IAY	5	618	11/01/2026	11/01/2026	JPY	JP	JPY	1000000002	800		example.app	Renewal	1 Month
+APPLE	US	example.app	Example Studio	Example App	2.4	1F	12	0	11/01/2026	11/01/2026	JPY	JP	JPY	1000000001	0				

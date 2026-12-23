@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="App Store Refund Management Guide, a free guide by Scale Sensor" width="100%" />
+<img src="assets/banner.svg" alt="App Store Refund Management Guide, a free guide by Scale Sensor" width="100%" />
 
 # App Store Refund Management Guide
 
@@ -13,7 +13,7 @@ Free guides, checklists, templates and an open-source reference project for app 
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last reviewed](https://img.shields.io/badge/last%20reviewed-Dec%202026-informational.svg)](#accuracy-and-sources)
 
-[Guides](#the-learning-path) · [Monitoring checklist](#refund-monitoring-checklist) · [Prevention](#refund-prevention-best-practices) · [Reference project](#free-reference-project-notification-receiver) · [Templates](#templates)
+[Start here](#start-here) · [Guides](#the-learning-path) · [Monitoring checklist](#refund-monitoring-checklist) · [Prevention](#refund-prevention-best-practices) · [Reference project](#free-reference-project-notification-receiver) · [Templates](#templates)
 
 </div>
 
@@ -27,6 +27,7 @@ A customer buys your subscription on Monday. On Thursday they ask Apple for a re
 
 This repository explains how refunds work on both stores, what you are allowed to do about them, and how to build a simple process to track and reduce them.
 
+> [!TIP]
 > Part of the **Scale Sensor Learning series**: free, practical guides to the money side of running an app business.
 
 ## Who this is for
@@ -46,6 +47,16 @@ This repository explains how refunds work on both stores, what you are allowed t
 - [x] Respond to Apple's **consumption requests** on time, with accurate data
 - [x] Calculate your **refund rate** with one consistent definition
 - [x] Run a **weekly refund review** and fix the causes behind recurring refunds
+
+## Start here
+
+New to this topic? Three steps, about 15 minutes.
+
+| Step | Do this |
+|:---:|---|
+| **1** | Read [guide 01: understanding app refunds](guides/01-understanding-refunds.md) |
+| **2** | Copy the [refund log](templates/refund-log-template.csv) and add last month's refunds |
+| **3** | Run the [weekly refund review](templates/weekly-refund-review.md) once |
 
 ## How a refund happens
 
@@ -79,7 +90,10 @@ When a customer asks Apple for a refund on an eligible purchase, Apple can send 
 - **Send accurate information.** How much of the purchase was used, whether it was delivered, and so on. Apple considers it, but Apple still decides.
 - **Responding is optional.** Apple can approve or decline with or without your data.
 
-Guide 03 walks through every field with examples. The golden rule: **honest, accurate data builds a fair outcome. Inaccurate data is a policy risk.**
+Guide 03 walks through every field with examples.
+
+> [!IMPORTANT]
+> **The golden rule:** honest, accurate data builds a fair outcome. Inaccurate data is a policy risk.
 
 ## New in 2026: Google Play chargeback reviews
 
@@ -87,7 +101,10 @@ Google Play now lets developers take part in some chargeback decisions.
 
 - When a chargeback needs developer review, Google sends a **pending refund review** real-time developer notification.
 - You can respond **within 24 hours** through the **Review Refund API**, with your refund preference and optional evidence such as delivery and consumption details.
-- Google says that for orders placed **after August 3, 2026**, chargeback costs are **shared between Google Play and developers**. Tracking chargebacks is now a direct cost question, not only a reporting one.
+- Google says that for orders placed **after August 3, 2026**, chargeback costs are **shared between Google Play and developers**.
+
+> [!WARNING]
+> Tracking chargebacks is now a direct cost question, not only a reporting one.
 
 Guide 04 covers the notification, the request fields and how to keep your evidence accurate.
 
@@ -144,7 +161,8 @@ Most refunds are not fraud. They are confusion, surprise or disappointment. Thes
 | **Revenue lost to refunds** | Sum of refunded amounts | Count it on the day the refund happened, not the purchase day |
 | **Refunds per 1,000 buyers** | Refunds ÷ Buyers × 1,000 | Easier to explain to a team than a small percentage |
 
-Pick count or money and stick with it. Mixing them makes trends meaningless.
+> [!TIP]
+> Pick count or money and stick with it. Mixing them makes trends meaningless.
 
 ## 7 refund mistakes that cost real money
 
@@ -159,6 +177,9 @@ Pick count or money and stick with it. Mixing them makes trends meaningless.
 ## Free reference project: notification receiver
 
 A small, open-source example server that shows the **correct pattern** for receiving store notifications. It is a learning project, not a product.
+
+> [!NOTE]
+> **In development.** The reference project is being built in the open. Watch or star this repository to see it land.
 
 ```bash
 git clone https://github.com/ScaleSensor/app-store-refund-management-guide.git
@@ -175,7 +196,8 @@ npm start
 - Replying quickly so the store does not retry needlessly
 - Logging refunds to a simple file you can open in a spreadsheet
 
-**It never stores real customer data in this repository.** Sample notifications are invented. Read the source, it is short on purpose.
+> [!NOTE]
+> **It never stores real customer data in this repository.** Sample notifications are invented. Read the source, it is short on purpose.
 
 ## Templates
 
@@ -196,8 +218,11 @@ app-store-refund-management-guide/
 │   └── notification-receiver/ Open-source reference server (Node.js)
 ├── templates/                 Refund log, weekly review, reason tracker
 ├── sample-data/               Invented notifications and reports for practice
+├── assets/                    Images used in this README
 ├── glossary.md                Every term in plain language
-└── CONTRIBUTING.md            How to suggest fixes and improvements
+├── CONTRIBUTING.md            How to suggest fixes and improvements
+├── LICENSE                    MIT, for the code
+└── LICENSE-DOCS               CC BY 4.0, for the guides and templates
 ```
 
 ## Accuracy and sources

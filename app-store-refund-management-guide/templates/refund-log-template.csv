@@ -1,0 +1,2 @@
+date,store,order_id,original_purchase_date,product,product_type,country,currency,amount_refunded,reason,outcome,access_revoked,notes
+2026-12-01,App Store,TX-1010,2026-11-28,Pro yearly,Subscription,US,USD,59.99,Didn't know it would renew,Refund approved,Yes,Example row with invented data. Delete it before use.

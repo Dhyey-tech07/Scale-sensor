@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="App Review Analysis Guide, a free guide by Scale Sensor" width="100%" />
+<img src="assets/banner.svg" alt="App Review Analysis Guide, a free guide by Scale Sensor" width="100%" />
 
 # App Review Analysis Guide
 
@@ -13,7 +13,7 @@ Free guides, templates, reply examples and an open-source review sorter for app 
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Last reviewed](https://img.shields.io/badge/last%20reviewed-Dec%202026-informational.svg)](#accuracy-and-sources)
 
-[Guides](#the-learning-path) · [Review categories](#a-simple-review-category-system) · [Reply best practices](#review-response-best-practices) · [Free tool](#free-tool-review-sorter) · [Templates](#templates)
+[Start here](#start-here) · [Guides](#the-learning-path) · [Review categories](#a-simple-review-category-system) · [Reply best practices](#review-response-best-practices) · [Free tool](#free-tool-review-sorter) · [Templates](#templates)
 
 </div>
 
@@ -27,6 +27,7 @@ Your reviews are the largest free user research study you will ever run. Every d
 
 This repository shows you how to read reviews systematically: sort them, find the recurring problems, catch bugs early, measure sentiment and reply in a way that wins users back.
 
+> [!TIP]
 > Part of the **Scale Sensor Learning series**: free, practical guides to growing an app business.
 
 ## Who this is for
@@ -46,6 +47,16 @@ This repository shows you how to read reviews systematically: sort them, find th
 - [x] Spot **bugs** in reviews and link them to a specific app version
 - [x] Measure **customer sentiment** over time, not just the star rating
 - [x] Write **replies** that follow store rules and turn critics into fans
+
+## Start here
+
+New to this topic? Three steps, about 15 minutes.
+
+| Step | Do this |
+|:---:|---|
+| **1** | Read [guide 02: how to analyze negative reviews](guides/02-negative-reviews.md) |
+| **2** | Tag ten reviews from the [practice file](sample-data/reviews-sample.csv) using the [tagging sheet](templates/review-tagging-template.csv) |
+| **3** | Reply to one of them with help from the [reply examples](templates/reply-examples.md) |
 
 ## The review loop
 
@@ -88,11 +99,13 @@ Start with a small set of categories. You can always split them later. These are
 | **Feature request** | "please add", "wish it had", "would be great if" | Product |
 | **Praise** | "love it", "best app", "works great" | Marketing and the team |
 
-**Tip:** tag each review with the **app version** it mentions. A category that jumps right after a release is almost always a bug.
+> [!TIP]
+> Tag each review with the **app version** it mentions. A category that jumps right after a release is almost always a bug.
 
 ## Sentiment: read the text, not just the stars
 
-Stars and text often disagree. A 5 star review that says "great app but it crashes on startup" is a bug report. A 1 star review that says "love it!" is probably a mis-tap.
+> [!IMPORTANT]
+> Stars and text often disagree. A 5 star review that says "great app but it crashes on startup" is a bug report. A 1 star review that says "love it!" is probably a mis-tap.
 
 | Signal | What it tells you |
 |---|---|
@@ -142,6 +155,9 @@ Stars and text often disagree. A 5 star review that says "great app but it crash
 
 A small, dependency-free Python script that reads an exported reviews file and sorts every review into categories you control.
 
+> [!NOTE]
+> **In development.** The tool is being built in the open. The output below shows what it will print. Watch or star this repository to see it land.
+
 ```bash
 git clone https://github.com/ScaleSensor/app-review-analysis-guide.git
 cd app-review-analysis-guide
@@ -167,7 +183,8 @@ Total                  149    100%        3.1
 - Shows counts, share and average stars per category
 - Lists the top reviews in each category so you can read them
 
-**Your data stays on your machine.** The tool only reads local files. It makes no network calls and sends nothing anywhere.
+> [!NOTE]
+> **Your data stays on your machine.** The tool only reads local files. It makes no network calls and sends nothing anywhere.
 
 Requires Python 3.9 or newer. No packages to install.
 
@@ -189,10 +206,13 @@ app-review-analysis-guide/
 ├── guides/              Step-by-step guides, read in order (01 to 08)
 ├── tools/
 │   └── review-sorter/   Free open-source review sorter (Python, no dependencies)
-├── templates/           Tagging sheet, reply examples, weekly report
+├── templates/           Tagging sheet, reply examples, weekly report, category rules
 ├── sample-data/         Invented reviews for practice
+├── assets/              Images used in this README
 ├── glossary.md          Every term in plain language
-└── CONTRIBUTING.md      How to suggest fixes and improvements
+├── CONTRIBUTING.md      How to suggest fixes and improvements
+├── LICENSE              MIT, for the code
+└── LICENSE-DOCS         CC BY 4.0, for the guides and templates
 ```
 
 ## Accuracy and sources
