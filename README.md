@@ -1,75 +1,91 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+  <img align="right" width="320" src="assets/how-it-works-light.svg" alt="Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor.">
+</picture>
 
-# Scale Sensor Learning Series
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/scalesensor-logo-light.svg">
+  <img src="assets/brand/scalesensor-logo-dark.svg" alt="Scale Sensor" height="44">
+</picture>
 
-**Free, practical tutorials for the money side of running an app business.**
+Every purchase, refund, review, install and rank, in one place. **Scale Sensor** is the platform that counts, protects and grows what your iOS and Android apps earn: one account, one bill and one console over a set of Sensors, each built for one job.
 
-Step-by-step guides, worked examples, exercises and ready-to-use templates for App Store and Google Play developers.
+New to Scale Sensor? [Start free](https://scalesensor.com?utm_source=github&utm_medium=readme) with an email code. No card, no SDK, no app update.
 
-[Revenue](educational-repos/revenue-sensor) · [Refunds](educational-repos/refund-sensor) · [Reviews](educational-repos/ai-review-sensor) · [ASO](educational-repos/aso-sensor)
+[Website](https://scalesensor.com?utm_source=github&utm_medium=readme) ·
+[Pricing](https://scalesensor.com/pricing?utm_source=github&utm_medium=readme) ·
+[Docs](https://scalesensor.com/docs?utm_source=github&utm_medium=readme) ·
+[Changelog](https://scalesensor.com/changelog?utm_source=github&utm_medium=readme) ·
+[MCP server](https://scalesensor.com/mcp?utm_source=github&utm_medium=readme) ·
+[Blog](https://scalesensor.com/blog?utm_source=github&utm_medium=readme)
 
-</div>
+<br clear="right" />
 
----
+## Sensors
 
-## Pick a topic
+Each Sensor answers one money question. Turn on the ones you need, from the same account.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="educational-repos/revenue-sensor"><img src="educational-repos/revenue-sensor/assets/banner.svg" alt="Mobile App Revenue Analytics" width="100%"/></a>
-      <h3><a href="educational-repos/revenue-sensor">Mobile App Revenue Analytics</a></h3>
-      <p>Read store revenue the right way: customer price, after tax and payout. Track both stores in one sheet and calculate real ad profitability.</p>
-      <p><strong>5 tutorials</strong> · 4 templates</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="educational-repos/refund-sensor"><img src="educational-repos/refund-sensor/assets/banner.svg" alt="App Store Refund Management Guide" width="100%"/></a>
-      <h3><a href="educational-repos/refund-sensor">App Store Refund Management</a></h3>
-      <p>How App Store refunds and Google Play chargebacks really work, how to monitor every one, and how to prevent the avoidable ones.</p>
-      <p><strong>5 tutorials</strong> · 3 templates</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="educational-repos/ai-review-sensor"><img src="educational-repos/ai-review-sensor/assets/banner.svg" alt="App Review Analysis Guide" width="100%"/></a>
-      <h3><a href="educational-repos/ai-review-sensor">App Review Analysis</a></h3>
-      <p>Turn App Store and Google Play reviews into bug reports, product decisions and replies that win users back.</p>
-      <p><strong>5 tutorials</strong> · 4 templates</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="educational-repos/aso-sensor"><img src="educational-repos/aso-sensor/assets/banner.svg" alt="Mobile App ASO Checklist" width="100%"/></a>
-      <h3><a href="educational-repos/aso-sensor">Mobile App ASO Checklist</a></h3>
-      <p>Get found in search and chosen on the page: titles, keywords, Apple's 100-byte keyword field, screenshots and testing.</p>
-      <p><strong>5 tutorials</strong> · 4 templates</p>
-    </td>
-  </tr>
-</table>
+| | Sensor | What it does | Status | Free guide |
+|:-:|---|---|---|---|
+| <img src="assets/brand/revenue.svg" width="28" alt=""> | **[Revenue Sensor](https://scalesensor.com/revenue-sensor?utm_source=github&utm_medium=readme)** | Brings ad spend and store revenue together, so you see true ROAS and real profit for every app. | Live · free plan | [Mobile App Revenue Analytics](educational-repos/revenue-sensor) |
+| <img src="assets/brand/refund.svg" width="28" alt=""> | **[Refund Sensor](https://scalesensor.com/refund-sensor?utm_source=github&utm_medium=readme)** | Answers every Apple refund request with real transaction evidence, before Apple's deadline. | Live for the App Store | [App Store Refund Management](educational-repos/refund-sensor) |
+| <img src="assets/brand/aireview.svg" width="28" alt=""> | **[AI Review Sensor](https://scalesensor.com/ai-review-sensor?utm_source=github&utm_medium=readme)** | One inbox for App Store, Google Play and Google Business Profile reviews, with replies in your brand voice. | Live · free plan | [App Review Analysis](educational-repos/ai-review-sensor) |
+| <img src="assets/brand/aso.svg" width="28" alt=""> | **[ASO Sensor](https://scalesensor.com/aso-sensor?utm_source=github&utm_medium=readme)** | Tracks keyword ranks, competitors and listing changes, and shows which changes worked. | Live · free on every account | [Mobile App ASO Checklist](educational-repos/aso-sensor) |
 
-## What every tutorial gives you
+## How it works
 
-| | |
+1. **Sign in** with a code sent to your email. There is no password.
+2. **Connect** App Store Connect, Google Play Console and your ad accounts, each on its own sign-in screen or with a key you create. Nothing ships in your app.
+3. **Open any Sensor** from one console. Your team, your plan and your bill are shared across all of them.
+
+Every connection reads through the platform's own published API. Scale Sensor cannot close an account, remove an app or change an ad budget.
+
+## Built into the platform
+
+| Feature | What it does |
 |---|---|
-| **Step by step** | Numbered steps that say what to do, why, and what "done" looks like |
-| **Worked example** | A realistic example with the math written out, using invented numbers |
-| **Try it yourself** | A short exercise with the answer hidden until you click |
-| **Checklist** | A task list you can copy into your own notes |
-| **Official sources** | Links to the Apple and Google pages each tutorial is based on |
+| **[Ask Sena](https://scalesensor.com/platform/ask?utm_source=github&utm_medium=readme)** | Ask a question in plain English. Sena reads your Sensors, and every answer names the Sensors it read. On every plan. |
+| **Monthly Performance Report** | A PDF emailed to the workspace owner on the 1st of every month, covering Revenue, Refund and AI Review Sensor. On every plan. |
+| **Team roles** | Invite teammates as Manager, Sales & Marketing or Developer, with full or custom access and an optional end date. |
+| **One bill** | Free, Starter and Pro plans. Revenue, Refund and AI Review Sensor together on the same plan are sold as the Suite. Yearly billing is 20% off. |
 
-## Start here
+## Build with AI agents
 
-1. Open the topic you care about most from the cards above.
-2. Read the overview, then work through the tutorials in order.
-3. Copy the templates and use them with your own numbers.
+Use your Scale Sensor data from the AI tools you already work in.
 
-> [!NOTE]
-> All example data in these tutorials is invented. Store rules change, so every tutorial links to the official page it is based on and carries a "Last reviewed" date.
+| Tool | What it does |
+|---|---|
+| [MCP server](https://scalesensor.com/mcp?utm_source=github&utm_medium=readme) | Connect Claude, ChatGPT, Perplexity, Claude Code, Codex, Cursor or VS Code to your Sensors. Read-only, except reporting spam reviews in AI Review Sensor. |
+| [llms.txt](https://scalesensor.com/llms.txt?utm_source=github&utm_medium=readme) | A plain-text summary of Scale Sensor for agents and AI search. |
+
+## Free guides
+
+Practical, vendor-neutral tutorials for the money side of running an app. No sign-up. Every fact links to the official Apple or Google page.
+
+| Guide | You will learn to | Inside |
+|---|---|---|
+| **[Mobile App Revenue Analytics](educational-repos/revenue-sensor)** | Read store revenue three ways, track both stores in one sheet and calculate real ad profitability | 5 tutorials · 4 templates |
+| **[App Store Refund Management](educational-repos/refund-sensor)** | Follow a refund through each store, answer Apple's refund requests correctly and measure your refund rate | 5 tutorials · 3 templates |
+| **[App Review Analysis](educational-repos/ai-review-sensor)** | Collect reviews, tag them, find bugs, reply well and send a weekly review report | 5 tutorials · 4 templates |
+| **[Mobile App ASO Checklist](educational-repos/aso-sensor)** | Write titles and subtitles, research keywords, fill Apple's keyword field and test screenshots | 5 tutorials · 4 templates |
+
+## Security and privacy
+
+- Store and ad keys are encrypted at rest and never shown again, not even to you.
+- Each Sensor keeps its own database. Card details never reach Scale Sensor: payments go through Paddle.
+- Scale Sensor does not train AI models on your data.
+
+Read more on the [security page](https://scalesensor.com/security?utm_source=github&utm_medium=readme).
+
+## Get help
+
+- Read the [docs](https://scalesensor.com/docs?utm_source=github&utm_medium=readme) or the [help center](https://scalesensor.com/help?utm_source=github&utm_medium=readme)
+- Found a mistake in a guide? Open an issue in this repository
+- Account or billing question: email [hello@scalesensor.com](mailto:hello@scalesensor.com)
+- Security report: see [security.txt](https://scalesensor.com/.well-known/security.txt)
+
+Follow us on [LinkedIn](https://www.linkedin.com/company/scalesensor/), [X](https://x.com/ScaleSensor) and [YouTube](https://www.youtube.com/@ScaleSensor).
 
 ---
 
-<div align="center">
-
-Made by the team at **[Scale Sensor](https://scalesensor.com/?utm_source=github&utm_medium=readme&utm_campaign=learning-series)**: one platform for the whole app business.
-
-<sub>App Store and Apple are trademarks of Apple Inc. Google Play is a trademark of Google LLC. This project is not affiliated with or endorsed by Apple or Google. Nothing here is financial, tax or legal advice.</sub>
-
-</div>
+<sub>App Store and Apple are trademarks of Apple Inc. Google Play is a trademark of Google LLC. Other product names belong to their owners. The guides here are independent and not endorsed by Apple or Google.</sub>

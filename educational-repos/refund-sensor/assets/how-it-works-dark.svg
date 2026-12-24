@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="640" height="512" role="img" aria-label="Diagram: Apple refund notifications flow into Refund Sensor, which answers them and reports what was saved."><title>Diagram: Apple refund notifications flow into Refund Sensor, which answers them and reports what was saved.</title><rect width="640" height="512" rx="20" fill="#0d1117"/><text x="320.0" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#9198a1" text-anchor="middle">CONNECTS TO</text><rect x="195.0" y="58" width="250" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="320.0" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#f0f3f6" text-anchor="middle">App Store Server Notifications</text><rect x="135.5" y="102" width="176" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="223.5" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#f0f3f6" text-anchor="middle">App Store Server API</text><rect x="321.5" y="102" width="183" height="34" rx="17" fill="#161b22" stroke="#30363d"/><text x="413.0" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#f0f3f6" text-anchor="middle">App Store Connect API</text><line x1="320.0" y1="150" x2="320.0" y2="177" stroke="#6e7681" stroke-width="2"/><path d="M314.0 176 L320.0 186 L326.0 176 Z" fill="#6e7681"/><rect x="150" y="192" width="340" height="84" rx="18" fill="#161b22" stroke="#22C55F" stroke-width="2"/><svg x="176" y="210" width="48" height="48" viewBox="102.38 86.5 307.25 339" preserveAspectRatio="xMidYMid meet"><g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g clip-path="url(#sclip0_2584_2)">
+<g>
+<g>
+<mask id="smask0_2584_2" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+<g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 0H512V512H0V0ZM86.809 235.708L159.413 277.625L149.634 294.562L77.031 252.644L86.809 235.708ZM362.366 217.438L434.969 259.356L425.191 276.292L352.587 234.375L362.366 217.438ZM275.787 144.604L348.391 102.686L358.169 119.623L285.566 161.54L275.787 144.604ZM153.831 392.377L226.434 350.46L236.213 367.396L163.609 409.314L153.831 392.377Z" fill="white"></path>
+</g>
+</mask>
+<g mask="url(#smask0_2584_2)">
+<g>
+<path d="M238.312 107.12C243.69 104.015 249.791 102.38 256.001 102.38C262.211 102.38 268.312 104.015 273.69 107.12L376.09 166.241C381.468 169.346 385.934 173.812 389.039 179.19C392.144 184.568 393.779 190.669 393.779 196.879V315.121C393.779 321.331 392.144 327.431 389.039 332.809C385.934 338.188 381.468 342.654 376.09 345.759L273.69 404.88C268.312 407.985 262.211 409.619 256.001 409.619C249.791 409.619 243.69 407.985 238.312 404.88L135.912 345.759C130.534 342.654 126.068 338.188 122.962 332.809C119.857 327.431 118.223 321.331 118.223 315.121V196.879C118.223 190.669 119.857 184.568 122.962 179.19C126.068 173.812 130.534 169.346 135.912 166.241L238.312 107.12Z" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+</g>
+</g>
+<g>
+<path d="M118.223 235.574L153.601 256" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M393.776 276.426L358.398 256" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+<g>
+<path d="M220.985 299.289H272.185C281.568 299.289 290.566 295.562 297.201 288.927C303.835 282.293 307.563 273.294 307.563 263.911C307.563 254.528 303.835 245.53 297.201 238.895C290.566 232.261 281.568 228.533 272.185 228.533H209.258" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M182.672 228.533L212.552 201.506V255.559L182.672 228.533Z" fill="#22C55F" stroke="#22C55F" stroke-width="9.233" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="sclip0_2584_2">
+<rect width="512" height="512" fill="white"></rect>
+</clipPath>
+</defs></svg><text x="240" y="243" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f0f3f6" text-anchor="start">Refund Sensor</text><line x1="320.0" y1="280" x2="320.0" y2="307" stroke="#6e7681" stroke-width="2"/><path d="M314.0 306 L320.0 316 L326.0 306 Z" fill="#6e7681"/><text x="320.0" y="326" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#9198a1" text-anchor="middle">YOU GET</text><rect x="100.0" y="342" width="440" height="40" rx="12" fill="#161b22" stroke="#30363d"/><circle cx="122.0" cy="362" r="5" fill="#22C55F"/><text x="140.0" y="367" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f0f3f6" text-anchor="start">Every refund request answered in time</text><rect x="100.0" y="392" width="440" height="40" rx="12" fill="#161b22" stroke="#30363d"/><circle cx="122.0" cy="412" r="5" fill="#22C55F"/><text x="140.0" y="417" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f0f3f6" text-anchor="start">Money saved and success rate</text><rect x="100.0" y="442" width="440" height="40" rx="12" fill="#161b22" stroke="#30363d"/><circle cx="122.0" cy="462" r="5" fill="#22C55F"/><text x="140.0" y="467" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#f0f3f6" text-anchor="start">Why customers refund</text></svg>

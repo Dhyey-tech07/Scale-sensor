@@ -1,22 +1,24 @@
-# Educational guides
+# Sensors and free guides
 
-One folder per topic. Each one has an overview, five step-by-step tutorials and ready-to-use templates.
+One folder per Sensor. Each folder has a short page about the Sensor, step-by-step tutorials in `docs/` and ready-to-use templates in `templates/`.
 
-| Topic | What you will learn | Start here |
-|---|---|---|
-| [revenue-sensor](revenue-sensor) | Read store revenue, track both stores, calculate ad profitability, organize weekly app data | [Overview](revenue-sensor/README.md) · [Tutorials](revenue-sensor/docs/README.md) |
-| [refund-sensor](refund-sensor) | How refunds and chargebacks work, monitoring them, Apple consumption requests, reducing your refund rate | [Overview](refund-sensor/README.md) · [Tutorials](refund-sensor/docs/README.md) |
-| [ai-review-sensor](ai-review-sensor) | Collecting reviews, analyzing them, finding bugs, replying well, a weekly review report | [Overview](ai-review-sensor/README.md) · [Tutorials](ai-review-sensor/docs/README.md) |
-| [aso-sensor](aso-sensor) | Titles, keyword research, Apple's keyword field, screenshots, measuring listing changes | [Overview](aso-sensor/README.md) · [Tutorials](aso-sensor/docs/README.md) |
+| | Sensor | Guide | Inside |
+|:-:|---|---|---|
+| <img src="../assets/brand/revenue.svg" width="24" alt=""> | [Revenue Sensor](revenue-sensor) | Mobile App Revenue Analytics | 5 tutorials · 4 templates |
+| <img src="../assets/brand/refund.svg" width="24" alt=""> | [Refund Sensor](refund-sensor) | App Store Refund Management | 5 tutorials · 3 templates |
+| <img src="../assets/brand/aireview.svg" width="24" alt=""> | [AI Review Sensor](ai-review-sensor) | App Review Analysis | 5 tutorials · 4 templates |
+| <img src="../assets/brand/aso.svg" width="24" alt=""> | [ASO Sensor](aso-sensor) | Mobile App ASO Checklist | 5 tutorials · 4 templates |
 
-Each topic folder looks like this:
-
-```text
-<topic>/
-├── README.md     Overview: the key ideas on one page
-├── docs/         Five step-by-step tutorials, read in order
-├── templates/    Ready-to-use sheets and checklists
-└── assets/       The banner image
+```
+educational-repos/
+├── revenue-sensor/
+├── refund-sensor/
+├── ai-review-sensor/
+└── aso-sensor/
+    ├── README.md     the Sensor and its guide
+    ├── assets/       diagrams
+    ├── docs/         5 tutorials
+    └── templates/    sheets and checklists
 ```
 
-[← Back to the home page](../README.md)
+[← Back to Scale Sensor](../README.md)
