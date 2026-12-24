@@ -21,8 +21,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img src="assets/how-it-works-light.svg" alt="Diagram: reviews from the App Store, Google Play and Google Business Profile flow into AI Review Sensor." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Diagram: reviews from the App Store, Google Play and Google Business Profile flow into AI Review Sensor." width="100%">
 </picture>
 
 </div>

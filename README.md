@@ -26,8 +26,8 @@ One account, one bill and one console for iOS and Android app teams.
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img src="assets/how-it-works-light.svg" alt="Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor." width="100%">
 </picture>
 
 </div>

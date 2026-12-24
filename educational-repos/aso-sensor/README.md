@@ -19,8 +19,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img src="assets/how-it-works-light.svg" alt="Diagram: App Store and Google Play data flow into ASO Sensor, which tracks ranks, competitors and impact." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Diagram: App Store and Google Play data flow into ASO Sensor, which tracks ranks, competitors and impact." width="100%">
 </picture>
 
 </div>
