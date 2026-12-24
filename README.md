@@ -25,12 +25,12 @@ New to Scale Sensor? [Start free](https://scalesensor.com?utm_source=github&utm_
 
 Each Sensor answers one money question. Turn on the ones you need, from the same account.
 
-| | Sensor | What it does | Status | Free guide |
-|:-:|---|---|---|---|
-| <img src="assets/brand/revenue.svg" width="28" alt=""> | **[Revenue Sensor](https://scalesensor.com/revenue-sensor?utm_source=github&utm_medium=readme)** | Brings ad spend and store revenue together, so you see true ROAS and real profit for every app. | Live · free plan | [Mobile App Revenue Analytics](educational-repos/revenue-sensor) |
-| <img src="assets/brand/refund.svg" width="28" alt=""> | **[Refund Sensor](https://scalesensor.com/refund-sensor?utm_source=github&utm_medium=readme)** | Answers every Apple refund request with real transaction evidence, before Apple's deadline. | Live for the App Store | [App Store Refund Management](educational-repos/refund-sensor) |
-| <img src="assets/brand/aireview.svg" width="28" alt=""> | **[AI Review Sensor](https://scalesensor.com/ai-review-sensor?utm_source=github&utm_medium=readme)** | One inbox for App Store, Google Play and Google Business Profile reviews, with replies in your brand voice. | Live · free plan | [App Review Analysis](educational-repos/ai-review-sensor) |
-| <img src="assets/brand/aso.svg" width="28" alt=""> | **[ASO Sensor](https://scalesensor.com/aso-sensor?utm_source=github&utm_medium=readme)** | Tracks keyword ranks, competitors and listing changes, and shows which changes worked. | Live · free on every account | [Mobile App ASO Checklist](educational-repos/aso-sensor) |
+| Sensor | What it does | Status | Free guide |
+|---|---|---|---|
+| <img src="assets/brand/revenue.svg" width="28" alt=""><br>**[Revenue Sensor](https://scalesensor.com/revenue-sensor?utm_source=github&utm_medium=readme)** | Brings ad spend and store revenue together, so you see true ROAS and real profit for every app. | Live · free plan | [Mobile App Revenue Analytics](educational-repos/revenue-sensor) |
+| <img src="assets/brand/refund.svg" width="28" alt=""><br>**[Refund Sensor](https://scalesensor.com/refund-sensor?utm_source=github&utm_medium=readme)** | Answers every Apple refund request with real transaction evidence, before Apple's deadline. | Live for the App Store | [App Store Refund Management](educational-repos/refund-sensor) |
+| <img src="assets/brand/aireview.svg" width="28" alt=""><br>**[AI Review Sensor](https://scalesensor.com/ai-review-sensor?utm_source=github&utm_medium=readme)** | One inbox for App Store, Google Play and Google Business Profile reviews, with replies in your brand voice. | Live · free plan | [App Review Analysis](educational-repos/ai-review-sensor) |
+| <img src="assets/brand/aso.svg" width="28" alt=""><br>**[ASO Sensor](https://scalesensor.com/aso-sensor?utm_source=github&utm_medium=readme)** | Tracks keyword ranks, competitors and listing changes, and shows which changes worked. | Live · free on every account | [Mobile App ASO Checklist](educational-repos/aso-sensor) |
 
 ## How it works
 
