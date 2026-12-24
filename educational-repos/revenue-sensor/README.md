@@ -79,6 +79,10 @@ New here? Start with [The three revenue numbers: customer paid, after tax, payou
 | [`month-end-checklist.md`](templates/month-end-checklist.md) | Close the month and match store reports to payouts |
 | [`weekly-app-metrics.csv`](templates/weekly-app-metrics.csv) | Track one row per week, per app and store |
 
+### Free tool
+
+**[App Revenue & Profit Calculator](../../free-tools/revenue-calculator)**: Turn what customers paid into real profit after tax, App Store and Google Play commission, refunds, ad spend and costs. [Open it in your browser](https://dhyey-tech07.github.io/Scale-sensor/free-tools/revenue-calculator/).
+
 ## Part of Scale Sensor
 
 Revenue Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Refund Sensor](../refund-sensor) · [AI Review Sensor](../ai-review-sensor) · [ASO Sensor](../aso-sensor).

@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free ASO Listing Checker and Checklist for App Store and Google Play · Scale Sensor</title>
+<meta name="description" content="Free ASO tool. Check your app name, subtitle, keyword field and descriptions against App Store and Google Play limits and rules as you type, then work through a 25-point ASO checklist. No signup.">
+<link rel="stylesheet" href="../assets/tools.css">
+<style>
+  .count { font: 600 12px var(--mono); color: var(--ink-3); margin-left: auto; }
+  .count.over { color: var(--coral); } .count.near { color: var(--amber); }
+  .meter { height: 4px; border-radius: 2px; background: var(--paper); margin-top: 6px; overflow: hidden; }
+  .meter div { height: 100%; background: var(--indigo); transition: width .15s; }
+  .meter div.over { background: var(--coral); }
+  .checks { display: grid; gap: 8px; margin-top: 14px; }
+  .chk { display: grid; grid-template-columns: 26px 1fr; gap: 10px; font-size: 13.5px; color: var(--ink-2); padding: 10px 12px; border-radius: 10px; background: var(--paper); }
+  .chk .ic { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; background: var(--white); }
+  .chk .ic svg.i { width: 15px; height: 15px; stroke-width: 2.2; }
+  .chk.error { background: var(--coral-soft); } .chk.error .ic { color: var(--coral); }
+  .chk.warn { background: var(--amber-soft); } .chk.warn .ic { color: var(--amber); }
+  .chk.ok { background: var(--mint-soft); } .chk.ok .ic { color: var(--mint); }
+  .chk.info .ic { color: var(--indigo-ink); }
+  .chk .where { font: 600 11px var(--body); letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 1px; }
+  .chk .msg { color: var(--ink); }
+  .tally { display: flex; gap: 8px; flex-wrap: wrap; }
+  .ring { width: 74px; height: 74px; position: relative; flex: none; }
+  .ring svg { transform: rotate(-90deg); }
+  .ring b { position: absolute; inset: 0; display: grid; place-items: center; font: 700 17px var(--display); }
+  .cl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 16px; }
+  .cl-group { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+  .cl-group h3 { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .cl-item { display: grid; grid-template-columns: 22px 1fr; gap: 10px; padding: 10px 0; border-top: 1px solid var(--line); cursor: pointer; }
+  .cl-item:first-of-type { border-top: 0; }
+  .cl-item input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--indigo); cursor: pointer; }
+  .cl-item .t { font-size: 14.5px; color: var(--ink); }
+  .cl-item .why { font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+  .cl-item.done .t { color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--line-2); }
+  .head-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="9" cy="6.5" rx="6" ry="2.8"/><path d="M3 6.5v4.5c0 1.6 2.7 2.8 6 2.8s6-1.2 6-2.8V6.5"/><path d="M3 11v4.5c0 1.6 2.7 2.8 6 2.8 1 0 2-.1 2.8-.3"/><ellipse cx="16.5" cy="15" rx="4.5" ry="2.2"/><path d="M12 15v3.2c0 1.2 2 2.2 4.5 2.2s4.5-1 4.5-2.2V15"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M5 16l5-5 4 3 6-7"/><path d="M15 7h5v5"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5v-15"/><path d="M8 7h8"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.2v.1"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V5M7 10l5-5 5 5M5 20h14"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol><symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol><symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5l12 7.5-12 7.5z"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4.5V11h-6.5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.1M4.5 12h.1M4.5 18h.1"/></symbol><symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></symbol><symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.1M12 12h.1M16 12h.1M8 16h.1M12 16h.1M16 16h.1"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l9 9-8 8z"/><path d="M7.5 7.5h.1"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol><symbol id="i-type" viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol></svg>
+<header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/></svg></span>Scale Sensor <small>Free tools</small></a><nav class="site-nav" aria-label="Tools"><a href="../index.html">All tools</a><a class="hide-sm" href="../revenue-calculator/index.html">Revenue</a><a class="hide-sm" href="../ad-spend-calculator/index.html">Ad spend</a><a class="hide-sm" href="../review-analyzer/index.html">Reviews</a><a class="hide-sm" href="../refund-tracker/index.html">Refunds</a><a class="hide-sm on" href="../aso-checklist/index.html">ASO</a></nav></div></header>
+<main class="wrap">
+  <section class="page-head">
+    <div class="crumb"><a href="../index.html">Free tools</a> / ASO Listing Checker &amp; Checklist</div>
+    <div class="kicker"><span class="dot"></span>Checker + checklist</div>
+    <h1>Is my store listing working for me?</h1>
+    <p class="lead">Paste your listing and see as you type whether it <b>fits the limits, wastes keyword space or breaks a store rule</b>. Then work through the checklist: titles, keywords, screenshots, ratings, localization and measurement.</p>
+    <ol class="flow"><li><b>Paste your listing</b></li><li><b>Fix what is flagged</b></li><li><b>Work through the checklist</b></li></ol>
+    <div class="trust"><span><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg> Your listing is saved only in this browser.</span></div>
+  </section>
+
+  <div class="layout">
+    <section class="panel" aria-labelledby="s1">
+      <div class="panel-head">
+        <div class="title"><span class="step">1</span><div><h2 id="s1">Your store listing</h2><p>Pick a store, then paste each field.</p></div></div>
+        <div class="seg" role="tablist" aria-label="Store"><button class="on" data-store="apple" type="button"><svg class="i " aria-hidden="true"><use href="#i-bag"/></svg> App Store</button><button data-store="google" type="button"><svg class="i " aria-hidden="true"><use href="#i-play"/></svg> Google Play</button></div>
+      </div>
+      <div id="fields-apple"><div data-f="a_name"></div><div data-f="a_sub"></div><div data-f="a_kw"></div><div data-f="a_promo"></div><div data-f="a_desc"></div></div>
+      <div id="fields-google" hidden><div data-f="g_title"></div><div data-f="g_short"></div><div data-f="g_desc"></div></div>
+      <div class="actions no-print" style="margin-top:16px"><button class="btn sm" id="example" type="button"><svg class="i " aria-hidden="true"><use href="#i-refresh"/></svg> Try an example listing</button><button class="btn sm quiet" id="clear" type="button"><svg class="i " aria-hidden="true"><use href="#i-trash"/></svg> Clear</button></div>
+    </section>
+
+    <aside class="sticky" aria-labelledby="s2">
+      <div class="statement">
+        <div class="statement-top"><span id="s2">Listing check</span><span id="storeLabel">App Store</span></div>
+        <div class="answer"><div class="big" id="big">-</div><p id="answerText">-</p><div class="tally" id="tally" style="margin-top:10px"></div></div>
+        <div class="checks" id="checks"></div>
+        <div class="statement-foot">Checks follow Apple's and Google's published limits and metadata rules. Passing them does not guarantee approval or ranking.</div>
+      </div>
+    </aside>
+  </div>
+
+  <section class="block" aria-labelledby="s3">
+    <div class="head-row">
+      <div class="title" style="display:flex;gap:12px;align-items:center"><span class="step">2</span><div><h2 id="s3">The ASO checklist</h2><p class="small" style="margin:2px 0 0">25 checks in 7 areas. Tick them as you go. Progress is saved in this browser.</p></div></div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div class="ring"><svg width="74" height="74" viewBox="0 0 74 74"><circle cx="37" cy="37" r="30" fill="none" stroke="#e3e6ef" stroke-width="8"/><circle id="ringArc" cx="37" cy="37" r="30" fill="none" stroke="#4f47e3" stroke-width="8" stroke-linecap="round" stroke-dasharray="188.5" stroke-dashoffset="188.5"/></svg><b id="ringPct">0%</b></div>
+        <div class="actions no-print"><button class="btn sm" id="copyReport" type="button"><svg class="i " aria-hidden="true"><use href="#i-file"/></svg> Copy report</button><button class="btn sm quiet" id="resetCl" type="button">Reset</button></div>
+      </div>
+    </div>
+    <div class="cl-grid" id="cl"></div>
+  </section>
+
+  <section class="block">
+    <div class="block-head"><h2>Store limits at a glance</h2></div>
+    <div class="table-wrap"><table class="t">
+      <thead><tr><th>Field</th><th>App Store</th><th>Google Play</th></tr></thead>
+      <tbody>
+        <tr><td><b>Name / title</b></td><td>30 characters</td><td>30 characters</td></tr>
+        <tr><td><b>Subtitle / short description</b></td><td>Subtitle: 30 characters</td><td>Short description: 80 characters</td></tr>
+        <tr><td><b>Keywords</b></td><td>Keyword field: 100 bytes, comma separated</td><td>No keyword field. Google reads your title and descriptions</td></tr>
+        <tr><td><b>Promotional text</b></td><td>170 characters, can change without a new version</td><td>Not available</td></tr>
+        <tr><td><b>Description</b></td><td>4,000 characters</td><td>Full description: 4,000 characters</td></tr>
+        <tr><td><b>Screenshots</b></td><td>1 to 10 per device size</td><td>2 to 8 for phones (other device types vary)</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="block">
+    <div class="block-head"><h2>Questions</h2></div>
+    <div class="faq">
+      <details open><summary>Why does Apple's keyword field count bytes, not characters?</summary><div class="a">Apple limits the keyword field to 100 bytes. Plain English letters take 1 byte each, but accented letters and many other scripts take 2 or 3 bytes, so a Japanese or Hindi keyword list fits far fewer characters than an English one. This tool counts bytes for that field.</div></details>
+      <details><summary>Why shouldn't I repeat words from my name in the keyword field?</summary><div class="a">Apple already indexes the words in your app name and subtitle. Repeating them in the keyword field spends bytes on words you are already found for, instead of on new search terms.</div></details>
+      <details><summary>Why is "best" or "#1" flagged in a Google Play title?</summary><div class="a">Google Play's metadata policy does not allow titles, icons or developer names that suggest store performance, ranking, price or promotions, or that use emoji or all caps (unless that is your brand name).</div></details>
+      <details><summary>Does passing every check mean I will rank higher?</summary><div class="a">No. These checks keep your listing within the rules and stop you wasting space. Ranking also depends on downloads, ratings, engagement and competition. Track your rankings and conversion before and after each change to see what actually works.</div></details>
+    </div>
+    <p class="sources">Sources: <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information">Apple: Platform version information</a> · <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/app-information">Apple: App information</a> · <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications">Apple: Screenshot specifications</a> · <a href="https://developer.apple.com/app-store/review/guidelines/">Apple: App Review Guidelines</a> · <a href="https://support.google.com/googleplay/android-developer/answer/9898842">Google Play: Metadata policy</a> · <a href="https://support.google.com/googleplay/android-developer/answer/9866151">Google Play: Preview assets</a></p>
+  </section>
+
+  <section class="cta">
+    <div><div class="kicker">ASO Sensor</div><h2>Know what changed, what worked and what to do next.</h2><p>ASO Sensor tracks your keyword ranks on the App Store and Google Play, flags competitors' title, subtitle and screenshot changes as they ship, and links each update you make to what happened next in rankings. Start free.</p></div>
+    <a class="btn primary" href="https://asosensor.com/?utm_source=github&amp;utm_medium=free-tools&amp;utm_campaign=aso-checklist">Try ASO Sensor <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </section>
+</main>
+<footer class="site-foot"><div class="wrap"><span>Made by <a href="https://scalesensor.com/?utm_source=github&amp;utm_medium=free-tools&amp;utm_campaign=aso-checklist">Scale Sensor</a>. Free and open source. Estimates only, not financial, tax or legal advice.</span><span>App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC. Not affiliated with Apple or Google.</span></div></footer>
+
+<script>
+(() => {
+  const FIELDS = {
+    a_name: { label: 'App name', max: 30, tip: 'Your brand plus your most important keyword, if it reads naturally.' },
+    a_sub: { label: 'Subtitle', max: 30, tip: 'A short benefit line. Use words that are not already in your name.' },
+    a_kw: { label: 'Keyword field', max: 100, bytes: true, mono: true, tip: 'Comma separated, no spaces after commas. Do not repeat words from your name or subtitle.' },
+    a_promo: { label: 'Promotional text', max: 170, area: 2, tip: 'Shown above your description. You can change it any time without a new version.' },
+    a_desc: { label: 'Description', max: 4000, area: 5, tip: 'Lead with the value in the first lines: most people never tap "more".' },
+    g_title: { label: 'App title', max: 30, tip: 'Clear and descriptive. No ranking, price or promo words, no emoji.' },
+    g_short: { label: 'Short description', max: 80, area: 2, tip: 'One sentence that says what the app does and why it is worth installing.' },
+    g_desc: { label: 'Full description', max: 4000, area: 7, tip: 'Google reads it for search. Use your keywords naturally and never stuff them.' } };
+  const EXAMPLE = {
+    a_name: 'Habit Garden: Daily Planner', a_sub: 'Habit tracker and daily goals', a_kw: 'routine, habit,todo,reminder,productivity,focus,journal,streak,goals,checklist,self care,mood',
+    a_promo: 'New: weekly reflections and home screen widgets. Build better habits one small step at a time.',
+    a_desc: 'Habit Garden turns your goals into a garden that grows every time you show up.\n\nTrack habits, plan your day and see your streaks grow.\n\n• Simple daily planner\n• Habit tracker with reminders\n• Weekly reflections\n• Home screen widgets',
+    g_title: 'Habit Garden - BEST Habit Tracker 🌱', g_short: 'Build habits that stick with a planner, reminders and streaks. #1 habit app!',
+    g_desc: 'Habit Garden is a habit tracker that helps you build habits. Track habits every day with our habit tracker. The best habit tracker for daily habits and habit building.\n\nFeatures:\n- Daily planner\n- Reminders\n- Streaks and weekly reflections' };
+  const PROMO = /(^|[^\p{L}\p{N}])(best|#\s?1|no\.?\s?1|number one|top|free|sale|discount|cheap|hot|new|million downloads|app of the year|editor'?s choice|\d+%\s?off)(?=$|[^\p{L}\p{N}])/iu;
+  const PRICE = /(^|[^\p{L}\p{N}])(free|sale|discount|cheap|\d+%\s?off|\$\s?\d|€\s?\d|£\s?\d)(?=$|[^\p{L}\p{N}])/iu;
+  const EMOJI = /\p{Extended_Pictographic}/gu;
+  const CATS = ['books', 'business', 'developer tools', 'education', 'entertainment', 'finance', 'food & drink', 'food and drink', 'games', 'game', 'graphics & design', 'health & fitness', 'health and fitness', 'lifestyle', 'kids', 'magazines & newspapers', 'medical', 'music', 'navigation', 'news', 'photo & video', 'productivity', 'reference', 'shopping', 'social networking', 'sports', 'travel', 'utilities', 'weather', 'app', 'apps', 'iphone', 'ipad'];
+  const STOP = new Set('a an and are as at be but by for from has have in is it its of on or our that the this to with you your will can all more one every'.split(' '));
+  const ACR = new Set(['AI', 'GPS', 'PDF', 'VPN', 'TV', 'UK', 'US', 'EU', 'HD', 'AR', 'VR', 'QR', 'SMS', 'ID', 'API', 'USB', 'BMI', 'IQ']);
+  const CHECKLIST = [
+    ['Title and subtitle', [['Name is 30 characters or less and easy to say out loud', 'People search for what they can remember.'], ['Main keyword appears in the name or title, and reads naturally', 'The title is the strongest search signal on both stores.'], ['Subtitle (Apple) or short description (Google) states a clear benefit', 'It decides whether a searcher taps your listing.'], ['No ranking, price or promo words like "best", "#1" or "free" in the title', 'Google does not allow them in the title, and Apple asks for accurate metadata.']]],
+    ['Keywords', [['Researched which words your users actually type', 'Start from how users describe the problem, not your feature names.'], ['Apple keyword field uses close to all 100 bytes', 'Unused bytes are search coverage you leave on the table.'], ['No spaces after commas and no repeated words', 'Spaces and duplicates waste bytes.'], ['No words from your name, subtitle, category or competitor brands', 'Apple already indexes your name and subtitle, and other brands go against its rules.']]],
+    ['Description', [['The first three lines explain the value without tapping "more"', 'Most visitors read only the first lines.'], ['Google full description uses keywords naturally, never stuffed', "Google's metadata policy does not allow excessive keyword repetition."], ['Short paragraphs and bullet points for skimming', 'Walls of text get skipped.']]],
+    ['Screenshots and video', [['The first two or three screenshots tell the whole story', 'They show in search results before anyone opens the page.'], ['Each screenshot has a short caption with one benefit', 'Captions are read; tiny interface text is not.'], ['Right count and sizes: Apple 1 to 10 per device size, Google 2 to 8 for phones', 'Missing sizes can hide your screenshots on some devices.'], ['Screenshots match the real app today', 'Mismatched screenshots lead to low ratings and refunds.']]],
+    ['Icon', [['Simple shape that is recognizable at small size', 'The icon shows very small in search results.'], ['No text, badges or ranking claims on the icon', 'Google does not allow ranking or promo claims on icons.'], ["Tested against competitors' icons in real search results", 'Stand out in the list, not on a white background.']]],
+    ['Ratings and reviews', [['In-app rating prompt shown after a happy moment, never after an error', 'Use the system prompt: SKStoreReviewController on iOS, the In-App Review API on Android.'], ['Reply to low ratings and bug reports, especially after you fix the issue', 'Users can update their review after a helpful reply.'], ['Average rating and recent reviews are checked every week', 'A sudden drop usually points to the latest release.']]],
+    ['Localization and measurement', [['Listing translated and keyword-researched for your top countries', 'Translation alone is not enough: people search with different words.'], ['Each listing change is logged with its date', 'Without a change log you cannot tell what worked.'], ['Conversion (page views to installs) checked before and after each change', 'App Store Connect and Play Console both report it.'], ['Big changes tested with store experiments first', 'Product Page Optimization on Apple, store listing experiments on Google. One change at a time.']]]];
+
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const ICON = n => `<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const bytes = s => new TextEncoder().encode(s).length, chars = s => [...s].length;
+  const words = s => (s.toLowerCase().match(/[\p{L}\p{N}']+/gu) || []);
+  let values = {}; try { values = JSON.parse(localStorage.getItem('ss-aso-fields') || '{}'); } catch {}
+  let done = {}; try { done = JSON.parse(localStorage.getItem('ss-aso-checklist-v2') || '{}'); } catch {}
+  let store = localStorage.getItem('ss-aso-store') || 'apple';
+
+  $$('[data-f]').forEach(box => { const k = box.dataset.f, f = FIELDS[k];
+    const input = f.area ? `<textarea id="${k}" rows="${f.area}" style="font:14.5px/1.55 var(--body)"></textarea>` : `<input type="text" id="${k}"${f.mono ? ' style="font:13.5px var(--mono)"' : ''}>`;
+    box.className = 'field'; box.innerHTML = `<label class="label" for="${k}">${f.label} <button class="tip" type="button" data-tip="${esc(f.tip)}">?</button><span class="count" id="c_${k}"></span></label>${input}<div class="meter"><div id="m_${k}"></div></div>`;
+    $('#' + k).value = values[k] || ''; });
+
+  function analyze() {
+    const v = k => (values[k] || '').trim(), out = [], add = (lvl, where, msg) => out.push({ lvl, where, msg });
+    if (store === 'apple') {
+      const name = v('a_name'), sub = v('a_sub'), kw = values.a_kw || '', promo = v('a_promo'), desc = v('a_desc');
+      if (!name) add('info', 'App name', 'Add your app name to start.');
+      else if (chars(name) > 30) add('error', 'App name', `${chars(name)} characters. The limit is 30.`); else add('ok', 'App name', `${chars(name)} of 30 characters.`);
+      if (PRICE.test(name) || PRICE.test(sub)) add('warn', 'Name / subtitle', 'Avoid prices and promo words like "free" or "sale". Apple asks that metadata describe the app, not offers.');
+      if (sub) { if (chars(sub) > 30) add('error', 'Subtitle', `${chars(sub)} characters. The limit is 30.`);
+        const nw = new Set(words(name).filter(w => !STOP.has(w))), rep = [...new Set(words(sub).filter(w => nw.has(w)))];
+        if (rep.length) add('warn', 'Subtitle', `Repeats "${rep.join('", "')}" from your name. Use the space for new words.`); else if (chars(sub) <= 30) add('ok', 'Subtitle', 'Adds new words beyond your name.');
+      } else if (name) add('warn', 'Subtitle', 'No subtitle yet. It is the second strongest text field on the App Store.');
+      if (kw.trim()) { const b = bytes(kw);
+        if (b > 100) add('error', 'Keyword field', `${b} bytes. The limit is 100.`);
+        const sp = (kw.match(/\s*,\s*/g) || []).reduce((s, m) => s + m.length - 1, 0) + (kw.length - kw.trim().length);
+        if (sp) add('warn', 'Keyword field', `${sp} byte${sp > 1 ? 's' : ''} wasted on spaces around commas. Remove them.`);
+        const list = kw.split(',').map(x => x.trim().toLowerCase()).filter(Boolean), dup = [...new Set(list.filter((x, i) => list.indexOf(x) !== i))];
+        if (dup.length) add('warn', 'Keyword field', `Listed twice: "${dup.join('", "')}". Each keyword needs to appear only once.`);
+        const kws = list.flatMap(words), wd = [...new Set(kws.filter((x, i) => kws.indexOf(x) !== i && !STOP.has(x)))].filter(x => !dup.includes(x));
+        if (wd.length) add('warn', 'Keyword field', `"${wd.join('", "')}" appears in more than one phrase. Single words combine, so list each once.`);
+        const tw = new Set([...words(name), ...words(sub)].filter(w => !STOP.has(w))), inT = [...new Set(kws.filter(w => tw.has(w)))];
+        if (inT.length) add('warn', 'Keyword field', `Already in your name or subtitle: "${inT.join('", "')}". Apple indexes those, so these bytes are wasted.`);
+        const cat = list.filter(x => CATS.includes(x)); if (cat.length) add('warn', 'Keyword field', `"${cat.join('", "')}" is a category or generic word. Leave it out of keywords.`);
+        const sh = list.filter(x => x.length <= 2); if (sh.length) add('warn', 'Keyword field', `Very short: "${sh.join('", "')}". Keywords should be more than two characters.`);
+        if (b <= 100) { const left = 100 - b; if (left > 10) add('info', 'Keyword field', `${left} bytes left. Use them for more search terms.`); else if (!sp && !dup.length && !inT.length) add('ok', 'Keyword field', `${b} of 100 bytes used, no waste found.`); }
+      } else if (name) add('warn', 'Keyword field', 'Empty. It is 100 bytes of free search coverage.');
+      if (promo && chars(promo) > 170) add('error', 'Promotional text', `${chars(promo)} characters. The limit is 170.`);
+      if (desc) { if (chars(desc) > 4000) add('error', 'Description', `${chars(desc)} characters. The limit is 4,000.`);
+        const first = desc.split('\n').filter(Boolean)[0] || ''; if (chars(first) > 170) add('info', 'Description', 'Your first paragraph is long. Put the main value in the first sentence.'); else add('ok', 'Description', 'Opens with a short first line.'); }
+    } else {
+      const title = v('g_title'), short = v('g_short'), desc = v('g_desc');
+      if (!title) add('info', 'App title', 'Add your app title to start.');
+      else { if (chars(title) > 30) add('error', 'App title', `${chars(title)} characters. The limit is 30.`); else add('ok', 'App title', `${chars(title)} of 30 characters.`);
+        const em = title.match(EMOJI); if (em) add('error', 'App title', `Contains emoji (${em.join(' ')}). Google does not allow emoji in the title.`);
+        const m = title.match(PROMO); if (m) add('error', 'App title', `"${m[2]}" suggests ranking, price or a promotion. Google does not allow that in the title.`);
+        const caps = (title.match(/\b[A-Z]{4,}\b/g) || []).filter(w => !ACR.has(w)); if (caps.length) add('warn', 'App title', `All caps "${caps.join('", "')}". Google does not allow all caps unless it is part of your brand name.`);
+        if (/[!]{2,}|[?]{2,}|[★☆]|[-_=*~]{3,}/.test(title)) add('warn', 'App title', 'Repeated or decorative symbols. Keep the title plain text.'); }
+      if (short) { if (chars(short) > 80) add('error', 'Short description', `${chars(short)} characters. The limit is 80.`); else add('ok', 'Short description', `${chars(short)} of 80 characters.`);
+        const m = short.match(PROMO); if (m) add('warn', 'Short description', `"${m[2]}" reads like a ranking or promo claim. Describe what the app does instead.`);
+      } else if (title) add('warn', 'Short description', 'Missing. It shows on your listing before "more".');
+      if (desc) { if (chars(desc) > 4000) add('error', 'Full description', `${chars(desc)} characters. The limit is 4,000.`);
+        const ws = words(desc).filter(w => !STOP.has(w) && w.length > 2), fq = {}; ws.forEach(w => fq[w] = (fq[w] || 0) + 1);
+        const top = Object.entries(fq).sort((a, b) => b[1] - a[1])[0];
+        if (top && ws.length >= 15 && top[1] / ws.length > .08 && top[1] >= 4) add('warn', 'Full description', `"${top[0]}" appears ${top[1]} times (${Math.round(top[1] / ws.length * 100)}% of words). Google does not allow excessive keyword repetition. Write for people.`);
+        else if (top) add('ok', 'Full description', `No keyword stuffing found. Most used word: "${top[0]}" (${top[1]} times).`);
+        const ne = (desc.match(EMOJI) || []).length; if (ne > 8) add('warn', 'Full description', `${ne} emoji. Google does not allow excessive emoji or special characters in descriptions.`); }
+    }
+    return out;
+  }
+  function renderFields() { Object.keys(FIELDS).forEach(k => { const f = FIELDS[k], val = values[k] || '', n = f.bytes ? bytes(val) : chars(val);
+    const c = $('#c_' + k); c.textContent = `${n} / ${f.max}${f.bytes ? ' bytes' : ''}`; c.className = 'count' + (n > f.max ? ' over' : n > f.max * .9 ? ' near' : '');
+    const m = $('#m_' + k); m.style.width = Math.min(100, n / f.max * 100) + '%'; m.className = n > f.max ? 'over' : ''; }); }
+  function renderChecks() {
+    const res = analyze(), ord = { error: 0, warn: 1, info: 2, ok: 3 }; res.sort((a, b) => ord[a.lvl] - ord[b.lvl]);
+    const ic = { error: 'x', warn: 'alert', info: 'info', ok: 'check' }, cnt = l => res.filter(r => r.lvl === l).length, e = cnt('error'), w = cnt('warn');
+    $('#storeLabel').textContent = store === 'apple' ? 'App Store' : 'Google Play';
+    const empty = res.every(r => r.lvl === 'info') && res.length <= 1;
+    const big = $('#big'); big.textContent = empty ? 'Waiting' : e ? `${e} to fix` : w ? `${w} to improve` : 'All clear'; big.className = 'big' + (e ? ' neg' : '');
+    $('#answerText').textContent = empty ? 'Paste your listing on the left, or try the example listing.' : e ? 'These break a store limit or rule. Fix them before you submit.' : w ? 'Nothing breaks the rules, but you are wasting space or missing a chance.' : 'Your listing fits every limit and rule we check.';
+    $('#tally').innerHTML = empty ? '' : `<span class="badge bad">${ICON('x')} ${e} to fix</span><span class="badge warn">${ICON('alert')} ${w} to improve</span><span class="badge good">${ICON('check')} ${cnt('ok')} good</span>`;
+    $('#checks').innerHTML = res.map(r => `<div class="chk ${r.lvl}"><span class="ic">${ICON(ic[r.lvl])}</span><div><div class="where">${esc(r.where)}</div><div class="msg">${esc(r.msg)}</div></div></div>`).join('');
+  }
+  function renderChecklist() { let total = 0, ticked = 0;
+    $('#cl').innerHTML = CHECKLIST.map(([g, items], gi) => { const gd = items.filter((_, ii) => done[gi + '-' + ii]).length; total += items.length; ticked += gd;
+      return `<div class="cl-group"><h3>${esc(g)} <span class="badge ${gd === items.length ? 'good' : ''}">${gd} / ${items.length}</span></h3>` + items.map(([t, why], ii) => { const id = gi + '-' + ii;
+        return `<label class="cl-item ${done[id] ? 'done' : ''}"><input type="checkbox" data-id="${id}" ${done[id] ? 'checked' : ''}><div><div class="t">${esc(t)}</div><div class="why">${esc(why)}</div></div></label>`; }).join('') + '</div>'; }).join('');
+    const p = total ? ticked / total : 0; $('#ringArc').setAttribute('stroke-dashoffset', (188.5 * (1 - p)).toFixed(2)); $('#ringPct').textContent = Math.round(p * 100) + '%'; }
+  function setStore(s) { store = s; localStorage.setItem('ss-aso-store', s); $$('[data-store]').forEach(b => b.classList.toggle('on', b.dataset.store === s));
+    $('#fields-apple').hidden = s !== 'apple'; $('#fields-google').hidden = s !== 'google'; renderChecks(); }
+  const save = () => localStorage.setItem('ss-aso-fields', JSON.stringify(values));
+
+  document.addEventListener('input', e => { if (FIELDS[e.target.id]) { values[e.target.id] = e.target.value; save(); renderFields(); renderChecks(); } });
+  document.addEventListener('change', e => { if (e.target.dataset.id) { done[e.target.dataset.id] = e.target.checked; localStorage.setItem('ss-aso-checklist-v2', JSON.stringify(done)); renderChecklist(); } });
+  $$('[data-store]').forEach(b => b.onclick = () => setStore(b.dataset.store));
+  $('#example').onclick = () => { values = { ...EXAMPLE }; Object.keys(FIELDS).forEach(k => $('#' + k).value = values[k] || ''); save(); renderFields(); renderChecks(); };
+  $('#clear').onclick = () => { values = {}; Object.keys(FIELDS).forEach(k => $('#' + k).value = ''); save(); renderFields(); renderChecks(); };
+  $('#resetCl').onclick = () => { done = {}; localStorage.removeItem('ss-aso-checklist-v2'); renderChecklist(); };
+  $('#copyReport').onclick = async e => { const b = e.currentTarget, html = b.innerHTML, L = ['ASO listing report (' + (store === 'apple' ? 'App Store' : 'Google Play') + ')', ''];
+    analyze().forEach(r => L.push(`[${r.lvl.toUpperCase()}] ${r.where}: ${r.msg}`)); L.push('', 'Checklist');
+    CHECKLIST.forEach(([g, items], gi) => { L.push(g); items.forEach(([t], ii) => L.push(`  [${done[gi + '-' + ii] ? 'x' : ' '}] ${t}`)); });
+    L.push('', 'Made with the free ASO Listing Checker by Scale Sensor');
+    try { await navigator.clipboard.writeText(L.join('\n')); b.textContent = 'Report copied'; } catch { prompt('Copy this report', L.join('\n')); } setTimeout(() => b.innerHTML = html, 1600); };
+  renderFields(); setStore(store); renderChecklist();
+  window.__aso = { analyze, setStore };
+})();
+</script>
+</body>
+</html>

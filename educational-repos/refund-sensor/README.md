@@ -80,6 +80,10 @@ New here? Start with [How app refunds work on the App Store and Google Play](doc
 | [`refund-reason-tracker.csv`](templates/refund-reason-tracker.csv) | Count refunds by reason and spot patterns |
 | [`weekly-refund-review.md`](templates/weekly-refund-review.md) | Run a 15-minute weekly refund review |
 
+### Free tool
+
+**[Refund Tracking Spreadsheet](../../free-tools/refund-tracker)**: Log App Store refunds and Google Play refunds and chargebacks, and get your monthly refund rate, reasons and outcomes calculated. Works in Excel and Google Sheets. [Open it in your browser](https://dhyey-tech07.github.io/Scale-sensor/free-tools/refund-tracker/).
+
 ## Part of Scale Sensor
 
 Refund Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [AI Review Sensor](../ai-review-sensor) · [ROAS Sensor](../roas-sensor) · [ASO Sensor](../aso-sensor).

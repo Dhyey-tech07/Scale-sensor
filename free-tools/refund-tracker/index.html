@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Refund Tracking Spreadsheet for App Store and Google Play · Scale Sensor</title>
+<meta name="description" content="Free refund tracking spreadsheet for app developers. Log App Store refunds and Google Play refunds and chargebacks, and get your monthly refund rate, reasons and outcomes calculated. Excel and Google Sheets.">
+<link rel="stylesheet" href="../assets/tools.css">
+<style>
+  .dl-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+  .dl-row .btn.primary { height: 48px; padding: 0 22px; font-size: 15px; }
+  .sheet { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--white); }
+  .sheet-tabs { display: flex; gap: 2px; background: #eef0f6; padding: 6px 6px 0; overflow-x: auto; border-bottom: 1px solid var(--line); }
+  .sheet-tabs button { border: 0; font: 600 13px var(--body); padding: 8px 14px; border-radius: 8px 8px 0 0; background: transparent; color: var(--ink-3); cursor: pointer; white-space: nowrap; }
+  .sheet-tabs button.on { background: var(--white); color: var(--ink); box-shadow: 0 -1px 0 var(--line) inset; }
+  .sheet-body { padding: 14px; }
+  .sheet-body table.t { font-size: 13px; }
+  .sheet-body table.t th { background: var(--indigo); color: #fff; }
+  .sheet-body .desc { font-size: 14px; color: var(--ink-2); margin-bottom: 12px; }
+  .in { color: #1f3fd1; }
+  .howto { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 14px; counter-reset: h; }
+  .howto li { counter-increment: h; background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 16px; font-size: 14px; color: var(--ink-2); }
+  .howto li::before { content: counter(h); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: var(--ink); color: #fff; font: 700 13px var(--display); margin-bottom: 10px; }
+  .howto b { display: block; color: var(--ink); font-size: 15px; margin-bottom: 4px; }
+  .qc .field { margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="9" cy="6.5" rx="6" ry="2.8"/><path d="M3 6.5v4.5c0 1.6 2.7 2.8 6 2.8s6-1.2 6-2.8V6.5"/><path d="M3 11v4.5c0 1.6 2.7 2.8 6 2.8 1 0 2-.1 2.8-.3"/><ellipse cx="16.5" cy="15" rx="4.5" ry="2.2"/><path d="M12 15v3.2c0 1.2 2 2.2 4.5 2.2s4.5-1 4.5-2.2V15"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M5 16l5-5 4 3 6-7"/><path d="M15 7h5v5"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5v-15"/><path d="M8 7h8"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.2v.1"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V5M7 10l5-5 5 5M5 20h14"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol><symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol><symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5l12 7.5-12 7.5z"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4.5V11h-6.5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.1M4.5 12h.1M4.5 18h.1"/></symbol><symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></symbol><symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.1M12 12h.1M16 12h.1M8 16h.1M12 16h.1M16 16h.1"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l9 9-8 8z"/><path d="M7.5 7.5h.1"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol><symbol id="i-type" viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol></svg>
+<header class="site-header"><div class="wrap"><a class="brand" href="../index.html"><span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/></svg></span>Scale Sensor <small>Free tools</small></a><nav class="site-nav" aria-label="Tools"><a href="../index.html">All tools</a><a class="hide-sm" href="../revenue-calculator/index.html">Revenue</a><a class="hide-sm" href="../ad-spend-calculator/index.html">Ad spend</a><a class="hide-sm" href="../review-analyzer/index.html">Reviews</a><a class="hide-sm on" href="../refund-tracker/index.html">Refunds</a><a class="hide-sm" href="../aso-checklist/index.html">ASO</a></nav></div></header>
+<main class="wrap">
+  <section class="page-head">
+    <div class="crumb"><a href="../index.html">Free tools</a> / Refund Tracking Spreadsheet</div>
+    <div class="kicker"><span class="dot"></span>Spreadsheet template</div>
+    <h1>How much am I losing to refunds?</h1>
+    <p class="lead">Refunds rarely show up in your app or your analytics, so most teams never see them. Log every App Store refund and Google Play refund or chargeback in one place, and <b>the workbook calculates your refund rate, the reasons behind it and what each store decided</b>.</p>
+    <div class="dl-row">
+      <a class="btn primary" href="refund-tracking-spreadsheet.xlsx" download><svg class="i " aria-hidden="true"><use href="#i-download"/></svg> Download the spreadsheet (.xlsx)</a>
+      <a class="btn" href="refund-log-template.csv" download><svg class="i " aria-hidden="true"><use href="#i-table"/></svg> Refund log as CSV</a>
+      <a class="btn" href="monthly-sales-template.csv" download><svg class="i " aria-hidden="true"><use href="#i-table"/></svg> Monthly sales as CSV</a>
+    </div>
+    <div class="trust"><span><svg class="i " aria-hidden="true"><use href="#i-check"/></svg> Excel, Google Sheets and Numbers</span><span><svg class="i " aria-hidden="true"><use href="#i-check"/></svg> Free to use and share (CC BY 4.0)</span><span><svg class="i " aria-hidden="true"><use href="#i-check"/></svg> Invented sample data included</span></div>
+  </section>
+
+  <div class="layout">
+    <section class="panel" aria-labelledby="peek">
+      <div class="panel-head"><div><h2 id="peek">Look inside</h2><p>Click a tab to preview it. Blue text marks the cells you type in.</p></div></div>
+      <div class="sheet">
+        <div class="sheet-tabs" role="tablist" id="tabs">
+          <button class="on" data-tab="summary" role="tab">Summary</button><button data-tab="log" role="tab">Refund Log</button><button data-tab="sales" role="tab">Monthly Sales</button><button data-tab="lists" role="tab">Lists</button><button data-tab="start" role="tab">Start here</button>
+        </div>
+        <div class="sheet-body">
+          <div data-pane="summary">
+            <p class="desc">12 months of refund rate, calculated for you. Also on this tab: refund reasons, a split by store, outcomes, and two charts.</p>
+            <div class="table-wrap"><table class="t"><thead><tr><th>Month</th><th class="r">Net refunds</th><th class="r">Net refunded</th><th class="r">Paid sales</th><th class="r">Rate (count)</th><th class="r">Rate (money)</th></tr></thead>
+              <tbody><tr><td>Oct 2026</td><td class="r">7</td><td class="r">98.93</td><td class="r">2,100</td><td class="r">0.3%</td><td class="r">0.6%</td></tr><tr><td>Nov 2026</td><td class="r">4</td><td class="r">75.96</td><td class="r">2,215</td><td class="r">0.2%</td><td class="r">0.4%</td></tr><tr><td>Dec 2026</td><td class="r">4</td><td class="r">80.96</td><td class="r">2,050</td><td class="r">0.2%</td><td class="r">0.5%</td></tr></tbody></table></div>
+          </div>
+          <div data-pane="log" hidden>
+            <p class="desc">One row per refund request or chargeback, with room for 1,000. Dropdowns keep the data clean.</p>
+            <div class="table-wrap"><table class="t"><thead><tr><th>Date</th><th>Store</th><th>Order ID</th><th>Product</th><th class="r">Amount</th><th>Reason</th><th>Outcome</th></tr></thead>
+              <tbody class="in"><tr><td>2026-10-02</td><td>App Store</td><td>TX-1001</td><td>Pro monthly</td><td class="r">9.99</td><td>Didn't know it would renew</td><td>Refund approved</td></tr><tr><td>2026-10-07</td><td>App Store</td><td>TX-1002</td><td>Pro yearly</td><td class="r">59.99</td><td>Not what they expected</td><td>Refund declined</td></tr><tr><td>2026-10-22</td><td>Google Play</td><td>GPA-2003</td><td>Coin pack S</td><td class="r">1.99</td><td>Unauthorized or fraud</td><td>Chargeback</td></tr><tr><td>2026-11-03</td><td>App Store</td><td>TX-1004</td><td>Remove ads</td><td class="r">3.99</td><td>Bought by accident</td><td>Refund reversed</td></tr></tbody></table></div>
+          </div>
+          <div data-pane="sales" hidden>
+            <p class="desc">Paid transactions and paid amount per month and store, from your store reports. This is what the refund rate is measured against.</p>
+            <div class="table-wrap"><table class="t"><thead><tr><th>Month</th><th>Store</th><th class="r">Paid transactions</th><th class="r">Paid amount</th></tr></thead>
+              <tbody class="in"><tr><td>Oct 2026</td><td>App Store</td><td class="r">1,240</td><td class="r">11,800.00</td></tr><tr><td>Oct 2026</td><td>Google Play</td><td class="r">860</td><td class="r">6,100.00</td></tr><tr><td>Nov 2026</td><td>App Store</td><td class="r">1,310</td><td class="r">12,450.00</td></tr></tbody></table></div>
+          </div>
+          <div data-pane="lists" hidden>
+            <p class="desc">The dropdown values. Rename a reason or add your own and every formula keeps working.</p>
+            <div class="table-wrap"><table class="t"><thead><tr><th>Reason</th><th>Outcome</th></tr></thead>
+              <tbody class="in"><tr><td>Didn't know it would renew</td><td>Refund approved</td></tr><tr><td>Bought by accident</td><td>Refund declined</td></tr><tr><td>Didn't work or wasn't delivered</td><td>Refund reversed</td></tr><tr><td>Couldn't find how to cancel</td><td>Chargeback</td></tr><tr><td>Unauthorized or fraud</td><td>Pending</td></tr></tbody></table></div>
+          </div>
+          <div data-pane="start" hidden>
+            <p class="desc">How to use the workbook, the colour legend, and four good rules: one currency, count each refund once, no sandbox purchases, and no personal data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="sticky qc" aria-labelledby="qc">
+      <div class="statement">
+        <div class="statement-top"><span id="qc">Quick refund rate check</span><span>No file needed</span></div>
+        <div class="grid-2" style="margin-top:14px">
+          <div class="field"><label class="label" for="rc">Refunds</label><input id="rc" type="number" min="0" value="7" inputmode="numeric"></div>
+          <div class="field"><label class="label" for="pc">Paid sales</label><input id="pc" type="number" min="0" value="2100" inputmode="numeric"></div>
+          <div class="field"><label class="label" for="ra">Refunded amount</label><input id="ra" type="number" min="0" step="any" value="98.93" inputmode="decimal"></div>
+          <div class="field"><label class="label" for="pa">Paid amount</label><input id="pa" type="number" min="0" step="any" value="17900" inputmode="decimal"></div>
+        </div>
+        <div class="answer" style="border-top:1px dashed var(--line-2);margin-top:6px"><div class="big" id="o1">-</div><p id="o4">-</p></div>
+        <ul class="lines"><li><span>Refund rate by money</span><span class="v" id="o2">-</span></li><li><span>Refunds per 1,000 sales</span><span class="v" id="o3">-</span></li></ul>
+      </div>
+    </aside>
+  </div>
+
+  <section class="block">
+    <div class="block-head"><h2>How to use it</h2><p>About 15 minutes a week once it is set up.</p></div>
+    <ol class="howto">
+      <li><b>Open it</b>In Excel or Numbers, or in Google Sheets with File, Import, Upload.</li>
+      <li><b>Clear the samples</b>Delete the invented rows in Refund Log and Monthly Sales.</li>
+      <li><b>Log each refund</b>From your store notifications or reports, as it happens.</li>
+      <li><b>Add monthly sales</b>From your store reports, so the refund rate is accurate.</li>
+      <li><b>Review weekly</b>Open the Summary, pick the biggest reason, and fix one cause.</li>
+    </ol>
+  </section>
+
+  <section class="block">
+    <div class="block-head"><h2>What each outcome means</h2></div>
+    <dl class="terms">
+      <div class="term"><dt>Refund approved</dt><dd>The store returned the money to the customer. You lose the proceeds for that sale.</dd></div>
+      <div class="term"><dt>Refund declined</dt><dd>The store said no. The sale stands.</dd></div>
+      <div class="term"><dt>Refund reversed</dt><dd>An earlier refund was undone, so the money came back to you. The workbook subtracts these.</dd></div>
+      <div class="term"><dt>Chargeback</dt><dd>The customer's bank reversed the payment. Counted as a refund you lost.</dd></div>
+      <div class="term"><dt>Refund rate</dt><dd>Net refunds divided by paid sales in the same month.</dd><code>(approved + chargebacks - reversed) ÷ paid</code></div>
+      <div class="term"><dt>Pending</dt><dd>No decision yet. Update the row when the store decides.</dd></div>
+    </dl>
+  </section>
+
+  <section class="block">
+    <div class="block-head"><h2>Questions</h2></div>
+    <div class="faq">
+      <details open><summary>Where does refund data come from?</summary><div class="a"><p><b>Apple:</b> App Store Server Notifications tell your server about refunds (REFUND), declined requests (REFUND_DECLINED), reversed refunds (REFUND_REVERSED) and requests for consumption information (CONSUMPTION_REQUEST).</p><p style="margin:0"><b>Google Play:</b> real-time developer notifications and the Voided Purchases API list refunds, revocations and chargebacks. Play Console reports show them too.</p></div></details>
+      <details><summary>Should I measure the rate by count or by money?</summary><div class="a">Both are in the workbook. Count tells you how many customers ask for refunds; money tells you what it costs. If the money rate is higher than the count rate, refunds hit your more expensive products, such as yearly plans. Pick one to track week to week, so trends stay meaningful.</div></details>
+      <details><summary>Which month does a refund count in?</summary><div class="a">The month it happened, not the month of the original purchase. That is what the workbook assumes, and it keeps each month's rate stable once the month is over.</div></details>
+      <details><summary>Is it safe to store refund data here?</summary><div class="a">Keep only the order or transaction ID, never names, emails or other personal data. The ID is enough to find the purchase again in App Store Connect or Play Console.</div></details>
+    </div>
+    <p class="sources">Sources: <a href="https://developer.apple.com/documentation/appstoreservernotifications/notificationtype">Apple: notification types</a> · <a href="https://developers.google.com/android-publisher/voided-purchases">Google: Voided Purchases API</a> · <a href="https://developer.android.com/google/play/billing/rtdn-reference">Google: Real-time developer notifications</a></p>
+  </section>
+
+  <section class="cta">
+    <div><div class="kicker">Refund Sensor</div><h2>The quiet bleed, stopped.</h2><p>Refund Sensor answers every Apple refund request inside Apple's response window (about 12 hours) and tracks the outcome, so you can see exactly what you kept. Start free, no credit card required.</p></div>
+    <a class="btn primary" href="https://refundsensor.com/?utm_source=github&amp;utm_medium=free-tools&amp;utm_campaign=refund-tracker">Try Refund Sensor <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </section>
+</main>
+<footer class="site-foot"><div class="wrap"><span>Made by <a href="https://scalesensor.com/?utm_source=github&amp;utm_medium=free-tools&amp;utm_campaign=refund-tracker">Scale Sensor</a>. Free and open source. Estimates only, not financial, tax or legal advice.</span><span>App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC. Not affiliated with Apple or Google.</span></div></footer>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
+    document.querySelectorAll('[data-pane]').forEach(p => p.hidden = p.dataset.pane !== b.dataset.tab);
+  });
+  const n = v => { const x = parseFloat(v); return isFinite(x) && x >= 0 ? x : 0; };
+  function run() {
+    const rc = n($('rc').value), pc = n($('pc').value), ra = n($('ra').value), pa = n($('pa').value);
+    $('o1').textContent = pc ? (rc / pc * 100).toFixed(2) + '%' : '-';
+    $('o2').textContent = pa ? (ra / pa * 100).toFixed(2) + '%' : '-';
+    $('o3').textContent = pc ? (rc / pc * 1000).toFixed(1) : '-';
+    $('o4').innerHTML = !pc ? 'Enter refunds and paid sales for one month.' : `of your sales were refunded. ${pa ? (ra / pa > rc / pc ? 'By money it is higher, so refunds hit your <b>more expensive products</b> harder. Check yearly plans and bundles first.' : 'By money it is lower, so refunds are mostly <b>cheaper products</b>. Check accidental purchases and consumables first.') : ''}`;
+  }
+  document.addEventListener('input', run); run();
+})();
+</script>
+</body>
+</html>

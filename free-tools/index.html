@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free tools for app developers: revenue, ads, reviews, refunds and ASO · Scale Sensor</title>
+<meta name="description" content="Free calculators, a review analyzer, a refund tracking spreadsheet and an ASO checker for App Store and Google Play apps. No signup, runs in your browser.">
+<link rel="stylesheet" href="assets/tools.css">
+<style>
+  .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 48px; align-items: center; padding: 48px 0 30px; }
+  @media (max-width: 960px) { .hero { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 32px; } }
+  .hero h1 { font-size: clamp(34px, 5.2vw, 56px); }
+  .hero h1 em { font-style: normal; color: var(--indigo); }
+  .hero .actions { margin-top: 26px; }
+  .hero .btn { height: 46px; padding: 0 20px; font-size: 15px; }
+  .example-tag { display: inline-flex; gap: 6px; align-items: center; font-size: 12.5px; color: var(--ink-3); margin-top: 18px; }
+  .tools { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
+  .tool { grid-column: span 2; display: flex; flex-direction: column; color: var(--ink); background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); transition: border-color .15s, transform .15s; }
+  .tool:nth-child(4), .tool:nth-child(5) { grid-column: span 3; }
+  @media (max-width: 960px) { .tool, .tool:nth-child(4), .tool:nth-child(5) { grid-column: span 3; } }
+  @media (max-width: 640px) { .tool, .tool:nth-child(4), .tool:nth-child(5) { grid-column: span 6; } }
+  .tool:hover { border-color: var(--indigo); transform: translateY(-2px); text-decoration: none; }
+  .tool .chip { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--indigo-soft); color: var(--indigo-ink); }
+  .tool .chip svg.i { width: 22px; height: 22px; }
+  .tool .q { font: 700 21px/1.2 var(--display); letter-spacing: -.02em; margin: 16px 0 4px; }
+  .tool .name { font-size: 13.5px; color: var(--ink-3); font-weight: 600; }
+  .tool ul { list-style: none; padding: 0; margin: 14px 0 18px; display: grid; gap: 7px; font-size: 14px; color: var(--ink-2); }
+  .tool li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; }
+  .tool li svg.i { width: 16px; height: 16px; color: var(--mint); margin-top: 3px; }
+  .tool .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .tool .go { display: inline-flex; gap: 6px; align-items: center; font-weight: 600; color: var(--indigo-ink); font-size: 14px; }
+  .tool .go svg.i { width: 16px; height: 16px; transition: transform .15s; }
+  .tool:hover .go svg.i { transform: translateX(3px); }
+  .why { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  @media (max-width: 860px) { .why { grid-template-columns: minmax(0, 1fr); } }
+  .why div { display: grid; grid-template-columns: 40px 1fr; gap: 12px; }
+  .why .ico { width: 40px; height: 40px; border-radius: 11px; background: var(--white); border: 1px solid var(--line); display: grid; place-items: center; color: var(--ink); }
+  .why p { margin: 4px 0 0; color: var(--ink-2); font-size: 14px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="9" cy="6.5" rx="6" ry="2.8"/><path d="M3 6.5v4.5c0 1.6 2.7 2.8 6 2.8s6-1.2 6-2.8V6.5"/><path d="M3 11v4.5c0 1.6 2.7 2.8 6 2.8 1 0 2-.1 2.8-.3"/><ellipse cx="16.5" cy="15" rx="4.5" ry="2.2"/><path d="M12 15v3.2c0 1.2 2 2.2 4.5 2.2s4.5-1 4.5-2.2V15"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M5 16l5-5 4 3 6-7"/><path d="M15 7h5v5"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5v-15"/><path d="M8 7h8"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.2v.1"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V5M7 10l5-5 5 5M5 20h14"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol><symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol><symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8a3 3 0 0 1 6 0"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5l12 7.5-12 7.5z"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4.5V11h-6.5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.8l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8z"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.1M4.5 12h.1M4.5 18h.1"/></symbol><symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></symbol><symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.1M12 12h.1M16 12h.1M8 16h.1M12 16h.1M16 16h.1"/></symbol><symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l9 9-8 8z"/><path d="M7.5 7.5h.1"/></symbol><symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></symbol><symbol id="i-type" viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/></symbol><symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol></svg>
+<header class="site-header"><div class="wrap"><a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/></svg></span>Scale Sensor <small>Free tools</small></a><nav class="site-nav" aria-label="Tools"><a href="index.html" class="on">All tools</a><a class="hide-sm" href="revenue-calculator/index.html">Revenue</a><a class="hide-sm" href="ad-spend-calculator/index.html">Ad spend</a><a class="hide-sm" href="review-analyzer/index.html">Reviews</a><a class="hide-sm" href="refund-tracker/index.html">Refunds</a><a class="hide-sm" href="aso-checklist/index.html">ASO</a></nav></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="kicker"><span class="dot"></span>Free tools for App Store and Google Play apps</div>
+      <h1>Answer the money questions behind your app. <em>In minutes.</em></h1>
+      <p class="lead">Five free tools to find out what your app really earns, which ads pay back, what reviews are telling you, where refunds leak and how strong your store listing is.</p>
+      <div class="actions">
+        <a class="btn primary" href="revenue-calculator/index.html">Calculate my real profit <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn" href="#tools">See all 5 tools</a>
+      </div>
+      <div class="trust">
+        <span><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg> Runs in your browser. Nothing is uploaded.</span>
+        <span><svg class="i " aria-hidden="true"><use href="#i-check"/></svg> No signup</span>
+        <span><svg class="i " aria-hidden="true"><use href="#i-code"/></svg> Open source</span>
+      </div>
+    </div>
+    <div>
+      <div class="statement" aria-label="Example statement">
+        <div class="statement-top"><span>Example statement</span><span>One month</span></div>
+        <div class="answer">
+          <div class="big">$2,705</div>
+          <p>is what this app <b>really kept</b> from $10,000 in sales. "Revenue minus costs" would have said $6,000.</p>
+        </div>
+        <ul class="lines">
+          <li><span>What customers paid</span><span class="v">$10,000.00</span></li>
+          <li class="minus"><span>Tax (VAT / GST)</span><span class="v">−$909.09</span></li>
+          <li class="minus"><span>Store commission</span><span class="v">−$2,181.82</span></li>
+          <li class="minus"><span>Refunds</span><span class="v">−$204.55</span></li>
+          <li class="sum"><span>Net revenue</span><span class="v">$6,704.55</span></li>
+          <li class="minus"><span>Ad spend</span><span class="v">−$3,000.00</span></li>
+          <li class="minus"><span>Other costs</span><span class="v">−$1,000.00</span></li>
+          <li class="grand"><span>Real profit</span><span class="v">$2,704.55</span></li>
+        </ul>
+      </div>
+      <div class="example-tag"><svg class="i " aria-hidden="true"><use href="#i-calc"/></svg> Made with the Revenue &amp; Profit Calculator. Try it with your own numbers.</div>
+    </div>
+  </section>
+
+  <section class="block" id="tools">
+    <div class="block-head"><h2>Pick the question you want answered</h2><p>Each tool works on its own. Start with the one that matters most to you this week.</p></div>
+    <div class="tools">
+      <a class="tool" href="revenue-calculator/index.html">
+        <span class="chip"><svg class="i " aria-hidden="true"><use href="#i-coins"/></svg></span>
+        <div class="q">What does my app really earn?</div>
+        <div class="name">Revenue &amp; Profit Calculator</div>
+        <ul><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>From customer price to real profit, step by step</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>App Store and Google Play side by side</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Tax, commission and refunds included</li></ul>
+        <div class="foot"><span class="badge">Calculator</span><span class="go">Open <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="tool" href="ad-spend-calculator/index.html">
+        <span class="chip"><svg class="i " aria-hidden="true"><use href="#i-trend"/></svg></span>
+        <div class="q">Which ads actually pay back?</div>
+        <div class="name">Ad Spend &amp; ROAS Calculator</div>
+        <ul><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>CPI, ROAS and profit per channel</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>The most you can pay per install</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Days until an install pays for itself</li></ul>
+        <div class="foot"><span class="badge">Calculator</span><span class="go">Open <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="tool" href="review-analyzer/index.html">
+        <span class="chip"><svg class="i " aria-hidden="true"><use href="#i-message"/></svg></span>
+        <div class="q">What are users telling me?</div>
+        <div class="name">App Review Analyzer</div>
+        <ul><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Bugs, billing, requests and praise, counted</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Spots problems that started with a release</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Finds 5 star reviews that are bug reports</li></ul>
+        <div class="foot"><span class="badge">Analyzer</span><span class="go">Open <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="tool" href="refund-tracker/index.html">
+        <span class="chip"><svg class="i " aria-hidden="true"><use href="#i-shield"/></svg></span>
+        <div class="q">How much am I losing to refunds?</div>
+        <div class="name">Refund Tracking Spreadsheet</div>
+        <ul><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Log every refund and chargeback in one place</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Monthly refund rate by count and by money</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Reasons and outcomes, ready for a weekly review</li></ul>
+        <div class="foot"><span class="badge">Excel + Google Sheets</span><span class="go">Get it <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="tool" href="aso-checklist/index.html">
+        <span class="chip"><svg class="i " aria-hidden="true"><use href="#i-search"/></svg></span>
+        <div class="q">Is my store listing working for me?</div>
+        <div class="name">ASO Listing Checker &amp; Checklist</div>
+        <ul><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Live limits for every App Store and Google Play field</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Catches wasted keyword space and policy risks</li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>A 25-point checklist that saves your progress</li></ul>
+        <div class="foot"><span class="badge">Checker</span><span class="go">Open <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="why">
+      <div><span class="ico"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg></span><div><h3>Private by design</h3><p>Every tool runs in your browser. Your numbers, reviews and listings never leave your device.</p></div></div>
+      <div><span class="ico"><svg class="i " aria-hidden="true"><use href="#i-book"/></svg></span><div><h3>Built on public rules</h3><p>Formulas and limits follow Apple's and Google's public documentation. Each tool links to its sources.</p></div></div>
+      <div><span class="ico"><svg class="i " aria-hidden="true"><use href="#i-code"/></svg></span><div><h3>Free and open source</h3><p>No signup and no paywall. Read the code, change it, and use it in your own work.</p></div></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div><div class="kicker">Scale Sensor</div><h2>Want these answers without the spreadsheets?</h2><p>Scale Sensor brings revenue, ad attribution, refunds, reviews and ASO for your apps into one account.</p></div>
+    <a class="btn primary" href="https://scalesensor.com/?utm_source=github&amp;utm_medium=free-tools&amp;utm_campaign=tools-hub">Visit Scale Sensor <svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </section>
+</main>
+<footer class="site-foot"><div class="wrap"><span>Made by <a href="https://scalesensor.com/?utm_source=github&amp;utm_medium=free-tools&amp;utm_campaign=tools-hub">Scale Sensor</a>. Free and open source. Estimates only, not financial, tax or legal advice.</span><span>App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC. Not affiliated with Apple or Google.</span></div></footer>
+</body>
+</html>
