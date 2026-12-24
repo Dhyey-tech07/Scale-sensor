@@ -1,2 +1,0 @@
-date,store,order_id,product,product_type,country,amount_refunded,reason,outcome,response_sent,notes
-2026-12-01,App Store,TX-1010,Pro yearly,Subscription,US,59.99,Didn't know it would renew,Refund approved,Yes,Example row: replace with your own

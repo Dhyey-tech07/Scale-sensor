@@ -78,10 +78,6 @@ New here? Start with [How to collect your App Store and Google Play reviews in o
 | [`review-tagging-template.csv`](templates/review-tagging-template.csv) | Tag reviews by category, sentiment and app version |
 | [`weekly-review-report.md`](templates/weekly-review-report.md) | Send your team a one-page weekly review report |
 
-### Free tool
-
-**[App Review Analyzer](../../free-tools/review-analyzer)**: Sort App Store or Google Play reviews into bugs, billing, feature requests and praise, track sentiment by app version and export a tagged CSV. [Open it in your browser](https://dhyey-tech07.github.io/Scale-sensor/free-tools/review-analyzer/).
-
 ## Part of Scale Sensor
 
 AI Review Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [Refund Sensor](../refund-sensor) · [ROAS Sensor](../roas-sensor) · [ASO Sensor](../aso-sensor).

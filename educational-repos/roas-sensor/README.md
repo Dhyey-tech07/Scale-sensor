@@ -94,10 +94,6 @@ New here? Start with [How to calculate app advertising profitability](docs/01-ca
 |---|---|
 | [`ad-metrics-definitions.md`](templates/ad-metrics-definitions.md) | Agree on ROAS, CPI, payback day and break-even with your team |
 
-### Free tool
-
-**[Ad Spend & ROAS Calculator](../../free-tools/ad-spend-calculator)**: Compare ad channels on CPM, CTR, conversion, CPI, ROAS and profit, and find the most you can pay per install. [Open it in your browser](https://dhyey-tech07.github.io/Scale-sensor/free-tools/ad-spend-calculator/).
-
 ## Part of Scale Sensor
 
 ROAS Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [Refund Sensor](../refund-sensor) · [AI Review Sensor](../ai-review-sensor) · [ASO Sensor](../aso-sensor).

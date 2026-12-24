@@ -76,10 +76,6 @@ New here? Start with [How to write an app title and subtitle that get found](doc
 | [`listing-planner.md`](templates/listing-planner.md) | Plan your title, subtitle and keyword field |
 | [`screenshot-storyboard.md`](templates/screenshot-storyboard.md) | Plan your first screenshots, frame by frame |
 
-### Free tool
-
-**[ASO Listing Checker & Checklist](../../free-tools/aso-checklist)**: Check your app name, subtitle, keyword field and descriptions against App Store and Google Play limits and rules as you type, then work through a 25-point ASO checklist. [Open it in your browser](https://dhyey-tech07.github.io/Scale-sensor/free-tools/aso-checklist/).
-
 ## Part of Scale Sensor
 
 ASO Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [Refund Sensor](../refund-sensor) · [AI Review Sensor](../ai-review-sensor) · [ROAS Sensor](../roas-sensor).

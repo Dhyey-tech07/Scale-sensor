@@ -184,20 +184,6 @@ Practical, vendor-neutral tutorials for the money side of running an app. No sig
 | **[App Advertising Profitability](educational-repos/roas-sensor)** | Calculate ROAS, CPI, revenue per install and payback day, and set a break-even target | 1 tutorial · 1 template |
 | **[Mobile App ASO Checklist](educational-repos/aso-sensor)** | Write titles and subtitles, research keywords, fill Apple's keyword field and test screenshots | 5 tutorials · 4 templates |
 
-## Free tools
-
-Small tools you can use right now, free and with no sign-up. They run in your browser and send nothing anywhere.
-
-| | Tool | The question it answers | Use it |
-|---|---|---|---|
-| <img src="assets/brand/revenue.svg" width="22" alt=""> | **[App Revenue & Profit Calculator](free-tools/revenue-calculator)** | What does my app really earn? | [Open](https://dhyey-tech07.github.io/Scale-sensor/free-tools/revenue-calculator/) |
-| <img src="assets/brand/roas.svg" width="22" alt=""> | **[Ad Spend & ROAS Calculator](free-tools/ad-spend-calculator)** | Which ads actually pay back? | [Open](https://dhyey-tech07.github.io/Scale-sensor/free-tools/ad-spend-calculator/) |
-| <img src="assets/brand/aireview.svg" width="22" alt=""> | **[App Review Analyzer](free-tools/review-analyzer)** | What are users telling me? | [Open](https://dhyey-tech07.github.io/Scale-sensor/free-tools/review-analyzer/) |
-| <img src="assets/brand/refund.svg" width="22" alt=""> | **[Refund Tracking Spreadsheet](free-tools/refund-tracker)** | How much am I losing to refunds? | [Open](https://dhyey-tech07.github.io/Scale-sensor/free-tools/refund-tracker/) |
-| <img src="assets/brand/aso.svg" width="22" alt=""> | **[ASO Listing Checker & Checklist](free-tools/aso-checklist)** | Is my store listing working for me? | [Open](https://dhyey-tech07.github.io/Scale-sensor/free-tools/aso-checklist/) |
-
-[See all free tools](free-tools) · [Open them in your browser](https://dhyey-tech07.github.io/Scale-sensor/free-tools/)
-
 ## Security and privacy
 
 - **ISO 27001:2022 certified and AICPA SOC 2 compliant.** Audited by independent assessors, not a self-assessment.
