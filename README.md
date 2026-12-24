@@ -66,22 +66,74 @@ Every connection reads through the platform's own published API. Scale Sensor ca
 
 **Start free. Grow when it pays.** Connect every app on the free plan. Move up to the Suite for all three paid Sensors at one fixed price.
 
-| | Free | Starter | Pro |
-|---|---|---|---|
-| **Price** | **$0**<br>No credit card needed | **$79.99** per month<br>or $63.99 per month, billed yearly | **$99.99** per month<br>or $79.99 per month, billed yearly |
-| **Best for** | See what your apps really earn. | Stop the leaks on a growing app. | Every app on autopilot, no caps. |
-| **Includes** | Unlimited apps, ad accounts and integrations<br>Live net revenue, after fees, tax and refunds<br>30 days of revenue history, updated daily<br>1,000 AI review replies in total, in the reviewer's language<br>Up to $1,000 of refunds recovered in total<br>ROAS and ASO Sensor with every feature<br>Ask Sena about your own numbers | Everything in Free<br>Revenue, Refund and AI Review Sensor, all on Starter<br>1,000 AI review replies every month<br>Up to $1,000 of refunds recovered every month<br>90 days of revenue history, refreshed every 3 hours<br>Country, campaign and per-app reports, with trends<br>Daily revenue roundup email<br>Refund alerts forwarded to your own systems<br>Team members with roles<br>Spam and abuse reviews flagged for you<br>ASO and SEO keyword suggestions | Everything in Starter, with all three Sensors on Pro<br>Unlimited AI review replies<br>Unlimited refund recovery<br>6 months of revenue history, refreshed every 30 minutes<br>Forecasting, cohorts, funnel and chat with your data<br>Priority support |
+<table>
+<tr>
+<td valign="top" width="33%">
+<h3>Free</h3>
+<h2>$0</h2>
+<sub>No credit card needed</sub>
+<p><i>See what your apps really earn.</i></p>
+<ul>
+<li>Unlimited apps, ad accounts and integrations</li>
+<li>Live net revenue, after fees, tax and refunds</li>
+<li>30 days of revenue history, updated daily</li>
+<li>1,000 AI review replies in total, in the reviewer's language</li>
+<li>Up to $1,000 of refunds recovered in total</li>
+<li>ROAS and ASO Sensor with every feature</li>
+<li>Ask Sena about your own numbers</li>
+</ul>
+<p><a href="https://scalesensor.com/pricing?utm_source=github&utm_medium=readme"><b>Start free →</b></a></p>
+</td>
+<td valign="top" width="33%">
+<h3>Starter</h3>
+<h2>$79.99</h2>
+<sub>per month, or $63.99 per month billed yearly</sub>
+<p><i>Stop the leaks on a growing app.</i></p>
+<ul>
+<li>Everything in Free</li>
+<li>Revenue, Refund and AI Review Sensor, all on Starter</li>
+<li>1,000 AI review replies every month</li>
+<li>Up to $1,000 of refunds recovered every month</li>
+<li>90 days of revenue history, refreshed every 3 hours</li>
+<li>Country, campaign and per-app reports, with trends</li>
+<li>Daily revenue roundup email</li>
+<li>Refund alerts forwarded to your own systems</li>
+<li>Team members with roles</li>
+<li>Spam and abuse reviews flagged for you</li>
+<li>ASO and SEO keyword suggestions</li>
+</ul>
+<p><a href="https://scalesensor.com/pricing?utm_source=github&utm_medium=readme"><b>Get Starter →</b></a></p>
+</td>
+<td valign="top" width="33%">
+<h3>Pro</h3>
+<h2>$99.99</h2>
+<sub>per month, or $79.99 per month billed yearly</sub>
+<p><i>Every app on autopilot, no caps.</i></p>
+<ul>
+<li>Everything in Starter, with all three Sensors on Pro</li>
+<li>Unlimited AI review replies</li>
+<li>Unlimited refund recovery</li>
+<li>6 months of revenue history, refreshed every 30 minutes</li>
+<li>Forecasting, cohorts, funnel and chat with your data</li>
+<li>Priority support</li>
+</ul>
+<p><a href="https://scalesensor.com/pricing?utm_source=github&utm_medium=readme"><b>Get Pro →</b></a></p>
+</td>
+</tr>
+</table>
 
 **Every Sensor on one account.** Buy a paid Sensor on its own, or take Revenue, Refund and AI Review Sensor together in the Suite.
 
 | Sensor | Free | Starter | Pro |
-|---|---|---|---|
-| <img src="assets/brand/revenue.svg" width="20" alt=""> Revenue Sensor | $0 | $39.99 per month | $59.99 per month |
-| <img src="assets/brand/refund.svg" width="20" alt=""> Refund Sensor | $0 | $29.99 per month | $49.99 per month |
-| <img src="assets/brand/aireview.svg" width="20" alt=""> AI Review Sensor | $0 | $29.99 per month | $49.99 per month |
-| <img src="assets/brand/roas.svg" width="20" alt=""> ROAS Sensor | Every feature, free | Free on every plan during its beta | Free on every plan during its beta |
-| <img src="assets/brand/aso.svg" width="20" alt=""> ASO Sensor | Every feature, free | Free on every plan during its beta | Free on every plan during its beta |
-| **Suite** (Revenue, Refund and AI Review) | $0 | $79.99 per month | $99.99 per month |
+|---|:-:|:-:|:-:|
+| <img src="assets/brand/revenue.svg" width="20" alt=""> Revenue Sensor | $0 | $39.99 /mo | $59.99 /mo |
+| <img src="assets/brand/refund.svg" width="20" alt=""> Refund Sensor | $0 | $29.99 /mo | $49.99 /mo |
+| <img src="assets/brand/aireview.svg" width="20" alt=""> AI Review Sensor | $0 | $29.99 /mo | $49.99 /mo |
+| <img src="assets/brand/roas.svg" width="20" alt=""> ROAS Sensor | Free | Free | Free |
+| <img src="assets/brand/aso.svg" width="20" alt=""> ASO Sensor | Free | Free | Free |
+| **Suite**: Revenue, Refund and AI Review together | $0 | **$79.99 /mo** | **$99.99 /mo** |
+
+ROAS and ASO Sensor sell no paid plan during their beta: every feature is free on every account. Billed yearly, every price above is 20% less.
 
 Free forever tier · No credit card · Cancel any time. Full details on the [pricing page](https://scalesensor.com/pricing?utm_source=github&utm_medium=readme).
 
