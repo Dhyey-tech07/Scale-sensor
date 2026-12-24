@@ -200,7 +200,11 @@ Read more on the [security page](https://scalesensor.com/security?utm_source=git
 - Account or billing question: email [hello@scalesensor.com](mailto:hello@scalesensor.com)
 - Security report: see [security.txt](https://scalesensor.com/.well-known/security.txt)
 
-Follow us on [LinkedIn](https://www.linkedin.com/company/scalesensor/), [X](https://x.com/ScaleSensor) and [YouTube](https://www.youtube.com/@ScaleSensor).
+**Follow us**
+
+<p>
+<a href="https://www.linkedin.com/company/scalesensor/" title="Scale Sensor on LinkedIn"><img src="assets/social/linkedin.svg" width="36" height="36" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://x.com/ScaleSensor" title="Scale Sensor on X"><img src="assets/social/x.svg" width="36" height="36" alt="X"></a>&nbsp;&nbsp;<a href="https://www.youtube.com/@ScaleSensor" title="Scale Sensor on YouTube"><img src="assets/social/youtube.svg" width="36" height="36" alt="YouTube"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/scalesensor" title="Scale Sensor on Instagram"><img src="assets/social/instagram.svg" width="36" height="36" alt="Instagram"></a>&nbsp;&nbsp;<a href="https://www.facebook.com/ScaleSensor" title="Scale Sensor on Facebook"><img src="assets/social/facebook.svg" width="36" height="36" alt="Facebook"></a>&nbsp;&nbsp;<a href="https://www.threads.net/@scalesensor" title="Scale Sensor on Threads"><img src="assets/social/threads.svg" width="36" height="36" alt="Threads"></a>
+</p>
 
 ---
 
