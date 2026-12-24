@@ -103,7 +103,7 @@ Then add a simple check column, `is_refund`, so you can count refunds per week.
 
 ## Step 7: Roll up weekly, replace estimates monthly
 
-**Weekly (Monday, 10 minutes):** total last week by app and store, and copy the totals into the [weekly app metrics sheet](../templates/weekly-app-metrics.csv). [Tutorial 05](05-organize-app-performance-data.md) shows how to read it.
+**Weekly (Monday, 10 minutes):** total last week by app and store, and copy the totals into the [weekly app metrics sheet](../templates/weekly-app-metrics.csv). [Tutorial 04](04-organize-app-performance-data.md) shows how to read it.
 
 **Monthly:** when the final reports arrive (Apple financial reports, and Google's earnings report, which is typically available by the fifth of the following month), replace the month's estimated rows with the final figures. Use the [month-end checklist](../templates/month-end-checklist.md) and copy the month into the [app P&L template](../templates/app-pnl-template.csv).
 
@@ -186,4 +186,4 @@ If you got 351.00, you forgot the refunds (30,000 x 0.0067 = 201.00, plus 150.00
 
 [← Previous: The three revenue numbers](01-the-three-revenue-numbers.md) · [All tutorials](README.md) · [Next: How to understand Google Play Console financial data →](03-understand-google-play-console-data.md)
 
-<sub>Want this done automatically? Revenue Sensor connects App Store Connect, Google Play and your ad networks and shows real profit and true ROAS for every app, one net figure after commission, tax and refunds, per app, country and day. [Start free](https://revenuesensor.com/?utm_source=github&utm_medium=docs&utm_campaign=revenue-sensor-tutorials), no credit card required.</sub>
+<sub>Want this done automatically? Revenue Sensor connects App Store Connect, Google Play and your ad networks and shows real profit for every app, one net figure after commission, tax and refunds, per app, country and day. [Start free](https://revenuesensor.com/?utm_source=github&utm_medium=docs&utm_campaign=revenue-sensor-tutorials), no credit card required.</sub>

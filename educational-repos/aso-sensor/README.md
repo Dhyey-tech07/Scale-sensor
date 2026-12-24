@@ -19,8 +19,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Diagram: App Store and Google Play data flow into ASO Sensor, which tracks ranks, competitors and impact." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" alt="Diagram: App Store and Google Play data flow into ASO Sensor, which tracks ranks, competitors and impact." width="100%">
 </picture>
 
 </div>
@@ -78,7 +78,7 @@ New here? Start with [How to write an app title and subtitle that get found](doc
 
 ## Part of Scale Sensor
 
-ASO Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [Refund Sensor](../refund-sensor) · [AI Review Sensor](../ai-review-sensor).
+ASO Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [Refund Sensor](../refund-sensor) · [AI Review Sensor](../ai-review-sensor) · [ROAS Sensor](../roas-sensor).
 
 ## Get help
 

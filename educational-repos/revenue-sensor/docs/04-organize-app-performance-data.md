@@ -6,9 +6,9 @@
 
 ## What you will build
 
-- One sheet with 13 columns that covers installs, revenue, refunds, ad spend and profit
+- One sheet with 12 columns that covers installs, revenue, refunds, ad spend and profit
 - A definitions page your team agreed on once, so nobody argues about numbers again
-- Formulas for profit, ROAS and CPI that fill themselves in
+- Formulas for profit and CPI that fill themselves in
 - A 10-minute Monday reading routine that ends with one or two actions
 
 ```mermaid
@@ -51,9 +51,8 @@ Copy the [weekly app metrics template](../templates/weekly-app-metrics.csv) into
 | H | `refunds` | Money refunded in the week, payout basis, as a positive number | 120.00 |
 | I | `ad_spend` | Ad spend for this app in the week | 2,500.00 |
 | J | `profit` | Formula | |
-| K | `roas` | Formula | |
-| L | `cpi` | Formula | |
-| M | `notes` | What happened and what you will do | New campaign started |
+| K | `cpi` | Formula | |
+| L | `notes` | What happened and what you will do | New campaign started |
 
 Keep `customer_paid` even if your basis is payout. The gap between the two shows how much tax and commission you pay, and it moves when your country mix changes.
 
@@ -65,13 +64,12 @@ Put these in row 2 and fill down. They leave a cell empty instead of dividing by
 
 ```text
 J2 (profit) = G2 - I2
-K2 (roas)   = IF(I2=0, "", G2/I2)
-L2 (cpi)    = IF(D2=0, "", I2/D2)
+K2 (cpi)    = IF(D2=0, "", I2/D2)
 ```
 
-Format `roas` as a percentage or a ratio, but pick one. If `installs` means all store installs, `cpi` is a blended CPI; write that in the definitions file.
+If `installs` means all store installs, `cpi` is a blended CPI; write that in the definitions file.
 
-**Done when:** profit, ROAS and CPI calculate on their own when you enter a week.
+**Done when:** profit and CPI calculate on their own when you enter a week.
 
 ## Step 4: Fill one row per week, per app, per store
 
@@ -91,7 +89,7 @@ Use the same order every week. A fixed order is what makes it fast.
 | Minutes | Look at | Question |
 |---|---|---|
 | 1 to 2 | `payout` and `profit` vs last week | Did we make more or less than last week? |
-| 3 to 4 | `ad_spend` and `roas` | Did spend change, and did revenue follow? |
+| 3 to 4 | `ad_spend` and `payout` | Did spend change, and did payout follow? |
 | 5 to 6 | `installs` and `cpi` | Are new users getting cheaper or more expensive? |
 | 7 to 8 | `refunds` as a share of `payout` | Did refunds jump? |
 | 9 to 10 | `notes` | What explains it, and what will we do? |
@@ -115,37 +113,36 @@ Finish by writing one or two actions in `notes`. A week with no action is fine. 
 
 Two weeks of Example App, USD, payout basis. All numbers are invented.
 
-| week_start | store | installs | payout | refunds | ad_spend | profit | roas | cpi |
-|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 2026-11-02 | apple | 2,400 | 4,340 | 120 | 2,500 | 1,840 | 1.74 | 1.04 |
-| 2026-11-02 | google | 3,100 | 3,080 | 90 | 2,000 | 1,080 | 1.54 | 0.65 |
-| 2026-11-09 | apple | 2,600 | 4,620 | 310 | 3,200 | 1,420 | 1.44 | 1.23 |
-| 2026-11-09 | google | 3,000 | 3,010 | 85 | 2,000 | 1,010 | 1.51 | 0.67 |
+| week_start | store | installs | payout | refunds | ad_spend | profit | cpi |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 2026-11-02 | apple | 2,400 | 4,340 | 120 | 2,500 | 1,840 | 1.04 |
+| 2026-11-02 | google | 3,100 | 3,080 | 90 | 2,000 | 1,080 | 0.65 |
+| 2026-11-09 | apple | 2,600 | 4,620 | 310 | 3,200 | 1,420 | 1.23 |
+| 2026-11-09 | google | 3,000 | 3,010 | 85 | 2,000 | 1,010 | 0.67 |
 
-The math for Apple, week of 2026-11-09: profit = 4,620 - 3,200 = 1,420. ROAS = 4,620 / 3,200 = 1.44. CPI = 3,200 / 2,600 = 1.23.
+The math for Apple, week of 2026-11-09: profit = 4,620 - 3,200 = 1,420. CPI = 3,200 / 2,600 = 1.23.
 
 The 10-minute read for 2026-11-09:
 
 1. **Profit:** total fell from 1,840 + 1,080 = 2,920 to 1,420 + 1,010 = 2,430.
-2. **Spend and ROAS:** Apple spend rose 28% (3,200 / 2,500 = 1.28), but Apple payout rose only 6.5% (4,620 / 4,340 = 1.065). ROAS dropped from 1.74 to 1.44.
+2. **Spend and payout:** Apple spend rose 28% (3,200 / 2,500 = 1.28), but Apple payout rose only 6.5% (4,620 / 4,340 = 1.065). The extra spend did not bring matching revenue.
 3. **Installs and CPI:** Apple CPI rose from 1.04 to 1.23. The extra spend bought expensive installs.
 4. **Refunds:** Apple refunds went from 120 to 310, from 2.8% of payout (120 / 4,340) to 6.7% (310 / 4,620).
-5. **Notes:** "New Apple campaign started 2026-11-09. Action 1: check refund reasons for that campaign's users. Action 2: hold its budget until day 7 cohort ROAS is in."
+5. **Notes:** "New Apple campaign started 2026-11-09. Action 1: check refund reasons for that campaign's users. Action 2: hold its budget until its first week of revenue is in."
 
 Google was steady, so it needs no action.
 
 ## Try it yourself
 
-Add this row for the week of 2026-11-16: store `apple`, installs 2,000, payout 3,900, refunds 100, ad spend 1,500. Calculate profit, ROAS and CPI, and write the one thing you would look at next.
+Add this row for the week of 2026-11-16: store `apple`, installs 2,000, payout 3,900, refunds 100, ad spend 1,500. Calculate profit and CPI, and write the one thing you would look at next.
 
 <details>
 <summary><strong>Show the answer</strong></summary>
 
 - Profit: 3,900 - 1,500 = **2,400**
-- ROAS: 3,900 / 1,500 = **2.60**
 - CPI: 1,500 / 2,000 = **0.75**
 
-Profit is up (from 1,420), because spend was cut by more than half (1,500 vs 3,200). But installs fell 23% (2,000 / 2,600 = 0.77). The thing to look at next: whether fewer new users this week means fewer renewals in the weeks to come. Check the cohort numbers ([tutorial 04](04-calculate-app-advertising-profitability.md)) before celebrating.
+Profit is up (from 1,420), because spend was cut by more than half (1,500 vs 3,200). But installs fell 23% (2,000 / 2,600 = 0.77). The thing to look at next: whether fewer new users this week means fewer renewals in the weeks to come. Watch the next few weeks of payout from these users before celebrating.
 
 Refunds are back down: 100 / 3,900 = 2.6% of payout.
 
@@ -153,17 +150,17 @@ Refunds are back down: 100 / 3,900 = 2.6% of payout.
 
 ## Common mistakes
 
-- **Too many metrics.** Fix: keep the 13 columns. Add a metric only if someone will act on it.
+- **Too many metrics.** Fix: keep the 12 columns. Add a metric only if someone will act on it.
 - **Changing a definition without telling anyone.** Fix: date every change in the definitions file and recalculate past weeks.
 - **Mixing `all` rows with per-store rows.** Fix: pick one style per sheet.
-- **Typing profit and ROAS by hand.** Fix: use formulas so they always match the inputs.
+- **Typing profit and CPI by hand.** Fix: use formulas so they always match the inputs.
 - **Reading without writing an action.** Fix: end every read with a note.
 
 ## Checklist
 
 - [ ] Definitions are agreed and written in the definitions file
-- [ ] The sheet uses the template's 13 columns
-- [ ] Profit, ROAS and CPI are formulas
+- [ ] The sheet uses the template's 12 columns
+- [ ] Profit and CPI are formulas
 - [ ] One row per week, per app, per store (or per app with `all`)
 - [ ] Estimated weeks are marked until the month is closed
 - [ ] Every week has a note with at most two actions
@@ -177,6 +174,6 @@ Refunds are back down: 100 / 3,900 = 2.6% of payout.
 
 ---
 
-[← Previous: How to calculate app advertising profitability](04-calculate-app-advertising-profitability.md) · [All tutorials](README.md)
+[← Previous: How to understand Google Play Console financial data](03-understand-google-play-console-data.md) · [All tutorials](README.md)
 
-<sub>Want this done automatically? Revenue Sensor connects App Store Connect, Google Play and your ad networks and shows real profit and true ROAS for every app, one net figure after commission, tax and refunds, per app, country and day. [Start free](https://revenuesensor.com/?utm_source=github&utm_medium=docs&utm_campaign=revenue-sensor-tutorials), no credit card required.</sub>
+<sub>Want this done automatically? Revenue Sensor connects App Store Connect, Google Play and your ad networks and shows real profit for every app, one net figure after commission, tax and refunds, per app, country and day. [Start free](https://revenuesensor.com/?utm_source=github&utm_medium=docs&utm_campaign=revenue-sensor-tutorials), no credit card required.</sub>

@@ -4,7 +4,7 @@
 
 # Revenue Sensor
 
-**True ROAS and real profit for every app**
+**The marketing P&L for app businesses**
 
 [![status: live](https://img.shields.io/badge/status-live-22C55F?style=flat-square)](https://revenuesensor.com?utm_source=github&utm_medium=readme)
 [![plan: free forever](https://img.shields.io/badge/plan-free_forever-5D53DB?style=flat-square)](https://revenuesensor.com/pricing?utm_source=github&utm_medium=readme)
@@ -21,15 +21,15 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Diagram: store revenue and ad spend flow into Revenue Sensor, which shows profit, ROAS and daily briefs." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" alt="Diagram: store revenue and ad spend flow into Revenue Sensor, which shows real profit and daily briefs." width="100%">
 </picture>
 
 </div>
 
 <br>
 
-The marketing P&L for app businesses. **Revenue Sensor** brings your ad spend and app revenue together, so you see true ROAS and real profit for every app, net of refunds, tax and store fees.
+The marketing P&L for app businesses. **Revenue Sensor** brings your ad spend and app revenue together, so you see real profit for every app, net of refunds, tax and store fees.
 
 New to Revenue Sensor? [Start free](https://revenuesensor.com?utm_source=github&utm_medium=readme) with no credit card, and get your first real profit number in about ten minutes.
 
@@ -38,7 +38,7 @@ New to Revenue Sensor? [Start free](https://revenuesensor.com?utm_source=github&
 | Feature | What you get |
 |---|---|
 | **Spend and revenue together** | Ad spend and store revenue side by side, converted to your currency at each day's rate |
-| **Profit by app, country and day** | Revenue, spend, ROAS, installs, profit and refunds, grouped the way you need |
+| **Profit by app, country and day** | Revenue, spend, installs, profit and refunds, grouped the way you need |
 | **Loss checks** | Eight checks on every sync that flag what is losing money, with no outside AI model |
 | **Founder view** | A weekly verdict on how the business is doing |
 | **Daily brief and weekly digest** | A morning email on paid plans and a Friday digest |
@@ -59,15 +59,14 @@ Google, Meta and TikTok connect in one click. Apple, AppLovin, Unity and Paddle 
 
 ## Free guides
 
-**Mobile App Revenue Analytics**: 5 step-by-step tutorials with worked examples, an exercise, a checklist and official sources. You don't need Revenue Sensor to use them.
+**Mobile App Revenue Analytics**: 4 step-by-step tutorials with worked examples, an exercise, a checklist and official sources. You don't need Revenue Sensor to use them.
 
 | | Tutorial | Time |
 |:-:|---|---|
 | 1 | [The three revenue numbers: customer paid, after tax, payout](docs/01-the-three-revenue-numbers.md) | 12 min |
 | 2 | [How to track mobile app revenue across both stores](docs/02-track-mobile-app-revenue.md) | 15 min |
 | 3 | [How to understand Google Play Console financial data](docs/03-understand-google-play-console-data.md) | 15 min |
-| 4 | [How to calculate app advertising profitability](docs/04-calculate-app-advertising-profitability.md) | 15 min |
-| 5 | [How to organize app performance data in one weekly sheet](docs/05-organize-app-performance-data.md) | 12 min |
+| 4 | [How to organize app performance data in one weekly sheet](docs/04-organize-app-performance-data.md) | 12 min |
 
 New here? Start with [The three revenue numbers: customer paid, after tax, payout](docs/01-the-three-revenue-numbers.md).
 

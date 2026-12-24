@@ -21,8 +21,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Diagram: Apple refund notifications flow into Refund Sensor, which answers them and reports what was saved." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" alt="Diagram: Apple refund notifications flow into Refund Sensor, which answers them and reports what was saved." width="100%">
 </picture>
 
 </div>
@@ -82,7 +82,7 @@ New here? Start with [How app refunds work on the App Store and Google Play](doc
 
 ## Part of Scale Sensor
 
-Refund Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [AI Review Sensor](../ai-review-sensor) · [ASO Sensor](../aso-sensor).
+Refund Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [AI Review Sensor](../ai-review-sensor) · [ROAS Sensor](../roas-sensor) · [ASO Sensor](../aso-sensor).
 
 ## Get help
 

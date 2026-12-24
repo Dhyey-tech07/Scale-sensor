@@ -84,13 +84,13 @@ What matters is that you subtract the refund **on the same basis** as the sale. 
 
 ## Step 5: Pick one basis for your team
 
-Pick one of the three and call it "revenue" everywhere: dashboards, ROAS, board updates, monthly P&L.
+Pick one of the three and call it "revenue" everywhere: dashboards, ad reports, board updates, monthly P&L.
 
 | Basis | Good for | Weakness |
 |---|---|---|
 | Customer paid | Comparing prices, matching what users see | Includes money that was never yours (tax, commission) |
 | Revenue after tax | Comparing countries with different tax rates | Still includes the store's commission |
-| Payout | Profit, ROAS, cash planning | Changes if your commission rate changes |
+| Payout | Profit, ad spend decisions, cash planning | Changes if your commission rate changes |
 
 Most teams use **payout**, because that is what pays the bills, and because profit only makes sense when revenue and costs are both money you actually have.
 
@@ -174,4 +174,4 @@ If you got 240.00 for customer paid, you forgot the refund.
 
 [All tutorials](README.md) · [Next: How to track mobile app revenue across both stores →](02-track-mobile-app-revenue.md)
 
-<sub>Want this done automatically? Revenue Sensor connects App Store Connect, Google Play and your ad networks and shows real profit and true ROAS for every app, one net figure after commission, tax and refunds, per app, country and day. [Start free](https://revenuesensor.com/?utm_source=github&utm_medium=docs&utm_campaign=revenue-sensor-tutorials), no credit card required.</sub>
+<sub>Want this done automatically? Revenue Sensor connects App Store Connect, Google Play and your ad networks and shows real profit for every app, one net figure after commission, tax and refunds, per app, country and day. [Start free](https://revenuesensor.com/?utm_source=github&utm_medium=docs&utm_campaign=revenue-sensor-tutorials), no credit card required.</sub>

@@ -193,6 +193,6 @@ Check by adding every row: 59.97 - 9.00 - 19.99 + 3.00 = 33.98.
 
 ---
 
-[← Previous: How to track mobile app revenue across both stores](02-track-mobile-app-revenue.md) · [All tutorials](README.md) · [Next: How to calculate app advertising profitability →](04-calculate-app-advertising-profitability.md)
+[← Previous: How to track mobile app revenue across both stores](02-track-mobile-app-revenue.md) · [All tutorials](README.md) · [Next: How to organize app performance data in one weekly sheet →](04-organize-app-performance-data.md)
 
-<sub>Want this done automatically? Revenue Sensor connects App Store Connect, Google Play and your ad networks and shows real profit and true ROAS for every app, one net figure after commission, tax and refunds, per app, country and day. [Start free](https://revenuesensor.com/?utm_source=github&utm_medium=docs&utm_campaign=revenue-sensor-tutorials), no credit card required.</sub>
+<sub>Want this done automatically? Revenue Sensor connects App Store Connect, Google Play and your ad networks and shows real profit for every app, one net figure after commission, tax and refunds, per app, country and day. [Start free](https://revenuesensor.com/?utm_source=github&utm_medium=docs&utm_campaign=revenue-sensor-tutorials), no credit card required.</sub>

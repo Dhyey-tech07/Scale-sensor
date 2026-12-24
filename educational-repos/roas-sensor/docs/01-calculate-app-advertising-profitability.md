@@ -2,7 +2,7 @@
 
 **By the end you will be able to calculate ROAS, CPI, revenue per install, profit and payback day for a cohort of installs, and set a target ROAS that actually means break-even for your app.**
 
-**Time:** 15 min · **Level:** Intermediate · **You need:** your combined revenue sheet (see [tutorial 02](02-track-mobile-app-revenue.md)), ad spend per network, install counts, ideally revenue by install date · **Last reviewed:** December 2026
+**Time:** 15 min · **Level:** Intermediate · **You need:** your combined revenue sheet (see [How to track mobile app revenue across both stores](../../revenue-sensor/docs/02-track-mobile-app-revenue.md)), ad spend per network, install counts, ideally revenue by install date · **Last reviewed:** December 2026
 
 ## What you will learn
 
@@ -24,12 +24,12 @@ flowchart LR
 
 Every profitability number divides or subtracts revenue and ad spend. If revenue is customer paid in one place and payout in another, the numbers cannot be compared.
 
-Use the basis you chose in [tutorial 01](01-the-three-revenue-numbers.md). This tutorial uses **payout**, because ad spend is real money you paid, so it should be compared with real money you received.
+Use the revenue basis your team agreed on (see [The three revenue numbers](../../revenue-sensor/docs/01-the-three-revenue-numbers.md)). This tutorial uses **payout**, because ad spend is real money you paid, so it should be compared with real money you received.
 
 > [!IMPORTANT]
 > Ad platforms report revenue the way they measure it, which may be before store commission and tax. Check each platform's own settings. A platform showing "120% ROAS" may be below break-even on payout. Never compare a platform's ROAS with your own target until you know which basis it uses.
 
-**Done when:** your [metric definitions](../templates/metric-definitions.md) say "ROAS revenue = payout".
+**Done when:** your [ad metrics definitions](../templates/ad-metrics-definitions.md) say "ROAS revenue = payout".
 
 ## Step 2: Collect ad spend in the same currency and calendar
 
@@ -204,6 +204,6 @@ Break-even on a customer-paid basis: 1 / 0.70 = **142.9%**. A platform reporting
 
 ---
 
-[← Previous: How to understand Google Play Console financial data](03-understand-google-play-console-data.md) · [All tutorials](README.md) · [Next: How to organize app performance data in one weekly sheet →](05-organize-app-performance-data.md)
+[All tutorials](README.md) · [Back to ROAS Sensor](../README.md)
 
-<sub>Want this done automatically? Revenue Sensor connects App Store Connect, Google Play and your ad networks and shows real profit and true ROAS for every app, one net figure after commission, tax and refunds, per app, country and day. [Start free](https://revenuesensor.com/?utm_source=github&utm_medium=docs&utm_campaign=revenue-sensor-tutorials), no credit card required.</sub>
+<sub>Want this done automatically? ROAS Sensor ties every sale to the ad click that earned it and shows ROAS per channel, campaign and creative, with refunds netted out. [Start free](https://roassensor.com/?utm_source=github&utm_medium=docs&utm_campaign=roas-sensor-tutorials), no credit card required.</sub>

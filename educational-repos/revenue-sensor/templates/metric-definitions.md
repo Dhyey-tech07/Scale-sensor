@@ -9,7 +9,6 @@ Agree on these once, then use them everywhere: dashboards, spreadsheets and team
 |---|---|---|---|---|
 | Revenue | Money from store sales on the basis chosen above | Sum of rows on that basis | Use the same basis everywhere | |
 | Profit | What is left after ad spend | Revenue − Ad spend | Add other costs if your team tracks them | |
-| ROAS | Revenue returned per unit of ad spend | Revenue ÷ Ad spend | Say whether it is platform or blended | |
 | Margin | Share of revenue kept as profit | Profit ÷ Revenue | Show a dash when revenue is zero | |
 | CPI | Cost of one install | Ad spend ÷ Installs | Use one install source | |
 | Revenue per install | Revenue earned per install | Revenue ÷ Installs | Not the same as revenue per active user | |

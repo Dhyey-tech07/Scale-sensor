@@ -21,8 +21,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Diagram: reviews from the App Store, Google Play and Google Business Profile flow into AI Review Sensor." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" alt="Diagram: reviews from the App Store, Google Play and Google Business Profile flow into AI Review Sensor." width="100%">
 </picture>
 
 </div>
@@ -80,7 +80,7 @@ New here? Start with [How to collect your App Store and Google Play reviews in o
 
 ## Part of Scale Sensor
 
-AI Review Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [Refund Sensor](../refund-sensor) · [ASO Sensor](../aso-sensor).
+AI Review Sensor is one of the Sensors in [Scale Sensor](https://scalesensor.com?utm_source=github&utm_medium=readme): one account, one bill and one console for your app business. Also see [Revenue Sensor](../revenue-sensor) · [Refund Sensor](../refund-sensor) · [ROAS Sensor](../roas-sensor) · [ASO Sensor](../aso-sensor).
 
 ## Get help
 

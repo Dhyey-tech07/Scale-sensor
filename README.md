@@ -11,7 +11,7 @@ Every purchase, refund, review, install and rank, in one place.<br>
 One account, one bill and one console for iOS and Android app teams.
 
 [![plan: free forever](https://img.shields.io/badge/plan-free_forever-22C55F?style=flat-square)](https://scalesensor.com/pricing?utm_source=github&utm_medium=readme)
-[![setup: no SDK](https://img.shields.io/badge/setup-no_SDK-5D53DB?style=flat-square)](https://scalesensor.com/docs?utm_source=github&utm_medium=readme)
+[![security: ISO 27001 | SOC 2](https://img.shields.io/badge/security-ISO_27001_%7C_SOC_2-5D53DB?style=flat-square)](https://scalesensor.com/security?utm_source=github&utm_medium=readme)
 [![platforms: iOS | Android](https://img.shields.io/badge/platforms-iOS_%7C_Android-0EA5E9?style=flat-square)](https://scalesensor.com?utm_source=github&utm_medium=readme)
 [![MCP: Claude | ChatGPT | Cursor](https://img.shields.io/badge/MCP-Claude_%7C_ChatGPT_%7C_Cursor-E8644A?style=flat-square)](https://scalesensor.com/mcp?utm_source=github&utm_medium=readme)
 
@@ -26,8 +26,8 @@ One account, one bill and one console for iOS and Android app teams.
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" alt="Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor." width="100%">
 </picture>
 
 </div>
@@ -40,18 +40,19 @@ Each Sensor answers one money question. Turn on the ones you need, from the same
 
 | Sensor | What it does | Status | Free guide |
 |---|---|---|---|
-| <img src="assets/brand/revenue.svg" width="28" alt=""><br>**[Revenue Sensor](https://scalesensor.com/revenue-sensor?utm_source=github&utm_medium=readme)** | Brings ad spend and store revenue together, so you see true ROAS and real profit for every app. | Live · free plan | [Mobile App Revenue Analytics](educational-repos/revenue-sensor) |
+| <img src="assets/brand/revenue.svg" width="28" alt=""><br>**[Revenue Sensor](https://scalesensor.com/revenue-sensor?utm_source=github&utm_medium=readme)** | Brings ad spend and store revenue together, so you see real profit for every app. | Live · free plan | [Mobile App Revenue Analytics](educational-repos/revenue-sensor) |
 | <img src="assets/brand/refund.svg" width="28" alt=""><br>**[Refund Sensor](https://scalesensor.com/refund-sensor?utm_source=github&utm_medium=readme)** | Answers every Apple refund request with real transaction evidence, before Apple's deadline. | Live for the App Store | [App Store Refund Management](educational-repos/refund-sensor) |
 | <img src="assets/brand/aireview.svg" width="28" alt=""><br>**[AI Review Sensor](https://scalesensor.com/ai-review-sensor?utm_source=github&utm_medium=readme)** | One inbox for App Store, Google Play and Google Business Profile reviews, with replies in your brand voice. | Live · free plan | [App Review Analysis](educational-repos/ai-review-sensor) |
-| <img src="assets/brand/aso.svg" width="28" alt=""><br>**[ASO Sensor](https://scalesensor.com/aso-sensor?utm_source=github&utm_medium=readme)** | Tracks keyword ranks, competitors and listing changes, and shows which changes worked. | Live · free on every account | [Mobile App ASO Checklist](educational-repos/aso-sensor) |
+| <img src="assets/brand/roas.svg" width="28" alt=""><br>**[ROAS Sensor](https://scalesensor.com/roas-sensor?utm_source=github&utm_medium=readme)** | Ties every sale to the ad click that earned it and shows ROAS per channel, campaign and creative. | Live · free in beta | [App Advertising Profitability](educational-repos/roas-sensor) |
+| <img src="assets/brand/aso.svg" width="28" alt=""><br>**[ASO Sensor](https://scalesensor.com/aso-sensor?utm_source=github&utm_medium=readme)** | Tracks keyword ranks, competitors and listing changes, and shows which changes worked. | Live · free in beta | [Mobile App ASO Checklist](educational-repos/aso-sensor) |
 
 ## How it works
 
 1. **Sign in** with a code sent to your email. There is no password.
-2. **Connect** App Store Connect, Google Play Console and your ad accounts, each on its own sign-in screen or with a key you create. Nothing ships in your app.
+2. **Connect** App Store Connect, Google Play Console and your ad accounts, each on its own sign-in screen or with a key you create. Revenue, Refund, AI Review and ASO Sensor need nothing in your app. ROAS Sensor adds one SDK to your app (or one script tag to a website) to trace sales back to ads.
 3. **Open any Sensor** from one console. Your team, your plan and your bill are shared across all of them.
 
-Every connection reads through the platform's own published API. Scale Sensor cannot close an account, remove an app or change an ad budget.
+Every connection reads through the platform's own published API. Scale Sensor cannot close an account or remove an app. It writes in only three places, each one you approve: review replies, Apple refund responses, and ROAS Sensor rules you switch to Live.
 
 ## Built into the platform
 
@@ -60,7 +61,42 @@ Every connection reads through the platform's own published API. Scale Sensor ca
 | **[Ask Sena](https://scalesensor.com/platform/ask?utm_source=github&utm_medium=readme)** | Ask a question in plain English. Sena reads your Sensors, and every answer names the Sensors it read. On every plan. |
 | **Monthly Performance Report** | A PDF emailed to the workspace owner on the 1st of every month, covering Revenue, Refund and AI Review Sensor. On every plan. |
 | **Team roles** | Invite teammates as Manager, Sales & Marketing or Developer, with full or custom access and an optional end date. |
-| **One bill** | Free, Starter and Pro plans. Revenue, Refund and AI Review Sensor together on the same plan are sold as the Suite. Yearly billing is 20% off. |
+
+## Pricing
+
+**Start free. Grow when it pays.** Connect every app on the free plan. Move up to the Suite for all three paid Sensors at one fixed price.
+
+| | Free | Starter | Pro |
+|---|---|---|---|
+| **Price** | **$0**<br>No credit card needed | **$79.99** per month<br>or $63.99 per month, billed yearly | **$99.99** per month<br>or $79.99 per month, billed yearly |
+| **Best for** | See what your apps really earn. | Stop the leaks on a growing app. | Every app on autopilot, no caps. |
+| **Includes** | Unlimited apps, ad accounts and integrations<br>Live net revenue, after fees, tax and refunds<br>30 days of revenue history, updated daily<br>1,000 AI review replies in total, in the reviewer's language<br>Up to $1,000 of refunds recovered in total<br>ROAS and ASO Sensor with every feature<br>Ask Sena about your own numbers | Everything in Free<br>Revenue, Refund and AI Review Sensor, all on Starter<br>1,000 AI review replies every month<br>Up to $1,000 of refunds recovered every month<br>90 days of revenue history, refreshed every 3 hours<br>Country, campaign and per-app reports, with trends<br>Daily revenue roundup email<br>Refund alerts forwarded to your own systems<br>Team members with roles<br>Spam and abuse reviews flagged for you<br>ASO and SEO keyword suggestions | Everything in Starter, with all three Sensors on Pro<br>Unlimited AI review replies<br>Unlimited refund recovery<br>6 months of revenue history, refreshed every 30 minutes<br>Forecasting, cohorts, funnel and chat with your data<br>Priority support |
+
+**Every Sensor on one account.** Buy a paid Sensor on its own, or take Revenue, Refund and AI Review Sensor together in the Suite.
+
+| Sensor | Free | Starter | Pro |
+|---|---|---|---|
+| <img src="assets/brand/revenue.svg" width="20" alt=""> Revenue Sensor | $0 | $39.99 per month | $59.99 per month |
+| <img src="assets/brand/refund.svg" width="20" alt=""> Refund Sensor | $0 | $29.99 per month | $49.99 per month |
+| <img src="assets/brand/aireview.svg" width="20" alt=""> AI Review Sensor | $0 | $29.99 per month | $49.99 per month |
+| <img src="assets/brand/roas.svg" width="20" alt=""> ROAS Sensor | Every feature, free | Free on every plan during its beta | Free on every plan during its beta |
+| <img src="assets/brand/aso.svg" width="20" alt=""> ASO Sensor | Every feature, free | Free on every plan during its beta | Free on every plan during its beta |
+| **Suite** (Revenue, Refund and AI Review) | $0 | $79.99 per month | $99.99 per month |
+
+Free forever tier · No credit card · Cancel any time. Full details on the [pricing page](https://scalesensor.com/pricing?utm_source=github&utm_medium=readme).
+
+### How billing works
+
+One account, one bill.
+
+- No credit card to start. The free tier is free for as long as you want it.
+- The Suite is one fixed price for Revenue, Refund and AI Review Sensor on the same plan and billing cycle.
+- Billed yearly, the Suite and every Sensor bought on its own are 20% less than their monthly price.
+- Monthly limits on Starter reset on your billing date, on yearly billing too. Unused allowance does not carry over.
+- Upgrade any time and it applies immediately, prorated.
+- Downgrade or cancel any time. It applies at the end of the billing cycle.
+- Billing runs through Paddle as merchant of record, so invoices and tax are handled for you.
+- One bill for every paid Sensor on the account, charged in US dollars.
 
 ## Build with AI agents
 
@@ -77,13 +113,15 @@ Practical, vendor-neutral tutorials for the money side of running an app. No sig
 
 | Guide | You will learn to | Inside |
 |---|---|---|
-| **[Mobile App Revenue Analytics](educational-repos/revenue-sensor)** | Read store revenue three ways, track both stores in one sheet and calculate real ad profitability | 5 tutorials · 4 templates |
+| **[Mobile App Revenue Analytics](educational-repos/revenue-sensor)** | Read store revenue three ways, track both stores in one sheet and read your numbers every week | 4 tutorials · 4 templates |
 | **[App Store Refund Management](educational-repos/refund-sensor)** | Follow a refund through each store, answer Apple's refund requests correctly and measure your refund rate | 5 tutorials · 3 templates |
 | **[App Review Analysis](educational-repos/ai-review-sensor)** | Collect reviews, tag them, find bugs, reply well and send a weekly review report | 5 tutorials · 4 templates |
+| **[App Advertising Profitability](educational-repos/roas-sensor)** | Calculate ROAS, CPI, revenue per install and payback day, and set a break-even target | 1 tutorial · 1 template |
 | **[Mobile App ASO Checklist](educational-repos/aso-sensor)** | Write titles and subtitles, research keywords, fill Apple's keyword field and test screenshots | 5 tutorials · 4 templates |
 
 ## Security and privacy
 
+- **ISO 27001:2022 certified and AICPA SOC 2 compliant.** Audited by independent assessors, not a self-assessment.
 - Store and ad keys are encrypted at rest and never shown again, not even to you.
 - Each Sensor keeps its own database. Card details never reach Scale Sensor: payments go through Paddle.
 - Scale Sensor does not train AI models on your data.
@@ -100,5 +138,15 @@ Read more on the [security page](https://scalesensor.com/security?utm_source=git
 Follow us on [LinkedIn](https://www.linkedin.com/company/scalesensor/), [X](https://x.com/ScaleSensor) and [YouTube](https://www.youtube.com/@ScaleSensor).
 
 ---
+
+<div align="center">
+
+<b>Certified</b>
+
+<img src="assets/certifications/iso-27001-2022.svg" height="72" alt="ISO 27001:2022 certified">&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/certifications/aicpa-soc-2.svg" height="72" alt="AICPA SOC 2 compliant">
+
+<sub>ISO 27001:2022 certified · AICPA SOC 2 compliant</sub>
+
+</div>
 
 <sub>App Store and Apple are trademarks of Apple Inc. Google Play is a trademark of Google LLC. Other product names belong to their owners. The guides here are independent and not endorsed by Apple or Google.</sub>
