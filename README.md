@@ -4,8 +4,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/scalesensor-logo-light.svg">
-  <img src="assets/brand/scalesensor-logo-dark.svg" alt="Scale Sensor" height="44">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/scalesensor-logo-dark.svg">
+  <img src="assets/brand/scalesensor-logo-light.svg" alt="Scale Sensor" height="44">
 </picture>
 
 Every purchase, refund, review, install and rank, in one place. **Scale Sensor** is the platform that counts, protects and grows what your iOS and Android apps earn: one account, one bill and one console over a set of Sensors, each built for one job.
