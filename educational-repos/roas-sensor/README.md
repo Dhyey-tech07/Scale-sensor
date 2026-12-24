@@ -7,7 +7,7 @@
 **Know which ad spend actually returns**
 
 [![status: live](https://img.shields.io/badge/status-live-22C55F?style=flat-square)](https://roassensor.com?utm_source=github&utm_medium=readme)
-[![price: free in beta](https://img.shields.io/badge/price-free_in_beta-FF5A5F?style=flat-square)](https://roassensor.com/?utm_source=github&utm_medium=readme#pricing)
+[![price: free](https://img.shields.io/badge/price-free-FF5A5F?style=flat-square)](https://roassensor.com/?utm_source=github&utm_medium=readme#pricing)
 [![ad networks: 8](https://img.shields.io/badge/ad_networks-8-FF5A5F?style=flat-square)](#connects-to)
 [![SDKs: iOS | Android | Flutter | RN | Unity](https://img.shields.io/badge/SDKs-iOS_%7C_Android_%7C_Flutter_%7C_RN_%7C_Unity-FF5A5F?style=flat-square)](#sdks)
 
@@ -34,7 +34,7 @@ Stop guessing which ad dollars actually return. **ROAS Sensor** ties every sale 
 New to ROAS Sensor? [Start free](https://roassensor.com?utm_source=github&utm_medium=readme) with your Scale Sensor login. Every feature is included, with no credit card and no caps on apps, ad accounts or teammates.
 
 > [!NOTE]
-> ROAS Sensor is free on every Scale Sensor account during its beta. Apps need the ROAS Sensor SDK for ad attribution; revenue from RevenueCat still arrives without it, but reads as unattributed except for Apple Search Ads.
+> ROAS Sensor is free on every Scale Sensor account. Apps need the ROAS Sensor SDK for ad attribution; revenue from RevenueCat still arrives without it, but reads as unattributed except for Apple Search Ads.
 
 ## What it does
 

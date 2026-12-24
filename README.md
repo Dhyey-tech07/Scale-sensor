@@ -43,8 +43,8 @@ Each Sensor answers one money question. Turn on the ones you need, from the same
 | <img src="assets/brand/revenue.svg" width="28" alt=""><br>**[Revenue Sensor](https://scalesensor.com/revenue-sensor?utm_source=github&utm_medium=readme)** | Brings ad spend and store revenue together, so you see real profit for every app. | Live · free plan | [Mobile App Revenue Analytics](educational-repos/revenue-sensor) |
 | <img src="assets/brand/refund.svg" width="28" alt=""><br>**[Refund Sensor](https://scalesensor.com/refund-sensor?utm_source=github&utm_medium=readme)** | Answers every Apple refund request with real transaction evidence, before Apple's deadline. | Live for the App Store | [App Store Refund Management](educational-repos/refund-sensor) |
 | <img src="assets/brand/aireview.svg" width="28" alt=""><br>**[AI Review Sensor](https://scalesensor.com/ai-review-sensor?utm_source=github&utm_medium=readme)** | One inbox for App Store, Google Play and Google Business Profile reviews, with replies in your brand voice. | Live · free plan | [App Review Analysis](educational-repos/ai-review-sensor) |
-| <img src="assets/brand/roas.svg" width="28" alt=""><br>**[ROAS Sensor](https://scalesensor.com/roas-sensor?utm_source=github&utm_medium=readme)** | Ties every sale to the ad click that earned it and shows ROAS per channel, campaign and creative. | Live · free in beta | [App Advertising Profitability](educational-repos/roas-sensor) |
-| <img src="assets/brand/aso.svg" width="28" alt=""><br>**[ASO Sensor](https://scalesensor.com/aso-sensor?utm_source=github&utm_medium=readme)** | Tracks keyword ranks, competitors and listing changes, and shows which changes worked. | Live · free in beta | [Mobile App ASO Checklist](educational-repos/aso-sensor) |
+| <img src="assets/brand/roas.svg" width="28" alt=""><br>**[ROAS Sensor](https://scalesensor.com/roas-sensor?utm_source=github&utm_medium=readme)** | Ties every sale to the ad click that earned it and shows ROAS per channel, campaign and creative. | Live · free | [App Advertising Profitability](educational-repos/roas-sensor) |
+| <img src="assets/brand/aso.svg" width="28" alt=""><br>**[ASO Sensor](https://scalesensor.com/aso-sensor?utm_source=github&utm_medium=readme)** | Tracks keyword ranks, competitors and listing changes, and shows which changes worked. | Live · free | [Mobile App ASO Checklist](educational-repos/aso-sensor) |
 
 ## How it works
 
@@ -146,7 +146,7 @@ Every connection reads through the platform's own published API. Scale Sensor ca
 | <img src="assets/brand/aso.svg" width="20" alt=""> ASO Sensor | Free | Free | Free |
 | **Suite**: Revenue, Refund and AI Review together | $0 | **$79.99 /mo** | **$99.99 /mo** |
 
-ROAS and ASO Sensor sell no paid plan during their beta: every feature is free on every account. Billed yearly, every price above is 20% less.
+ROAS and ASO Sensor have no paid plan: every feature is free on every account. Billed yearly, every price above is 20% less.
 
 Free forever tier · No credit card · Cancel any time. Full details on the [pricing page](https://scalesensor.com/pricing?utm_source=github&utm_medium=readme).
 
