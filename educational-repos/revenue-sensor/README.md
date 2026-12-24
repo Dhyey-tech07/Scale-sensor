@@ -1,13 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img align="right" width="320" src="assets/how-it-works-light.svg" alt="Diagram: store revenue and ad spend flow into Revenue Sensor, which shows profit, ROAS and daily briefs.">
-</picture>
+<div align="center">
 
-# <img src="../../assets/brand/revenue.svg" width="34" alt=""> Revenue Sensor
+<img src="../../assets/brand/revenue.svg" width="64" alt="">
 
-The marketing P&L for app businesses. **Revenue Sensor** brings your ad spend and app revenue together, so you see true ROAS and real profit for every app, net of refunds, tax and store fees.
+# Revenue Sensor
 
-New to Revenue Sensor? [Start free](https://revenuesensor.com?utm_source=github&utm_medium=readme) with no credit card, and get your first real profit number in about ten minutes.
+**True ROAS and real profit for every app**
+
+[![status: live](https://img.shields.io/badge/status-live-22C55F?style=flat-square)](https://revenuesensor.com?utm_source=github&utm_medium=readme)
+[![plan: free forever](https://img.shields.io/badge/plan-free_forever-5D53DB?style=flat-square)](https://revenuesensor.com/pricing?utm_source=github&utm_medium=readme)
+[![setup: no SDK](https://img.shields.io/badge/setup-no_SDK-5D53DB?style=flat-square)](https://revenuesensor.com/docs?utm_source=github&utm_medium=readme)
+[![connectors: 10 live](https://img.shields.io/badge/connectors-10_live-5D53DB?style=flat-square)](#connects-to)
 
 [Website](https://revenuesensor.com?utm_source=github&utm_medium=readme) ·
 [Docs](https://revenuesensor.com/docs?utm_source=github&utm_medium=readme) ·
@@ -16,7 +18,20 @@ New to Revenue Sensor? [Start free](https://revenuesensor.com?utm_source=github&
 [Blog](https://revenuesensor.com/blog?utm_source=github&utm_medium=readme) ·
 [Free guides](#free-guides)
 
-<br clear="right" />
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+  <img src="assets/how-it-works-light.svg" alt="Diagram: store revenue and ad spend flow into Revenue Sensor, which shows profit, ROAS and daily briefs." width="100%">
+</picture>
+
+</div>
+
+<br>
+
+The marketing P&L for app businesses. **Revenue Sensor** brings your ad spend and app revenue together, so you see true ROAS and real profit for every app, net of refunds, tax and store fees.
+
+New to Revenue Sensor? [Start free](https://revenuesensor.com?utm_source=github&utm_medium=readme) with no credit card, and get your first real profit number in about ten minutes.
 
 ## What it does
 

@@ -1,20 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img align="right" width="320" src="assets/how-it-works-light.svg" alt="Diagram: App Store and Google Play data flow into ASO Sensor, which tracks ranks, competitors and impact.">
-</picture>
+<div align="center">
 
-# <img src="../../assets/brand/aso.svg" width="34" alt=""> ASO Sensor
+<img src="../../assets/brand/aso.svg" width="64" alt="">
 
-Track every change. Prove every win. Plan every move. **ASO Sensor** watches your keywords, rankings, competitors and store listing changes on the App Store and Google Play, and tells you which changes worked.
+# ASO Sensor
 
-New to ASO Sensor? [Start free](https://asosensor.com?utm_source=github&utm_medium=readme). It is free on every Scale Sensor account. Add any app by searching or pasting its store link.
+**Track every change. Prove every win. Plan every move.**
+
+[![status: live](https://img.shields.io/badge/status-live-22C55F?style=flat-square)](https://asosensor.com?utm_source=github&utm_medium=readme)
+[![price: free](https://img.shields.io/badge/price-free-0EA5E9?style=flat-square)](https://asosensor.com/pricing?utm_source=github&utm_medium=readme)
+[![ranks: daily](https://img.shields.io/badge/ranks-daily-0EA5E9?style=flat-square)](#what-it-does)
+[![stores: App Store | Google Play](https://img.shields.io/badge/stores-App_Store_%7C_Google_Play-0EA5E9?style=flat-square)](#connects-to)
 
 [Website](https://asosensor.com?utm_source=github&utm_medium=readme) ·
 [Features](https://asosensor.com/features?utm_source=github&utm_medium=readme) ·
 [Pricing](https://asosensor.com/pricing?utm_source=github&utm_medium=readme) ·
 [Free guides](#free-guides)
 
-<br clear="right" />
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+  <img src="assets/how-it-works-light.svg" alt="Diagram: App Store and Google Play data flow into ASO Sensor, which tracks ranks, competitors and impact." width="100%">
+</picture>
+
+</div>
+
+<br>
+
+Track every change. Prove every win. Plan every move. **ASO Sensor** watches your keywords, rankings, competitors and store listing changes on the App Store and Google Play, and tells you which changes worked.
+
+New to ASO Sensor? [Start free](https://asosensor.com?utm_source=github&utm_medium=readme). It is free on every Scale Sensor account. Add any app by searching or pasting its store link.
 
 ## What it does
 

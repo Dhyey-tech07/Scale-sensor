@@ -1,4 +1,127 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 528" width="640" height="528" role="img" aria-label="Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor."><title>Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor.</title><rect width="640" height="528" rx="20" fill="#ffffff"/><text x="320.0" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#505967" text-anchor="middle">YOUR APP BUSINESS</text><rect x="154.5" y="58" width="153" height="34" rx="17" fill="#f6f7f9" stroke="#e4e7ec"/><text x="231.0" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#101010" text-anchor="middle">App Store Connect</text><rect x="317.5" y="58" width="168" height="34" rx="17" fill="#f6f7f9" stroke="#e4e7ec"/><text x="401.5" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#101010" text-anchor="middle">Google Play Console</text><rect x="161.5" y="102" width="109" height="34" rx="17" fill="#f6f7f9" stroke="#e4e7ec"/><text x="216.0" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#101010" text-anchor="middle">Ad networks</text><rect x="280.5" y="102" width="198" height="34" rx="17" fill="#f6f7f9" stroke="#e4e7ec"/><text x="379.5" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#101010" text-anchor="middle">Google Business Profile</text><line x1="320.0" y1="150" x2="320.0" y2="177" stroke="#a4adba" stroke-width="2"/><path d="M314.0 176 L320.0 186 L326.0 176 Z" fill="#a4adba"/><rect x="120" y="192" width="400" height="92" rx="18" fill="#101010"/><svg x="232.70432656908076" y="208" width="174.59134686183845" height="34" viewBox="102.19 86.43 1743.5 339.53"><g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 538" width="1200" height="538" role="img" aria-label="Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor."><title>Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor.</title><rect width="1200" height="538" rx="20" fill="#ffffff"/><text x="185" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#505967" text-anchor="middle">YOUR APP BUSINESS</text><text x="1010" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#505967" text-anchor="middle">SENSORS</text><rect x="40" y="132.0" width="290" height="64" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><text x="185" y="171.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="550" fill="#101010" text-anchor="middle">App Store Connect</text><path d="M330 164.0 C367.5 164.0, 367.5 287.0, 405 287.0" fill="none" stroke="#a4adba" stroke-width="2"/><circle cx="405" cy="287.0" r="4" fill="#a4adba"/><rect x="40" y="214.0" width="290" height="64" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><text x="185" y="253.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="550" fill="#101010" text-anchor="middle">Google Play Console</text><path d="M330 246.0 C367.5 246.0, 367.5 287.0, 405 287.0" fill="none" stroke="#a4adba" stroke-width="2"/><circle cx="405" cy="287.0" r="4" fill="#a4adba"/><rect x="40" y="296.0" width="290" height="64" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><text x="185" y="335.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="550" fill="#101010" text-anchor="middle">Ad networks</text><path d="M330 328.0 C367.5 328.0, 367.5 287.0, 405 287.0" fill="none" stroke="#a4adba" stroke-width="2"/><circle cx="405" cy="287.0" r="4" fill="#a4adba"/><rect x="40" y="378.0" width="290" height="64" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><text x="185" y="417.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="550" fill="#101010" text-anchor="middle">Google Business Profile</text><path d="M330 410.0 C367.5 410.0, 367.5 287.0, 405 287.0" fill="none" stroke="#a4adba" stroke-width="2"/><circle cx="405" cy="287.0" r="4" fill="#a4adba"/><path d="M795 287.0 C822.5 287.0, 822.5 134.0, 850 134.0" fill="none" stroke="#5D53DB" stroke-width="2"/><circle cx="850" cy="134.0" r="4" fill="#5D53DB"/><rect x="850" y="92.0" width="320" height="84" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><rect x="850" y="108.0" width="5" height="52" rx="2.5" fill="#5D53DB"/><svg x="870" y="112.0" width="44" height="44" viewBox="102.38 86.5 307.25 339" preserveAspectRatio="xMidYMid meet"><g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g clip-path="url(#r0clip0_2584_2)">
+<g>
+<g>
+<mask id="r0mask0_2584_2" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+<g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 0H512V512H0V0ZM86.809 235.708L159.413 277.625L149.634 294.562L77.031 252.644L86.809 235.708ZM362.366 217.438L434.969 259.356L425.191 276.292L352.587 234.375L362.366 217.438ZM275.787 144.604L348.391 102.686L358.169 119.623L285.566 161.54L275.787 144.604ZM153.831 392.377L226.434 350.46L236.213 367.396L163.609 409.314L153.831 392.377Z" fill="white"></path>
+</g>
+</mask>
+<g mask="url(#r0mask0_2584_2)">
+<g>
+<path d="M238.311 107.12C243.689 104.015 249.79 102.38 256 102.38C262.21 102.38 268.311 104.015 273.689 107.12L376.089 166.241C381.467 169.346 385.933 173.812 389.038 179.19C392.143 184.568 393.778 190.669 393.778 196.879V315.121C393.778 321.331 392.143 327.431 389.038 332.809C385.933 338.188 381.467 342.654 376.089 345.759L273.689 404.88C268.311 407.985 262.21 409.619 256 409.619C249.79 409.619 243.689 407.985 238.311 404.88L135.911 345.759C130.533 342.654 126.067 338.188 122.962 332.809C119.857 327.431 118.222 321.331 118.222 315.121V196.879C118.222 190.669 119.857 184.568 122.962 179.19C126.067 173.812 130.533 169.346 135.911 166.241L238.311 107.12Z" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+</g>
+</g>
+<g>
+<path d="M118.222 235.574L153.6 256" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M393.778 276.426L358.4 256" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+<g>
+<path d="M204.8 262.043V313.243" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M256 230.399V293.686" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M307.2 198.757V274.13" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="r0clip0_2584_2">
+<rect width="512" height="512" fill="white"></rect>
+</clipPath>
+</defs></svg><text x="928" y="130.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#101010" text-anchor="start">Revenue Sensor</text><text x="928" y="154.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="450" fill="#505967" text-anchor="start">Real profit, true ROAS</text><path d="M795 287.0 C822.5 287.0, 822.5 236.0, 850 236.0" fill="none" stroke="#22C55F" stroke-width="2"/><circle cx="850" cy="236.0" r="4" fill="#22C55F"/><rect x="850" y="194.0" width="320" height="84" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><rect x="850" y="210.0" width="5" height="52" rx="2.5" fill="#22C55F"/><svg x="870" y="214.0" width="44" height="44" viewBox="102.38 86.5 307.25 339" preserveAspectRatio="xMidYMid meet"><g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g>
+<g clip-path="url(#r1clip0_2584_2)">
+<g>
+<g>
+<mask id="r1mask0_2584_2" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+<g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 0H512V512H0V0ZM86.809 235.708L159.413 277.625L149.634 294.562L77.031 252.644L86.809 235.708ZM362.366 217.438L434.969 259.356L425.191 276.292L352.587 234.375L362.366 217.438ZM275.787 144.604L348.391 102.686L358.169 119.623L285.566 161.54L275.787 144.604ZM153.831 392.377L226.434 350.46L236.213 367.396L163.609 409.314L153.831 392.377Z" fill="white"></path>
+</g>
+</mask>
+<g mask="url(#r1mask0_2584_2)">
+<g>
+<path d="M238.312 107.12C243.69 104.015 249.791 102.38 256.001 102.38C262.211 102.38 268.312 104.015 273.69 107.12L376.09 166.241C381.468 169.346 385.934 173.812 389.039 179.19C392.144 184.568 393.779 190.669 393.779 196.879V315.121C393.779 321.331 392.144 327.431 389.039 332.809C385.934 338.188 381.468 342.654 376.09 345.759L273.69 404.88C268.312 407.985 262.211 409.619 256.001 409.619C249.791 409.619 243.69 407.985 238.312 404.88L135.912 345.759C130.534 342.654 126.068 338.188 122.962 332.809C119.857 327.431 118.223 321.331 118.223 315.121V196.879C118.223 190.669 119.857 184.568 122.962 179.19C126.068 173.812 130.534 169.346 135.912 166.241L238.312 107.12Z" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+</g>
+</g>
+<g>
+<path d="M118.223 235.574L153.601 256" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M393.776 276.426L358.398 256" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+<g>
+<path d="M220.985 299.289H272.185C281.568 299.289 290.566 295.562 297.201 288.927C303.835 282.293 307.563 273.294 307.563 263.911C307.563 254.528 303.835 245.53 297.201 238.895C290.566 232.261 281.568 228.533 272.185 228.533H209.258" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M182.672 228.533L212.552 201.506V255.559L182.672 228.533Z" fill="#22C55F" stroke="#22C55F" stroke-width="9.233" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="r1clip0_2584_2">
+<rect width="512" height="512" fill="white"></rect>
+</clipPath>
+</defs></svg><text x="928" y="232.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#101010" text-anchor="start">Refund Sensor</text><text x="928" y="256.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="450" fill="#505967" text-anchor="start">Apple refunds answered</text><path d="M795 287.0 C822.5 287.0, 822.5 338.0, 850 338.0" fill="none" stroke="#E8644A" stroke-width="2"/><circle cx="850" cy="338.0" r="4" fill="#E8644A"/><rect x="850" y="296.0" width="320" height="84" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><rect x="850" y="312.0" width="5" height="52" rx="2.5" fill="#E8644A"/><svg x="870" y="316.0" width="44" height="44" viewBox="102.38 86.5 307.25 339" preserveAspectRatio="xMidYMid meet"><g clip-path="url(#r2clip0_2894_368)">
+<mask id="r2mask0_2894_368" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+<path d="M511.5 0.5V511.5H0.5V0.5H511.5ZM226.184 350.027L153.581 391.944L153.148 392.194L153.398 392.627L163.176 409.564L163.426 409.997L163.859 409.747L236.463 367.829L236.896 367.579L236.646 367.146L226.867 350.21L226.617 349.777L226.184 350.027ZM86.376 235.458L76.5977 252.394L76.3477 252.827L76.7812 253.077L149.384 294.995L149.817 295.245L150.067 294.812L159.846 277.875L160.096 277.442L159.663 277.192L87.0586 235.275L86.626 235.025L86.376 235.458ZM361.933 217.188L352.154 234.125L351.904 234.558L352.337 234.808L424.941 276.725L425.374 276.975L425.624 276.542L435.402 259.606L435.652 259.173L435.219 258.923L362.616 217.005L362.183 216.755L361.933 217.188ZM348.141 102.253L275.537 144.171L275.104 144.421L275.354 144.854L285.133 161.79L285.383 162.223L285.816 161.973L358.419 120.056L358.852 119.806L358.602 119.373L348.824 102.436L348.574 102.003L348.141 102.253Z" fill="white" stroke="white"/>
+</mask>
+<g mask="url(#r2mask0_2894_368)">
+<path d="M238.312 107.12C243.69 104.015 249.791 102.38 256.001 102.38C262.211 102.38 268.312 104.015 273.69 107.12L376.09 166.241C381.468 169.346 385.934 173.812 389.039 179.19C392.144 184.568 393.779 190.669 393.779 196.879V315.121C393.779 321.331 392.144 327.431 389.039 332.809C385.934 338.188 381.468 342.654 376.09 345.759L273.69 404.88C268.312 407.985 262.211 409.619 256.001 409.619C249.791 409.619 243.69 407.985 238.312 404.88L135.912 345.759C130.534 342.654 126.068 338.188 122.962 332.809C119.857 327.431 118.223 321.331 118.223 315.121V196.879C118.223 190.669 119.857 184.568 122.962 179.19C126.068 173.812 130.534 169.346 135.912 166.241L238.312 107.12Z" stroke="#E8644A" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M118.223 235.574L153.601 256" stroke="#E8644A" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M393.776 276.426L358.398 256" stroke="#E8644A" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292 200C299.954 200.01 307.579 203.173 313.203 208.797C318.827 214.421 321.99 222.046 322 230V277.999C321.99 285.952 318.827 293.578 313.203 299.202C307.579 304.826 299.954 307.989 292 307.999H257.8L223.33 330.991C222.426 331.594 221.376 331.94 220.291 331.993C219.206 332.046 218.127 331.802 217.169 331.29C216.211 330.778 215.411 330.015 214.853 329.083C214.294 328.151 214 327.085 214 325.999V307.399C207.228 306.007 201.144 302.322 196.772 296.967C192.401 291.611 190.009 284.912 190 277.999V230C190.01 222.046 193.173 214.421 198.797 208.797C204.421 203.173 212.046 200.01 220 200H292ZM231.444 247.686C229.8 247.004 227.99 246.826 226.244 247.173C224.498 247.52 222.894 248.377 221.636 249.636C220.377 250.894 219.52 252.498 219.173 254.244C218.826 255.99 219.004 257.8 219.686 259.444C220.367 261.089 221.52 262.495 223 263.483C224.48 264.472 226.22 265 228 265C230.387 265 232.676 264.052 234.364 262.364C236.052 260.676 237 258.387 237 256C237 254.22 236.472 252.48 235.483 251C234.495 249.52 233.089 248.367 231.444 247.686ZM259.444 247.686C257.8 247.004 255.99 246.826 254.244 247.173C252.498 247.52 250.894 248.377 249.636 249.636C248.377 250.894 247.52 252.498 247.173 254.244C246.826 255.99 247.004 257.8 247.686 259.444C248.367 261.089 249.52 262.495 251 263.483C252.48 264.472 254.22 265 256 265C258.387 265 260.676 264.052 262.364 262.364C264.052 260.676 265 258.387 265 256C265 254.22 264.472 252.48 263.483 251C262.495 249.52 261.089 248.367 259.444 247.686ZM287.444 247.686C285.8 247.004 283.99 246.826 282.244 247.173C280.498 247.52 278.894 248.377 277.636 249.636C276.377 250.894 275.52 252.498 275.173 254.244C274.826 255.99 275.004 257.8 275.686 259.444C276.367 261.089 277.52 262.495 279 263.483C280.48 264.472 282.22 265 284 265C286.387 265 288.676 264.052 290.364 262.364C292.052 260.676 293 258.387 293 256C293 254.22 292.472 252.48 291.483 251C290.495 249.52 289.089 248.367 287.444 247.686Z" fill="#E8644A"/>
+</g>
+<defs>
+<clipPath id="r2clip0_2894_368">
+<rect width="512" height="512" fill="white"/>
+</clipPath>
+</defs></svg><text x="928" y="334.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#101010" text-anchor="start">AI Review Sensor</text><text x="928" y="358.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="450" fill="#505967" text-anchor="start">Every review answered</text><path d="M795 287.0 C822.5 287.0, 822.5 440.0, 850 440.0" fill="none" stroke="#0EA5E9" stroke-width="2"/><circle cx="850" cy="440.0" r="4" fill="#0EA5E9"/><rect x="850" y="398.0" width="320" height="84" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><rect x="850" y="414.0" width="5" height="52" rx="2.5" fill="#0EA5E9"/><svg x="870" y="418.0" width="44" height="44" viewBox="102.38 86.5 307.25 339" preserveAspectRatio="xMidYMid meet"><mask id="r3mask0_3114_4598" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 0H512V512H0V0ZM86.809 235.708L159.413 277.625L149.634 294.562L77.031 252.644L86.809 235.708ZM362.366 217.438L434.969 259.356L425.191 276.292L352.587 234.375L362.366 217.438ZM275.787 144.604L348.391 102.686L358.169 119.623L285.566 161.54L275.787 144.604ZM153.831 392.377L226.434 350.46L236.213 367.396L163.609 409.314L153.831 392.377Z" fill="white"/>
+</mask>
+<g mask="url(#r3mask0_3114_4598)">
+<path d="M238.308 107.12C243.686 104.015 249.787 102.38 255.997 102.38C262.207 102.38 268.308 104.015 273.686 107.12L376.086 166.241C381.464 169.346 385.93 173.812 389.035 179.19C392.14 184.568 393.775 190.669 393.775 196.879V315.121C393.775 321.331 392.14 327.431 389.035 332.809C385.93 338.188 381.464 342.654 376.086 345.759L273.686 404.88C268.308 407.985 262.207 409.619 255.997 409.619C249.787 409.619 243.686 407.985 238.308 404.88L135.908 345.759C130.53 342.654 126.064 338.188 122.959 332.809C119.853 327.431 118.219 321.331 118.219 315.121V196.879C118.219 190.669 119.853 184.568 122.959 179.19C126.064 173.812 130.53 169.346 135.908 166.241L238.308 107.12Z" stroke="#0EA5E9" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M118.219 235.574L153.597 256" stroke="#0EA5E9" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M393.776 276.426L358.398 256" stroke="#0EA5E9" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280.371 202.01C260.112 181.752 227.268 181.752 207.014 202.01C186.756 222.269 186.756 255.113 207.014 275.367C227.273 295.625 260.117 295.625 280.371 275.367C300.629 255.108 300.629 222.269 280.371 202.01ZM224.147 264.514C223.278 265.383 222.143 265.818 221.002 265.818C219.862 265.818 218.731 265.383 217.862 264.519C207.622 254.284 204.402 238.933 209.656 225.414C210.545 223.128 213.107 221.997 215.408 222.881C217.694 223.77 218.83 226.347 217.941 228.633C213.961 238.869 216.395 250.487 224.142 258.234C225.88 259.967 225.88 262.781 224.147 264.514Z" fill="#0EA5E9"/>
+<path d="M315.79 289.71L294.785 268.706C292.272 273.012 289.216 277.036 285.626 280.625C282.101 284.155 278.042 287.148 273.688 289.72L294.756 310.788C300.582 316.615 310.013 316.664 315.839 310.838C321.616 305.066 321.616 295.536 315.79 289.71Z" fill="#0EA5E9"/></svg><text x="928" y="436.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#101010" text-anchor="start">ASO Sensor</text><text x="928" y="460.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="450" fill="#505967" text-anchor="start">Store search, tracked</text><rect x="405" y="169.0" width="390" height="236" rx="22" fill="#101010"/><svg x="481.89408888757987" y="203.0" width="236.21182222484023" height="46" viewBox="102.19 86.43 1743.5 339.53"><g>
 <g>
 <g>
 <g>
@@ -42,127 +165,4 @@
 <clipPath id="hubclip0_2584_2">
 <rect width="512" height="512" fill="white"></rect>
 </clipPath>
-</defs></svg><text x="320.0" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#cad0d9" text-anchor="middle">One account · one bill · one console</text><line x1="320.0" y1="288" x2="320.0" y2="315" stroke="#a4adba" stroke-width="2"/><path d="M314.0 314 L320.0 324 L326.0 314 Z" fill="#a4adba"/><rect x="64.0" y="332" width="248" height="76" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><rect x="64.0" y="346" width="4" height="48" rx="2" fill="#5D53DB"/><svg x="80.0" y="350" width="40" height="40" viewBox="102.38 86.5 307.25 339" preserveAspectRatio="xMidYMid meet"><g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g clip-path="url(#m0clip0_2584_2)">
-<g>
-<g>
-<mask id="m0mask0_2584_2" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
-<g>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M0 0H512V512H0V0ZM86.809 235.708L159.413 277.625L149.634 294.562L77.031 252.644L86.809 235.708ZM362.366 217.438L434.969 259.356L425.191 276.292L352.587 234.375L362.366 217.438ZM275.787 144.604L348.391 102.686L358.169 119.623L285.566 161.54L275.787 144.604ZM153.831 392.377L226.434 350.46L236.213 367.396L163.609 409.314L153.831 392.377Z" fill="white"></path>
-</g>
-</mask>
-<g mask="url(#m0mask0_2584_2)">
-<g>
-<path d="M238.311 107.12C243.689 104.015 249.79 102.38 256 102.38C262.21 102.38 268.311 104.015 273.689 107.12L376.089 166.241C381.467 169.346 385.933 173.812 389.038 179.19C392.143 184.568 393.778 190.669 393.778 196.879V315.121C393.778 321.331 392.143 327.431 389.038 332.809C385.933 338.188 381.467 342.654 376.089 345.759L273.689 404.88C268.311 407.985 262.21 409.619 256 409.619C249.79 409.619 243.689 407.985 238.311 404.88L135.911 345.759C130.533 342.654 126.067 338.188 122.962 332.809C119.857 327.431 118.222 321.331 118.222 315.121V196.879C118.222 190.669 119.857 184.568 122.962 179.19C126.067 173.812 130.533 169.346 135.911 166.241L238.311 107.12Z" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-</g>
-</g>
-</g>
-<g>
-<path d="M118.222 235.574L153.6 256" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-<path d="M393.778 276.426L358.4 256" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-</g>
-<g>
-<path d="M204.8 262.043V313.243" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-<path d="M256 230.399V293.686" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-<path d="M307.2 198.757V274.13" stroke="#5D53DB" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-<defs>
-<clipPath id="m0clip0_2584_2">
-<rect width="512" height="512" fill="white"></rect>
-</clipPath>
-</defs></svg><text x="132.0" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#101010" text-anchor="start">Revenue Sensor</text><text x="132.0" y="387" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="450" fill="#505967" text-anchor="start">Real profit, true ROAS</text><rect x="328.0" y="332" width="248" height="76" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><rect x="328.0" y="346" width="4" height="48" rx="2" fill="#22C55F"/><svg x="344.0" y="350" width="40" height="40" viewBox="102.38 86.5 307.25 339" preserveAspectRatio="xMidYMid meet"><g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g>
-<g clip-path="url(#m1clip0_2584_2)">
-<g>
-<g>
-<mask id="m1mask0_2584_2" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
-<g>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M0 0H512V512H0V0ZM86.809 235.708L159.413 277.625L149.634 294.562L77.031 252.644L86.809 235.708ZM362.366 217.438L434.969 259.356L425.191 276.292L352.587 234.375L362.366 217.438ZM275.787 144.604L348.391 102.686L358.169 119.623L285.566 161.54L275.787 144.604ZM153.831 392.377L226.434 350.46L236.213 367.396L163.609 409.314L153.831 392.377Z" fill="white"></path>
-</g>
-</mask>
-<g mask="url(#m1mask0_2584_2)">
-<g>
-<path d="M238.312 107.12C243.69 104.015 249.791 102.38 256.001 102.38C262.211 102.38 268.312 104.015 273.69 107.12L376.09 166.241C381.468 169.346 385.934 173.812 389.039 179.19C392.144 184.568 393.779 190.669 393.779 196.879V315.121C393.779 321.331 392.144 327.431 389.039 332.809C385.934 338.188 381.468 342.654 376.09 345.759L273.69 404.88C268.312 407.985 262.211 409.619 256.001 409.619C249.791 409.619 243.69 407.985 238.312 404.88L135.912 345.759C130.534 342.654 126.068 338.188 122.962 332.809C119.857 327.431 118.223 321.331 118.223 315.121V196.879C118.223 190.669 119.857 184.568 122.962 179.19C126.068 173.812 130.534 169.346 135.912 166.241L238.312 107.12Z" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-</g>
-</g>
-</g>
-<g>
-<path d="M118.223 235.574L153.601 256" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-<path d="M393.776 276.426L358.398 256" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-</g>
-<g>
-<path d="M220.985 299.289H272.185C281.568 299.289 290.566 295.562 297.201 288.927C303.835 282.293 307.563 273.294 307.563 263.911C307.563 254.528 303.835 245.53 297.201 238.895C290.566 232.261 281.568 228.533 272.185 228.533H209.258" stroke="#22C55F" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"></path>
-<path d="M182.672 228.533L212.552 201.506V255.559L182.672 228.533Z" fill="#22C55F" stroke="#22C55F" stroke-width="9.233" stroke-linecap="round" stroke-linejoin="round"></path>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-</g>
-<defs>
-<clipPath id="m1clip0_2584_2">
-<rect width="512" height="512" fill="white"></rect>
-</clipPath>
-</defs></svg><text x="396.0" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#101010" text-anchor="start">Refund Sensor</text><text x="396.0" y="387" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="450" fill="#505967" text-anchor="start">Apple refunds answered</text><rect x="64.0" y="424" width="248" height="76" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><rect x="64.0" y="438" width="4" height="48" rx="2" fill="#E8644A"/><svg x="80.0" y="442" width="40" height="40" viewBox="102.38 86.5 307.25 339" preserveAspectRatio="xMidYMid meet"><g clip-path="url(#m2clip0_2894_368)">
-<mask id="m2mask0_2894_368" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
-<path d="M511.5 0.5V511.5H0.5V0.5H511.5ZM226.184 350.027L153.581 391.944L153.148 392.194L153.398 392.627L163.176 409.564L163.426 409.997L163.859 409.747L236.463 367.829L236.896 367.579L236.646 367.146L226.867 350.21L226.617 349.777L226.184 350.027ZM86.376 235.458L76.5977 252.394L76.3477 252.827L76.7812 253.077L149.384 294.995L149.817 295.245L150.067 294.812L159.846 277.875L160.096 277.442L159.663 277.192L87.0586 235.275L86.626 235.025L86.376 235.458ZM361.933 217.188L352.154 234.125L351.904 234.558L352.337 234.808L424.941 276.725L425.374 276.975L425.624 276.542L435.402 259.606L435.652 259.173L435.219 258.923L362.616 217.005L362.183 216.755L361.933 217.188ZM348.141 102.253L275.537 144.171L275.104 144.421L275.354 144.854L285.133 161.79L285.383 162.223L285.816 161.973L358.419 120.056L358.852 119.806L358.602 119.373L348.824 102.436L348.574 102.003L348.141 102.253Z" fill="white" stroke="white"/>
-</mask>
-<g mask="url(#m2mask0_2894_368)">
-<path d="M238.312 107.12C243.69 104.015 249.791 102.38 256.001 102.38C262.211 102.38 268.312 104.015 273.69 107.12L376.09 166.241C381.468 169.346 385.934 173.812 389.039 179.19C392.144 184.568 393.779 190.669 393.779 196.879V315.121C393.779 321.331 392.144 327.431 389.039 332.809C385.934 338.188 381.468 342.654 376.09 345.759L273.69 404.88C268.312 407.985 262.211 409.619 256.001 409.619C249.791 409.619 243.69 407.985 238.312 404.88L135.912 345.759C130.534 342.654 126.068 338.188 122.962 332.809C119.857 327.431 118.223 321.331 118.223 315.121V196.879C118.223 190.669 119.857 184.568 122.962 179.19C126.068 173.812 130.534 169.346 135.912 166.241L238.312 107.12Z" stroke="#E8644A" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<path d="M118.223 235.574L153.601 256" stroke="#E8644A" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M393.776 276.426L358.398 256" stroke="#E8644A" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M292 200C299.954 200.01 307.579 203.173 313.203 208.797C318.827 214.421 321.99 222.046 322 230V277.999C321.99 285.952 318.827 293.578 313.203 299.202C307.579 304.826 299.954 307.989 292 307.999H257.8L223.33 330.991C222.426 331.594 221.376 331.94 220.291 331.993C219.206 332.046 218.127 331.802 217.169 331.29C216.211 330.778 215.411 330.015 214.853 329.083C214.294 328.151 214 327.085 214 325.999V307.399C207.228 306.007 201.144 302.322 196.772 296.967C192.401 291.611 190.009 284.912 190 277.999V230C190.01 222.046 193.173 214.421 198.797 208.797C204.421 203.173 212.046 200.01 220 200H292ZM231.444 247.686C229.8 247.004 227.99 246.826 226.244 247.173C224.498 247.52 222.894 248.377 221.636 249.636C220.377 250.894 219.52 252.498 219.173 254.244C218.826 255.99 219.004 257.8 219.686 259.444C220.367 261.089 221.52 262.495 223 263.483C224.48 264.472 226.22 265 228 265C230.387 265 232.676 264.052 234.364 262.364C236.052 260.676 237 258.387 237 256C237 254.22 236.472 252.48 235.483 251C234.495 249.52 233.089 248.367 231.444 247.686ZM259.444 247.686C257.8 247.004 255.99 246.826 254.244 247.173C252.498 247.52 250.894 248.377 249.636 249.636C248.377 250.894 247.52 252.498 247.173 254.244C246.826 255.99 247.004 257.8 247.686 259.444C248.367 261.089 249.52 262.495 251 263.483C252.48 264.472 254.22 265 256 265C258.387 265 260.676 264.052 262.364 262.364C264.052 260.676 265 258.387 265 256C265 254.22 264.472 252.48 263.483 251C262.495 249.52 261.089 248.367 259.444 247.686ZM287.444 247.686C285.8 247.004 283.99 246.826 282.244 247.173C280.498 247.52 278.894 248.377 277.636 249.636C276.377 250.894 275.52 252.498 275.173 254.244C274.826 255.99 275.004 257.8 275.686 259.444C276.367 261.089 277.52 262.495 279 263.483C280.48 264.472 282.22 265 284 265C286.387 265 288.676 264.052 290.364 262.364C292.052 260.676 293 258.387 293 256C293 254.22 292.472 252.48 291.483 251C290.495 249.52 289.089 248.367 287.444 247.686Z" fill="#E8644A"/>
-</g>
-<defs>
-<clipPath id="m2clip0_2894_368">
-<rect width="512" height="512" fill="white"/>
-</clipPath>
-</defs></svg><text x="132.0" y="458" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#101010" text-anchor="start">AI Review Sensor</text><text x="132.0" y="479" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="450" fill="#505967" text-anchor="start">Every review answered</text><rect x="328.0" y="424" width="248" height="76" rx="14" fill="#f6f7f9" stroke="#e4e7ec"/><rect x="328.0" y="438" width="4" height="48" rx="2" fill="#0EA5E9"/><svg x="344.0" y="442" width="40" height="40" viewBox="102.38 86.5 307.25 339" preserveAspectRatio="xMidYMid meet"><mask id="m3mask0_3114_4598" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
-<path fill-rule="evenodd" clip-rule="evenodd" d="M0 0H512V512H0V0ZM86.809 235.708L159.413 277.625L149.634 294.562L77.031 252.644L86.809 235.708ZM362.366 217.438L434.969 259.356L425.191 276.292L352.587 234.375L362.366 217.438ZM275.787 144.604L348.391 102.686L358.169 119.623L285.566 161.54L275.787 144.604ZM153.831 392.377L226.434 350.46L236.213 367.396L163.609 409.314L153.831 392.377Z" fill="white"/>
-</mask>
-<g mask="url(#m3mask0_3114_4598)">
-<path d="M238.308 107.12C243.686 104.015 249.787 102.38 255.997 102.38C262.207 102.38 268.308 104.015 273.686 107.12L376.086 166.241C381.464 169.346 385.93 173.812 389.035 179.19C392.14 184.568 393.775 190.669 393.775 196.879V315.121C393.775 321.331 392.14 327.431 389.035 332.809C385.93 338.188 381.464 342.654 376.086 345.759L273.686 404.88C268.308 407.985 262.207 409.619 255.997 409.619C249.787 409.619 243.686 407.985 238.308 404.88L135.908 345.759C130.53 342.654 126.064 338.188 122.959 332.809C119.853 327.431 118.219 321.331 118.219 315.121V196.879C118.219 190.669 119.853 184.568 122.959 179.19C126.064 173.812 130.53 169.346 135.908 166.241L238.308 107.12Z" stroke="#0EA5E9" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<path d="M118.219 235.574L153.597 256" stroke="#0EA5E9" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M393.776 276.426L358.398 256" stroke="#0EA5E9" stroke-width="31.643" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M280.371 202.01C260.112 181.752 227.268 181.752 207.014 202.01C186.756 222.269 186.756 255.113 207.014 275.367C227.273 295.625 260.117 295.625 280.371 275.367C300.629 255.108 300.629 222.269 280.371 202.01ZM224.147 264.514C223.278 265.383 222.143 265.818 221.002 265.818C219.862 265.818 218.731 265.383 217.862 264.519C207.622 254.284 204.402 238.933 209.656 225.414C210.545 223.128 213.107 221.997 215.408 222.881C217.694 223.77 218.83 226.347 217.941 228.633C213.961 238.869 216.395 250.487 224.142 258.234C225.88 259.967 225.88 262.781 224.147 264.514Z" fill="#0EA5E9"/>
-<path d="M315.79 289.71L294.785 268.706C292.272 273.012 289.216 277.036 285.626 280.625C282.101 284.155 278.042 287.148 273.688 289.72L294.756 310.788C300.582 316.615 310.013 316.664 315.839 310.838C321.616 305.066 321.616 295.536 315.79 289.71Z" fill="#0EA5E9"/></svg><text x="396.0" y="458" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#101010" text-anchor="start">ASO Sensor</text><text x="396.0" y="479" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="450" fill="#505967" text-anchor="start">Store search, tracked</text></svg>
+</defs></svg><text x="600" y="285.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#cad0d9" text-anchor="middle">One account · one bill · one console</text><rect x="434.4" y="319.0" width="84.8" height="32" rx="16" fill="none" stroke="#cad0d9"/><text x="476.79999999999995" y="340.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="550" fill="#ffffff" text-anchor="middle">Ask Sena</text><rect x="527.1999999999999" y="319.0" width="100.0" height="32" rx="16" fill="none" stroke="#cad0d9"/><text x="577.1999999999999" y="340.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="550" fill="#ffffff" text-anchor="middle">MCP server</text><rect x="635.1999999999999" y="319.0" width="130.39999999999998" height="32" rx="16" fill="none" stroke="#cad0d9"/><text x="700.3999999999999" y="340.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="550" fill="#ffffff" text-anchor="middle">Monthly report</text><text x="600" y="381.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="450" fill="#cad0d9" text-anchor="middle">Store and ad data, read through official APIs</text></svg>

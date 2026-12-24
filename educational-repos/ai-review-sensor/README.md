@@ -1,13 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img align="right" width="320" src="assets/how-it-works-light.svg" alt="Diagram: reviews from the App Store, Google Play and Google Business Profile flow into AI Review Sensor.">
-</picture>
+<div align="center">
 
-# <img src="../../assets/brand/aireview.svg" width="34" alt=""> AI Review Sensor
+<img src="../../assets/brand/aireview.svg" width="64" alt="">
 
-Turn app reviews into growth. **AI Review Sensor** brings App Store, Google Play and Google Business Profile reviews into one inbox and drafts replies in your brand voice and the reviewer's language. Nothing is posted unless you approve it, directly or through a rule.
+# AI Review Sensor
 
-New to AI Review Sensor? [Start free](https://aireviewsensor.com?utm_source=github&utm_medium=readme) with no credit card. Google Play and Google Business Profile connect with a sign-in; Apple takes an App Store Connect API key.
+**Every review answered, in your brand voice**
+
+[![status: live](https://img.shields.io/badge/status-live-22C55F?style=flat-square)](https://aireviewsensor.com?utm_source=github&utm_medium=readme)
+[![plan: free forever](https://img.shields.io/badge/plan-free_forever-E8644A?style=flat-square)](https://aireviewsensor.com/pricing?utm_source=github&utm_medium=readme)
+[![replies: you approve](https://img.shields.io/badge/replies-you_approve-E8644A?style=flat-square)](#what-it-does)
+[![MCP: Claude | Codex](https://img.shields.io/badge/MCP-Claude_%7C_Codex-E8644A?style=flat-square)](https://aireviewsensor.com/mcp?utm_source=github&utm_medium=readme)
 
 [Website](https://aireviewsensor.com?utm_source=github&utm_medium=readme) ·
 [Docs](https://aireviewsensor.com/docs?utm_source=github&utm_medium=readme) ·
@@ -16,7 +18,20 @@ New to AI Review Sensor? [Start free](https://aireviewsensor.com?utm_source=gith
 [MCP](https://aireviewsensor.com/mcp?utm_source=github&utm_medium=readme) ·
 [Free guides](#free-guides)
 
-<br clear="right" />
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+  <img src="assets/how-it-works-light.svg" alt="Diagram: reviews from the App Store, Google Play and Google Business Profile flow into AI Review Sensor." width="100%">
+</picture>
+
+</div>
+
+<br>
+
+Turn app reviews into growth. **AI Review Sensor** brings App Store, Google Play and Google Business Profile reviews into one inbox and drafts replies in your brand voice and the reviewer's language. Nothing is posted unless you approve it, directly or through a rule.
+
+New to AI Review Sensor? [Start free](https://aireviewsensor.com?utm_source=github&utm_medium=readme) with no credit card. Google Play and Google Business Profile connect with a sign-in; Apple takes an App Store Connect API key.
 
 ## What it does
 

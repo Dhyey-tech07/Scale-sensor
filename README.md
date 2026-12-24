@@ -1,17 +1,21 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img align="right" width="320" src="assets/how-it-works-light.svg" alt="Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor.">
-</picture>
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/scalesensor-logo-dark.svg">
-  <img src="assets/brand/scalesensor-logo-light.svg" alt="Scale Sensor" height="44">
+  <img src="assets/brand/scalesensor-logo-light.svg" alt="Scale Sensor" height="60">
 </picture>
 
-Every purchase, refund, review, install and rank, in one place. **Scale Sensor** is the platform that counts, protects and grows what your iOS and Android apps earn: one account, one bill and one console over a set of Sensors, each built for one job.
+### The platform that counts, protects and grows what your apps earn
 
-New to Scale Sensor? [Start free](https://scalesensor.com?utm_source=github&utm_medium=readme) with an email code. No card, no SDK, no app update.
+Every purchase, refund, review, install and rank, in one place.<br>
+One account, one bill and one console for iOS and Android app teams.
 
+[![plan: free forever](https://img.shields.io/badge/plan-free_forever-22C55F?style=flat-square)](https://scalesensor.com/pricing?utm_source=github&utm_medium=readme)
+[![setup: no SDK](https://img.shields.io/badge/setup-no_SDK-5D53DB?style=flat-square)](https://scalesensor.com/docs?utm_source=github&utm_medium=readme)
+[![platforms: iOS | Android](https://img.shields.io/badge/platforms-iOS_%7C_Android-0EA5E9?style=flat-square)](https://scalesensor.com?utm_source=github&utm_medium=readme)
+[![MCP: Claude | ChatGPT | Cursor](https://img.shields.io/badge/MCP-Claude_%7C_ChatGPT_%7C_Cursor-E8644A?style=flat-square)](https://scalesensor.com/mcp?utm_source=github&utm_medium=readme)
+
+**[Start free](https://scalesensor.com?utm_source=github&utm_medium=readme)** ·
 [Website](https://scalesensor.com?utm_source=github&utm_medium=readme) ·
 [Pricing](https://scalesensor.com/pricing?utm_source=github&utm_medium=readme) ·
 [Docs](https://scalesensor.com/docs?utm_source=github&utm_medium=readme) ·
@@ -19,7 +23,16 @@ New to Scale Sensor? [Start free](https://scalesensor.com?utm_source=github&utm_
 [MCP server](https://scalesensor.com/mcp?utm_source=github&utm_medium=readme) ·
 [Blog](https://scalesensor.com/blog?utm_source=github&utm_medium=readme)
 
-<br clear="right" />
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+  <img src="assets/how-it-works-light.svg" alt="Diagram: your stores and ad accounts connect to Scale Sensor, which runs Revenue, Refund, AI Review and ASO Sensor." width="100%">
+</picture>
+
+</div>
+
+<br>
 
 ## Sensors
 

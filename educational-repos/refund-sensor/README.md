@@ -1,13 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img align="right" width="320" src="assets/how-it-works-light.svg" alt="Diagram: Apple refund notifications flow into Refund Sensor, which answers them and reports what was saved.">
-</picture>
+<div align="center">
 
-# <img src="../../assets/brand/refund.svg" width="34" alt=""> Refund Sensor
+<img src="../../assets/brand/refund.svg" width="64" alt="">
 
-Stop losing revenue to unfair refunds. **Refund Sensor** is automatic refund protection for iOS apps: it answers every Apple refund request (`CONSUMPTION_REQUEST`) with real transaction evidence, before Apple's deadline.
+# Refund Sensor
 
-New to Refund Sensor? [Start free](https://refundsensor.com?utm_source=github&utm_medium=readme) with no credit card. Setup takes about five minutes and needs no SDK, no code change and no new app build.
+**Answer every Apple refund request before the deadline**
+
+[![App Store: live](https://img.shields.io/badge/App_Store-live-22C55F?style=flat-square)](https://refundsensor.com?utm_source=github&utm_medium=readme)
+[![Google Play: paused](https://img.shields.io/badge/Google_Play-paused-8b949e?style=flat-square)](https://refundsensor.com?utm_source=github&utm_medium=readme)
+[![plan: free forever](https://img.shields.io/badge/plan-free_forever-22C55F?style=flat-square)](https://refundsensor.com/pricing?utm_source=github&utm_medium=readme)
+[![setup: no SDK](https://img.shields.io/badge/setup-no_SDK-22C55F?style=flat-square)](https://refundsensor.com/docs/introduction?utm_source=github&utm_medium=readme)
 
 [Website](https://refundsensor.com?utm_source=github&utm_medium=readme) ·
 [Docs](https://refundsensor.com/docs/introduction?utm_source=github&utm_medium=readme) ·
@@ -16,7 +18,20 @@ New to Refund Sensor? [Start free](https://refundsensor.com?utm_source=github&ut
 [Blog](https://refundsensor.com/blog?utm_source=github&utm_medium=readme) ·
 [Free guides](#free-guides)
 
-<br clear="right" />
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+  <img src="assets/how-it-works-light.svg" alt="Diagram: Apple refund notifications flow into Refund Sensor, which answers them and reports what was saved." width="100%">
+</picture>
+
+</div>
+
+<br>
+
+Stop losing revenue to unfair refunds. **Refund Sensor** is automatic refund protection for iOS apps: it answers every Apple refund request (`CONSUMPTION_REQUEST`) with real transaction evidence, before Apple's deadline.
+
+New to Refund Sensor? [Start free](https://refundsensor.com?utm_source=github&utm_medium=readme) with no credit card. Setup takes about five minutes and needs no SDK, no code change and no new app build.
 
 > [!NOTE]
 > Apple App Store refund defense is live. Google Play support is temporarily unavailable.
