@@ -66,6 +66,17 @@ Every connection reads through the platform's own published API. Scale Sensor ca
 
 **Start free. Grow when it pays.** Connect every app on the free plan. Move up to the Suite for all three paid Sensors at one fixed price.
 
+<a href="https://scalesensor.com/pricing?utm_source=github&utm_medium=readme">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pricing-dark.svg">
+  <img src="assets/pricing-light.svg" alt="Scale Sensor pricing. Free: $0, no credit card needed. Starter: $63.99 a month billed yearly ($79.99 monthly). Pro: $79.99 a month billed yearly ($99.99 monthly)." width="100%">
+</picture>
+</a>
+
+<details>
+<summary><b>Read the plans as text</b></summary>
+<br>
+
 <table>
 <tr>
 <td valign="top" width="33%">
@@ -121,6 +132,8 @@ Every connection reads through the platform's own published API. Scale Sensor ca
 </td>
 </tr>
 </table>
+
+</details>
 
 **Every Sensor on one account.** Buy a paid Sensor on its own, or take Revenue, Refund and AI Review Sensor together in the Suite.
 
