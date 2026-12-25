@@ -78,6 +78,8 @@ A website needs one script tag. An app needs the ROAS Sensor SDK in one build, s
 | Unity | [Unity SDK](https://roassensor.com/docs/unity-sdk) |
 | Websites | [Tracking script](https://roassensor.com/docs/introduction) |
 
+Setup steps, what you need and the limits: [ROAS Sensor docs](../../docs/roas-sensor.md).
+
 ## Free guides
 
 **App Advertising Profitability**: 1 step-by-step tutorial with worked examples, an exercise, a checklist and official sources. You don't need ROAS Sensor to use them.

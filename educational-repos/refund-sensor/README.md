@@ -58,6 +58,8 @@ New to Refund Sensor? [Start free](https://refundsensor.com?utm_source=github&ut
 
 You paste an In-App Purchase key into Refund Sensor and the notification URL into App Store Connect. Refund Sensor never asks for your Apple ID password. Keys are encrypted and never written to logs.
 
+Setup steps, what you need and the limits: [Refund Sensor docs](../../docs/refund-sensor.md).
+
 ## Free guides
 
 **App Store Refund Management**: 5 step-by-step tutorials with worked examples, an exercise, a checklist and official sources. You don't need Refund Sensor to use them.

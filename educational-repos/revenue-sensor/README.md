@@ -57,6 +57,8 @@ New to Revenue Sensor? [Start free](https://revenuesensor.com?utm_source=github&
 
 Google, Meta and TikTok connect in one click. Apple, AppLovin, Unity and Paddle take a key you already hold. Every connector is read-only: Revenue Sensor never creates, edits or pauses a campaign or changes a budget. No SDK, no CSV exports.
 
+Setup steps, what you need and the limits: [Revenue Sensor docs](../../docs/revenue-sensor.md).
+
 ## Free guides
 
 **Mobile App Revenue Analytics**: 4 step-by-step tutorials with worked examples, an exercise, a checklist and official sources. You don't need Revenue Sensor to use them.

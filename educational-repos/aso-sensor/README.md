@@ -53,6 +53,8 @@ New to ASO Sensor? [Start free](https://asosensor.com?utm_source=github&utm_medi
 | Google Play Console (optional) | Your store listing and store analytics |
 | Apple Ads (optional) | Extra keyword ideas |
 
+Setup steps, what you need and the limits: [ASO Sensor docs](../../docs/aso-sensor.md).
+
 ## Free guides
 
 **Mobile App ASO Checklist**: 5 step-by-step tutorials with worked examples, an exercise, a checklist and official sources. You don't need ASO Sensor to use them.

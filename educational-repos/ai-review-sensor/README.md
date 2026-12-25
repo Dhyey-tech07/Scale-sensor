@@ -55,6 +55,8 @@ New to AI Review Sensor? [Start free](https://aireviewsensor.com?utm_source=gith
 
 Official platform APIs only: AI Review Sensor never signs in to a store as you and never sees your passwords. Your reviews and replies are never used to train a model and never sold. On Starter and Pro, the [MCP connector](https://aireviewsensor.com/mcp) lets Claude or Codex read only your spam-flagged reviews and file the reports in your own browser.
 
+Setup steps, what you need and the limits: [AI Review Sensor docs](../../docs/ai-review-sensor.md).
+
 ## Free guides
 
 **App Review Analysis**: 5 step-by-step tutorials with worked examples, an exercise, a checklist and official sources. You don't need AI Review Sensor to use them.

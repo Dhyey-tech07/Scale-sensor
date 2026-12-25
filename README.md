@@ -172,6 +172,16 @@ Use your Scale Sensor data from the AI tools you already work in.
 | [MCP server](https://scalesensor.com/mcp?utm_source=github&utm_medium=readme) | Connect Claude, ChatGPT, Perplexity, Claude Code, Codex, Cursor or VS Code to your Sensors. Read-only, except reporting spam reviews in AI Review Sensor. |
 | [llms.txt](https://scalesensor.com/llms.txt?utm_source=github&utm_medium=readme) | A plain-text summary of Scale Sensor for agents and AI search. |
 
+## Docs
+
+Short setup docs live in [`docs/`](docs): start with [Getting started](docs/getting-started.md), then open the page for your Sensor.
+
+[Revenue Sensor](docs/revenue-sensor.md) ·
+[Refund Sensor](docs/refund-sensor.md) ·
+[AI Review Sensor](docs/ai-review-sensor.md) ·
+[ROAS Sensor](docs/roas-sensor.md) ·
+[ASO Sensor](docs/aso-sensor.md)
+
 ## Free guides
 
 Practical, vendor-neutral tutorials for the money side of running an app. No sign-up. Every fact links to the official Apple or Google page.
